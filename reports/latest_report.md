@@ -1,9 +1,9 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-11-29 14:02
+Rapor zamanı: 2026-11-30 16:43
 
 ## Kaynak sayıları
-- Hacker News: 28
+- Hacker News: 37
 - arXiv: 75
 - GitHub Trending: 12
 
@@ -11,25 +11,25 @@ Rapor zamanı: 2026-11-29 14:02
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | reinforcementlearning.io | 100/100 | reinforcement learning | maybe_available |
-| 2 | voiceagents.com | 69/100 | voice agents | maybe_available |
-| 3 | agentpatches.com | 59/100 | agent patches | maybe_available |
-| 4 | agentpatches.ai | 59/100 | agent patches | maybe_available |
-| 5 | agentpatches.io | 59/100 | agent patches | maybe_available |
-| 6 | timeseries.com | 58/100 | time series | maybe_available |
-| 7 | longhorizonagents.ai | 52/100 | long-horizon agents | maybe_available |
-| 8 | longhorizonagents.io | 52/100 | long-horizon agents | maybe_available |
-| 9 | agentssolve.com | 52/100 | agents solve | maybe_available |
-| 10 | agentssolve.ai | 52/100 | agents solve | maybe_available |
-| 11 | agentssolve.io | 52/100 | agents solve | maybe_available |
-| 12 | agentscomputer.io | 52/100 | agents computer | maybe_available |
-| 13 | knowledgegraphs.com | 51/100 | knowledge graphs | maybe_available |
-| 14 | externalmemory.ai | 51/100 | external memory | maybe_available |
-| 15 | externalmemory.io | 51/100 | external memory | maybe_available |
-| 16 | causalgraph.ai | 51/100 | causal graph | maybe_available |
-| 17 | parameterrevisit.com | 50/100 | parameter revisit | maybe_available |
-| 18 | parameterrevisit.ai | 50/100 | parameter revisit | maybe_available |
-| 19 | parameterrevisit.io | 50/100 | parameter revisit | maybe_available |
-| 20 | empiricalstudy.ai | 50/100 | empirical study | maybe_available |
+| 1 | reinforcementlearning.io | 88/100 | reinforcement learning | maybe_available |
+| 2 | agentsdebug.com | 60/100 | agents debug | maybe_available |
+| 3 | agentsdebug.ai | 60/100 | agents debug | maybe_available |
+| 4 | agentsdebug.io | 60/100 | agents debug | maybe_available |
+| 5 | agentsmust.com | 60/100 | agents must | maybe_available |
+| 6 | agentsmust.ai | 60/100 | agents must | maybe_available |
+| 7 | agentsmust.io | 60/100 | agents must | maybe_available |
+| 8 | robotmanipulation.ai | 59/100 | robot manipulation | maybe_available |
+| 9 | robotmanipulation.io | 59/100 | robot manipulation | maybe_available |
+| 10 | addressthese.com | 58/100 | address these | maybe_available |
+| 11 | addressthese.ai | 58/100 | address these | maybe_available |
+| 12 | addressthese.io | 58/100 | address these | maybe_available |
+| 13 | duringtraining.com | 58/100 | during training | maybe_available |
+| 14 | duringtraining.ai | 58/100 | during training | maybe_available |
+| 15 | duringtraining.io | 58/100 | during training | maybe_available |
+| 16 | neuralnetwork.io | 58/100 | neural network | maybe_available |
+| 17 | latentdynamics.ai | 58/100 | latent dynamics | maybe_available |
+| 18 | languagemodelagents.com | 52/100 | language-model agents | maybe_available |
+| 19 | languagemodelagents.ai | 52/100 | language-model agents | maybe_available |
+| 20 | languagemodelagents.io | 52/100 | language-model agents | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
