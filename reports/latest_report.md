@@ -1,35 +1,35 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-11-30 16:43
+Rapor zamanı: 2026-12-01 23:38
 
 ## Kaynak sayıları
-- Hacker News: 37
-- arXiv: 75
+- Hacker News: 30
+- arXiv: 0
 - GitHub Trending: 12
 
 ## Bugünün domain adayları
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | reinforcementlearning.io | 88/100 | reinforcement learning | maybe_available |
-| 2 | agentsdebug.com | 60/100 | agents debug | maybe_available |
-| 3 | agentsdebug.ai | 60/100 | agents debug | maybe_available |
-| 4 | agentsdebug.io | 60/100 | agents debug | maybe_available |
-| 5 | agentsmust.com | 60/100 | agents must | maybe_available |
-| 6 | agentsmust.ai | 60/100 | agents must | maybe_available |
-| 7 | agentsmust.io | 60/100 | agents must | maybe_available |
-| 8 | robotmanipulation.ai | 59/100 | robot manipulation | maybe_available |
-| 9 | robotmanipulation.io | 59/100 | robot manipulation | maybe_available |
-| 10 | addressthese.com | 58/100 | address these | maybe_available |
-| 11 | addressthese.ai | 58/100 | address these | maybe_available |
-| 12 | addressthese.io | 58/100 | address these | maybe_available |
-| 13 | duringtraining.com | 58/100 | during training | maybe_available |
-| 14 | duringtraining.ai | 58/100 | during training | maybe_available |
-| 15 | duringtraining.io | 58/100 | during training | maybe_available |
-| 16 | neuralnetwork.io | 58/100 | neural network | maybe_available |
-| 17 | latentdynamics.ai | 58/100 | latent dynamics | maybe_available |
-| 18 | languagemodelagents.com | 52/100 | language-model agents | maybe_available |
-| 19 | languagemodelagents.ai | 52/100 | language-model agents | maybe_available |
-| 20 | languagemodelagents.io | 52/100 | language-model agents | maybe_available |
+| 1 | waitingagents.ai | 52/100 | waiting agents | maybe_available |
+| 2 | waitingagents.io | 52/100 | waiting agents | maybe_available |
+| 3 | agentsfinish.ai | 52/100 | agents finish | maybe_available |
+| 4 | agentsfinish.io | 52/100 | agents finish | maybe_available |
+| 5 | helpsagents.com | 52/100 | helps agents | maybe_available |
+| 6 | helpsagents.ai | 52/100 | helps agents | maybe_available |
+| 7 | helpsagents.io | 52/100 | helps agents | maybe_available |
+| 8 | agentstalk.ai | 52/100 | agents talk | maybe_available |
+| 9 | agentstalk.io | 52/100 | agents talk | maybe_available |
+| 10 | professionalagents.io | 44/100 | professional agents | maybe_available |
+| 11 | anyonevoice.com | 43/100 | anyone voice | maybe_available |
+| 12 | anyonevoice.ai | 43/100 | anyone voice | maybe_available |
+| 13 | anyonevoice.io | 43/100 | anyone voice | maybe_available |
+| 14 | voiceprompts.io | 43/100 | voice prompts | maybe_available |
+| 15 | agentown.io | 43/100 | agent own | maybe_available |
+| 16 | sitesrobots.com | 43/100 | sites robots | maybe_available |
+| 17 | sitesrobots.ai | 43/100 | sites robots | maybe_available |
+| 18 | sitesrobots.io | 43/100 | sites robots | maybe_available |
+| 19 | agenticskills.ai | 43/100 | agentic skills | maybe_available |
+| 20 | cutssiri.com | 42/100 | cuts siri | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
