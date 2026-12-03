@@ -1,35 +1,35 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-01 23:38
+Rapor zamanı: 2026-12-03 04:45
 
 ## Kaynak sayıları
-- Hacker News: 30
-- arXiv: 0
+- Hacker News: 33
+- arXiv: 75
 - GitHub Trending: 12
 
 ## Bugünün domain adayları
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | waitingagents.ai | 52/100 | waiting agents | maybe_available |
-| 2 | waitingagents.io | 52/100 | waiting agents | maybe_available |
-| 3 | agentsfinish.ai | 52/100 | agents finish | maybe_available |
-| 4 | agentsfinish.io | 52/100 | agents finish | maybe_available |
-| 5 | helpsagents.com | 52/100 | helps agents | maybe_available |
-| 6 | helpsagents.ai | 52/100 | helps agents | maybe_available |
-| 7 | helpsagents.io | 52/100 | helps agents | maybe_available |
-| 8 | agentstalk.ai | 52/100 | agents talk | maybe_available |
-| 9 | agentstalk.io | 52/100 | agents talk | maybe_available |
-| 10 | professionalagents.io | 44/100 | professional agents | maybe_available |
-| 11 | anyonevoice.com | 43/100 | anyone voice | maybe_available |
-| 12 | anyonevoice.ai | 43/100 | anyone voice | maybe_available |
-| 13 | anyonevoice.io | 43/100 | anyone voice | maybe_available |
-| 14 | voiceprompts.io | 43/100 | voice prompts | maybe_available |
-| 15 | agentown.io | 43/100 | agent own | maybe_available |
-| 16 | sitesrobots.com | 43/100 | sites robots | maybe_available |
-| 17 | sitesrobots.ai | 43/100 | sites robots | maybe_available |
-| 18 | sitesrobots.io | 43/100 | sites robots | maybe_available |
-| 19 | agenticskills.ai | 43/100 | agentic skills | maybe_available |
-| 20 | cutssiri.com | 42/100 | cuts siri | maybe_available |
+| 1 | reinforcementlearning.io | 96/100 | reinforcement learning | maybe_available |
+| 2 | agentsbreak.ai | 60/100 | agents break | maybe_available |
+| 3 | agentsbreak.io | 60/100 | agents break | maybe_available |
+| 4 | planningagents.ai | 60/100 | planning agents | maybe_available |
+| 5 | planningagents.io | 60/100 | planning agents | maybe_available |
+| 6 | syntheticmri.ai | 59/100 | synthetic mri | maybe_available |
+| 7 | syntheticmri.io | 59/100 | synthetic mri | maybe_available |
+| 8 | flipgraphs.ai | 59/100 | flip graphs | maybe_available |
+| 9 | flipgraphs.io | 59/100 | flip graphs | maybe_available |
+| 10 | nagenthoc.com | 59/100 | n-agent hoc | maybe_available |
+| 11 | nagenthoc.ai | 59/100 | n-agent hoc | maybe_available |
+| 12 | nagenthoc.io | 59/100 | n-agent hoc | maybe_available |
+| 13 | videoworld.io | 58/100 | video world | maybe_available |
+| 14 | visualtoken.ai | 58/100 | visual token | maybe_available |
+| 15 | visualtoken.io | 58/100 | visual token | maybe_available |
+| 16 | terminaluseagents.com | 52/100 | terminal-use agents | maybe_available |
+| 17 | terminaluseagents.ai | 52/100 | terminal-use agents | maybe_available |
+| 18 | terminaluseagents.io | 52/100 | terminal-use agents | maybe_available |
+| 19 | agentsincreasingly.com | 52/100 | agents increasingly | maybe_available |
+| 20 | agentsincreasingly.ai | 52/100 | agents increasingly | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
