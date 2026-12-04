@@ -1,9 +1,9 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-03 04:45
+Rapor zamanı: 2026-12-04 05:50
 
 ## Kaynak sayıları
-- Hacker News: 33
+- Hacker News: 26
 - arXiv: 75
 - GitHub Trending: 12
 
@@ -11,25 +11,25 @@ Rapor zamanı: 2026-12-03 04:45
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | reinforcementlearning.io | 96/100 | reinforcement learning | maybe_available |
-| 2 | agentsbreak.ai | 60/100 | agents break | maybe_available |
-| 3 | agentsbreak.io | 60/100 | agents break | maybe_available |
-| 4 | planningagents.ai | 60/100 | planning agents | maybe_available |
-| 5 | planningagents.io | 60/100 | planning agents | maybe_available |
-| 6 | syntheticmri.ai | 59/100 | synthetic mri | maybe_available |
-| 7 | syntheticmri.io | 59/100 | synthetic mri | maybe_available |
-| 8 | flipgraphs.ai | 59/100 | flip graphs | maybe_available |
-| 9 | flipgraphs.io | 59/100 | flip graphs | maybe_available |
-| 10 | nagenthoc.com | 59/100 | n-agent hoc | maybe_available |
-| 11 | nagenthoc.ai | 59/100 | n-agent hoc | maybe_available |
-| 12 | nagenthoc.io | 59/100 | n-agent hoc | maybe_available |
-| 13 | videoworld.io | 58/100 | video world | maybe_available |
-| 14 | visualtoken.ai | 58/100 | visual token | maybe_available |
-| 15 | visualtoken.io | 58/100 | visual token | maybe_available |
-| 16 | terminaluseagents.com | 52/100 | terminal-use agents | maybe_available |
-| 17 | terminaluseagents.ai | 52/100 | terminal-use agents | maybe_available |
-| 18 | terminaluseagents.io | 52/100 | terminal-use agents | maybe_available |
-| 19 | agentsincreasingly.com | 52/100 | agents increasingly | maybe_available |
-| 20 | agentsincreasingly.ai | 52/100 | agents increasingly | maybe_available |
+| 1 | videodiffusion.ai | 66/100 | video diffusion | maybe_available |
+| 2 | toolusingagents.com | 61/100 | tool-using agents | maybe_available |
+| 3 | toolusingagents.ai | 61/100 | tool-using agents | maybe_available |
+| 4 | toolusingagents.io | 61/100 | tool-using agents | maybe_available |
+| 5 | trainingdata.ai | 58/100 | training data | maybe_available |
+| 6 | structureshift.io | 58/100 | structure shift | maybe_available |
+| 7 | slicesampling.com | 58/100 | slice sampling | maybe_available |
+| 8 | slicesampling.ai | 58/100 | slice sampling | maybe_available |
+| 9 | slicesampling.io | 58/100 | slice sampling | maybe_available |
+| 10 | languagemodelagents.com | 52/100 | language-model agents | maybe_available |
+| 11 | languagemodelagents.ai | 52/100 | language-model agents | maybe_available |
+| 12 | languagemodelagents.io | 52/100 | language-model agents | maybe_available |
+| 13 | builtagents.ai | 52/100 | built agents | maybe_available |
+| 14 | builtagents.io | 52/100 | built agents | maybe_available |
+| 15 | graphdomain.ai | 51/100 | graph domain | maybe_available |
+| 16 | graphdomain.io | 51/100 | graph domain | maybe_available |
+| 17 | graphstructure.com | 51/100 | graph structure | maybe_available |
+| 18 | graphstructure.ai | 51/100 | graph structure | maybe_available |
+| 19 | graphstructure.io | 51/100 | graph structure | maybe_available |
+| 20 | discretediffusion.ai | 50/100 | discrete diffusion | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
