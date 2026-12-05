@@ -1,11 +1,11 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-04 05:50
+Rapor zamanı: 2026-12-05 14:07
 
 ## Kaynak sayıları
-- Hacker News: 26
+- Hacker News: 21
 - arXiv: 75
-- GitHub Trending: 12
+- GitHub Trending: 9
 
 ## Bugünün domain adayları
 
@@ -23,13 +23,13 @@ Rapor zamanı: 2026-12-04 05:50
 | 10 | languagemodelagents.com | 52/100 | language-model agents | maybe_available |
 | 11 | languagemodelagents.ai | 52/100 | language-model agents | maybe_available |
 | 12 | languagemodelagents.io | 52/100 | language-model agents | maybe_available |
-| 13 | builtagents.ai | 52/100 | built agents | maybe_available |
-| 14 | builtagents.io | 52/100 | built agents | maybe_available |
-| 15 | graphdomain.ai | 51/100 | graph domain | maybe_available |
-| 16 | graphdomain.io | 51/100 | graph domain | maybe_available |
-| 17 | graphstructure.com | 51/100 | graph structure | maybe_available |
-| 18 | graphstructure.ai | 51/100 | graph structure | maybe_available |
-| 19 | graphstructure.io | 51/100 | graph structure | maybe_available |
-| 20 | discretediffusion.ai | 50/100 | discrete diffusion | maybe_available |
+| 13 | graphdomain.ai | 51/100 | graph domain | maybe_available |
+| 14 | graphdomain.io | 51/100 | graph domain | maybe_available |
+| 15 | graphstructure.com | 51/100 | graph structure | maybe_available |
+| 16 | graphstructure.ai | 51/100 | graph structure | maybe_available |
+| 17 | graphstructure.io | 51/100 | graph structure | maybe_available |
+| 18 | discretediffusion.ai | 50/100 | discrete diffusion | maybe_available |
+| 19 | discretediffusion.io | 50/100 | discrete diffusion | maybe_available |
+| 20 | priorwork.ai | 50/100 | prior work | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
