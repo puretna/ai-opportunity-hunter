@@ -1,7 +1,7 @@
 phrase,domain,tld,rough_status,mentions,score
-coding agents,codingagents.com,.com,taken_or_active,6,92
-coding agents,codingagents.ai,.ai,taken_or_active,6,92
-coding agents,codingagents.io,.io,taken_or_active,6,92
+coding agents,codingagents.com,.com,taken_or_active,4,76
+coding agents,codingagents.ai,.ai,taken_or_active,4,76
+coding agents,codingagents.io,.io,taken_or_active,4,76
 large language,largelanguage.com,.com,taken_or_active,6,74
 large language,largelanguage.ai,.ai,taken_or_active,6,74
 large language,largelanguage.io,.io,taken_or_active,6,74
@@ -80,6 +80,24 @@ runtime protection,runtimeprotection.io,.io,maybe_available,2,43
 engineering workflows,engineeringworkflows.com,.com,taken_or_active,2,43
 engineering workflows,engineeringworkflows.ai,.ai,maybe_available,2,43
 engineering workflows,engineeringworkflows.io,.io,maybe_available,2,43
+let agent,letagent.com,.com,taken_or_active,1,43
+let agent,letagent.ai,.ai,maybe_available,1,43
+let agent,letagent.io,.io,maybe_available,1,43
+agent organise,agentorganise.com,.com,maybe_available,1,43
+agent organise,agentorganise.ai,.ai,maybe_available,1,43
+agent organise,agentorganise.io,.io,maybe_available,1,43
+as-is browser,asisbrowser.com,.com,maybe_available,1,43
+as-is browser,asisbrowser.ai,.ai,maybe_available,1,43
+as-is browser,asisbrowser.io,.io,maybe_available,1,43
+browser cpu,browsercpu.com,.com,maybe_available,1,43
+browser cpu,browsercpu.ai,.ai,maybe_available,1,43
+browser cpu,browsercpu.io,.io,maybe_available,1,43
+comes agent,comesagent.com,.com,maybe_available,1,43
+comes agent,comesagent.ai,.ai,maybe_available,1,43
+comes agent,comesagent.io,.io,maybe_available,1,43
+agent harnesses,agentharnesses.com,.com,taken_or_active,1,43
+agent harnesses,agentharnesses.ai,.ai,taken_or_active,1,43
+agent harnesses,agentharnesses.io,.io,taken_or_active,1,43
 geometric perception,geometricperception.com,.com,maybe_available,3,42
 geometric perception,geometricperception.ai,.ai,maybe_available,3,42
 geometric perception,geometricperception.io,.io,maybe_available,3,42
@@ -122,6 +140,12 @@ bound propagation,boundpropagation.io,.io,maybe_available,3,42
 distribution shifts,distributionshifts.com,.com,maybe_available,3,42
 distribution shifts,distributionshifts.ai,.ai,maybe_available,3,42
 distribution shifts,distributionshifts.io,.io,maybe_available,3,42
+bitter lesson,bitterlesson.com,.com,taken_or_active,2,42
+bitter lesson,bitterlesson.ai,.ai,taken_or_active,2,42
+bitter lesson,bitterlesson.io,.io,maybe_available,2,42
+claude code,claudecode.com,.com,maybe_available,2,42
+claude code,claudecode.ai,.ai,taken_or_active,2,42
+claude code,claudecode.io,.io,taken_or_active,2,42
 uses linear,useslinear.com,.com,maybe_available,2,42
 uses linear,useslinear.ai,.ai,maybe_available,2,42
 uses linear,useslinear.io,.io,maybe_available,2,42
@@ -311,6 +335,9 @@ visual token,visualtoken.io,.io,maybe_available,2,42
 graph structure shift,graphstructureshift.com,.com,maybe_available,2,35
 graph structure shift,graphstructureshift.ai,.ai,maybe_available,2,35
 graph structure shift,graphstructureshift.io,.io,maybe_available,2,35
+browser cpu gpu,browsercpugpu.com,.com,maybe_available,1,35
+browser cpu gpu,browsercpugpu.ai,.ai,maybe_available,1,35
+browser cpu gpu,browsercpugpu.io,.io,maybe_available,1,35
 different sources,differentsources.com,.com,taken_or_active,2,34
 different sources,differentsources.ai,.ai,maybe_available,2,34
 different sources,differentsources.io,.io,maybe_available,2,34
@@ -500,84 +527,87 @@ token compression,tokencompression.io,.io,maybe_available,2,34
 infisical infisical,infisicalinfisical.com,.com,maybe_available,2,34
 infisical infisical,infisicalinfisical.ai,.ai,maybe_available,2,34
 infisical infisical,infisicalinfisical.io,.io,maybe_available,2,34
-claude refuse,clauderefuse.com,.com,maybe_available,1,34
-claude refuse,clauderefuse.ai,.ai,maybe_available,1,34
-claude refuse,clauderefuse.io,.io,maybe_available,1,34
-refuse share,refuseshare.com,.com,maybe_available,1,34
-refuse share,refuseshare.ai,.ai,maybe_available,1,34
-refuse share,refuseshare.io,.io,maybe_available,1,34
-share any,shareany.com,.com,taken_or_active,1,34
-share any,shareany.ai,.ai,maybe_available,1,34
-share any,shareany.io,.io,maybe_available,1,34
-info dario,infodario.com,.com,maybe_available,1,34
-info dario,infodario.ai,.ai,maybe_available,1,34
-info dario,infodario.io,.io,maybe_available,1,34
-dario amodei,darioamodei.com,.com,taken_or_active,1,34
-dario amodei,darioamodei.ai,.ai,taken_or_active,1,34
-dario amodei,darioamodei.io,.io,maybe_available,1,34
-amodei wife,amodeiwife.com,.com,maybe_available,1,34
-amodei wife,amodeiwife.ai,.ai,maybe_available,1,34
-amodei wife,amodeiwife.io,.io,maybe_available,1,34
-port efforts,portefforts.com,.com,maybe_available,1,34
-port efforts,portefforts.ai,.ai,maybe_available,1,34
-port efforts,portefforts.io,.io,maybe_available,1,34
-efforts hitting,effortshitting.com,.com,maybe_available,1,34
-efforts hitting,effortshitting.ai,.ai,maybe_available,1,34
-efforts hitting,effortshitting.io,.io,maybe_available,1,34
-hitting wall,hittingwall.com,.com,taken_or_active,1,34
-hitting wall,hittingwall.ai,.ai,maybe_available,1,34
-hitting wall,hittingwall.io,.io,maybe_available,1,34
-wall claude,wallclaude.com,.com,maybe_available,1,34
-wall claude,wallclaude.ai,.ai,maybe_available,1,34
-wall claude,wallclaude.io,.io,maybe_available,1,34
-claude token,claudetoken.com,.com,taken_or_active,1,34
-claude token,claudetoken.ai,.ai,maybe_available,1,34
-claude token,claudetoken.io,.io,maybe_available,1,34
-token costs,tokencosts.com,.com,taken_or_active,1,34
-token costs,tokencosts.ai,.ai,taken_or_active,1,34
-token costs,tokencosts.io,.io,maybe_available,1,34
-jensen huang,jensenhuang.com,.com,taken_or_active,1,34
-jensen huang,jensenhuang.ai,.ai,taken_or_active,1,34
-jensen huang,jensenhuang.io,.io,maybe_available,1,34
-huang said,huangsaid.com,.com,maybe_available,1,34
-huang said,huangsaid.ai,.ai,maybe_available,1,34
-huang said,huangsaid.io,.io,maybe_available,1,34
-said recall,saidrecall.com,.com,maybe_available,1,34
-said recall,saidrecall.ai,.ai,maybe_available,1,34
-said recall,saidrecall.io,.io,maybe_available,1,34
-legend captain,legendcaptain.com,.com,maybe_available,1,34
-legend captain,legendcaptain.ai,.ai,maybe_available,1,34
-legend captain,legendcaptain.io,.io,maybe_available,1,34
-captain crunch,captaincrunch.com,.com,taken_or_active,1,34
-captain crunch,captaincrunch.ai,.ai,taken_or_active,1,34
-captain crunch,captaincrunch.io,.io,maybe_available,1,34
-crisis bond,crisisbond.com,.com,maybe_available,1,34
-crisis bond,crisisbond.ai,.ai,maybe_available,1,34
-crisis bond,crisisbond.io,.io,maybe_available,1,34
-bond villain,bondvillain.com,.com,maybe_available,1,34
-bond villain,bondvillain.ai,.ai,maybe_available,1,34
-bond villain,bondvillain.io,.io,maybe_available,1,34
-chinese firms,chinesefirms.com,.com,taken_or_active,1,34
-chinese firms,chinesefirms.ai,.ai,maybe_available,1,34
-chinese firms,chinesefirms.io,.io,maybe_available,1,34
-firms halt,firmshalt.com,.com,maybe_available,1,34
-firms halt,firmshalt.ai,.ai,maybe_available,1,34
-firms halt,firmshalt.io,.io,maybe_available,1,34
-ipo plans,ipoplans.com,.com,maybe_available,1,34
-ipo plans,ipoplans.ai,.ai,maybe_available,1,34
-ipo plans,ipoplans.io,.io,maybe_available,1,34
-plans shanghai,plansshanghai.com,.com,maybe_available,1,34
-plans shanghai,plansshanghai.ai,.ai,maybe_available,1,34
-plans shanghai,plansshanghai.io,.io,maybe_available,1,34
-shanghai party,shanghaiparty.com,.com,taken_or_active,1,34
-shanghai party,shanghaiparty.ai,.ai,maybe_available,1,34
-shanghai party,shanghaiparty.io,.io,maybe_available,1,34
+organise life,organiselife.com,.com,taken_or_active,1,34
+organise life,organiselife.ai,.ai,maybe_available,1,34
+organise life,organiselife.io,.io,maybe_available,1,34
+life became,lifebecame.com,.com,maybe_available,1,34
+life became,lifebecame.ai,.ai,maybe_available,1,34
+life became,lifebecame.io,.io,maybe_available,1,34
+became weirdly,becameweirdly.com,.com,maybe_available,1,34
+became weirdly,becameweirdly.ai,.ai,maybe_available,1,34
+became weirdly,becameweirdly.io,.io,maybe_available,1,34
+run julia,runjulia.com,.com,maybe_available,1,34
+run julia,runjulia.ai,.ai,maybe_available,1,34
+run julia,runjulia.io,.io,maybe_available,1,34
+julia apps,juliaapps.com,.com,taken_or_active,1,34
+julia apps,juliaapps.ai,.ai,maybe_available,1,34
+julia apps,juliaapps.io,.io,maybe_available,1,34
+apps almost,appsalmost.com,.com,maybe_available,1,34
+apps almost,appsalmost.ai,.ai,maybe_available,1,34
+apps almost,appsalmost.io,.io,maybe_available,1,34
+almost as-is,almostasis.com,.com,maybe_available,1,34
+almost as-is,almostasis.ai,.ai,maybe_available,1,34
+almost as-is,almostasis.io,.io,maybe_available,1,34
+refloow air,refloowair.com,.com,maybe_available,1,34
+refloow air,refloowair.ai,.ai,maybe_available,1,34
+refloow air,refloowair.io,.io,maybe_available,1,34
+air quality,airquality.com,.com,taken_or_active,1,34
+air quality,airquality.ai,.ai,taken_or_active,1,34
+air quality,airquality.io,.io,maybe_available,1,34
+desktop air,desktopair.com,.com,taken_or_active,1,34
+desktop air,desktopair.ai,.ai,maybe_available,1,34
+desktop air,desktopair.io,.io,maybe_available,1,34
+air monitor,airmonitor.com,.com,taken_or_active,1,34
+air monitor,airmonitor.ai,.ai,taken_or_active,1,34
+air monitor,airmonitor.io,.io,maybe_available,1,34
+monitor sensor,monitorsensor.com,.com,maybe_available,1,34
+monitor sensor,monitorsensor.ai,.ai,maybe_available,1,34
+monitor sensor,monitorsensor.io,.io,maybe_available,1,34
+sensor hub,sensorhub.com,.com,taken_or_active,1,34
+sensor hub,sensorhub.ai,.ai,taken_or_active,1,34
+sensor hub,sensorhub.io,.io,taken_or_active,1,34
+lesson comes,lessoncomes.com,.com,maybe_available,1,34
+lesson comes,lessoncomes.ai,.ai,maybe_available,1,34
+lesson comes,lessoncomes.io,.io,maybe_available,1,34
+sex dolls,sexdolls.com,.com,taken_or_active,1,34
+sex dolls,sexdolls.ai,.ai,taken_or_active,1,34
+sex dolls,sexdolls.io,.io,maybe_available,1,34
+dolls romantic,dollsromantic.com,.com,maybe_available,1,34
+dolls romantic,dollsromantic.ai,.ai,maybe_available,1,34
+dolls romantic,dollsromantic.io,.io,maybe_available,1,34
+assistant works,assistantworks.com,.com,taken_or_active,1,34
+assistant works,assistantworks.ai,.ai,taken_or_active,1,34
+assistant works,assistantworks.io,.io,maybe_available,1,34
+works own,worksown.com,.com,maybe_available,1,34
+works own,worksown.ai,.ai,maybe_available,1,34
+works own,worksown.io,.io,maybe_available,1,34
+own notes,ownnotes.com,.com,taken_or_active,1,34
+own notes,ownnotes.ai,.ai,maybe_available,1,34
+own notes,ownnotes.io,.io,maybe_available,1,34
 distributionally robust,distributionallyrobust.com,.com,maybe_available,3,32
 distributionally robust,distributionallyrobust.ai,.ai,maybe_available,3,32
 distributionally robust,distributionallyrobust.io,.io,maybe_available,3,32
 co-design l2d,codesignl2d.com,.com,maybe_available,2,27
 co-design l2d,codesignl2d.ai,.ai,maybe_available,2,27
 co-design l2d,codesignl2d.io,.io,maybe_available,2,27
+let agent organise,letagentorganise.com,.com,maybe_available,1,27
+let agent organise,letagentorganise.ai,.ai,maybe_available,1,27
+let agent organise,letagentorganise.io,.io,maybe_available,1,27
+agent organise life,agentorganiselife.com,.com,maybe_available,1,27
+agent organise life,agentorganiselife.ai,.ai,maybe_available,1,27
+agent organise life,agentorganiselife.io,.io,maybe_available,1,27
+almost as-is browser,almostasisbrowser.com,.com,maybe_available,1,27
+almost as-is browser,almostasisbrowser.ai,.ai,maybe_available,1,27
+almost as-is browser,almostasisbrowser.io,.io,maybe_available,1,27
+as-is browser cpu,asisbrowsercpu.com,.com,maybe_available,1,27
+as-is browser cpu,asisbrowsercpu.ai,.ai,maybe_available,1,27
+as-is browser cpu,asisbrowsercpu.io,.io,maybe_available,1,27
+lesson comes agent,lessoncomesagent.com,.com,maybe_available,1,27
+lesson comes agent,lessoncomesagent.ai,.ai,maybe_available,1,27
+lesson comes agent,lessoncomesagent.io,.io,maybe_available,1,27
+comes agent harnesses,comesagentharnesses.com,.com,maybe_available,1,27
+comes agent harnesses,comesagentharnesses.ai,.ai,maybe_available,1,27
+comes agent harnesses,comesagentharnesses.io,.io,maybe_available,1,27
 matrix product density,matrixproductdensity.com,.com,maybe_available,2,26
 matrix product density,matrixproductdensity.ai,.ai,maybe_available,2,26
 matrix product density,matrixproductdensity.io,.io,maybe_available,2,26
@@ -590,36 +620,33 @@ eeg corpus imagined,eegcorpusimagined.io,.io,maybe_available,2,26
 speech moroccan darija,speechmoroccandarija.com,.com,maybe_available,2,26
 speech moroccan darija,speechmoroccandarija.ai,.ai,maybe_available,2,26
 speech moroccan darija,speechmoroccandarija.io,.io,maybe_available,2,26
-refuse share any,refuseshareany.com,.com,maybe_available,1,26
-refuse share any,refuseshareany.ai,.ai,maybe_available,1,26
-refuse share any,refuseshareany.io,.io,maybe_available,1,26
-share any info,shareanyinfo.com,.com,maybe_available,1,26
-share any info,shareanyinfo.ai,.ai,maybe_available,1,26
-share any info,shareanyinfo.io,.io,maybe_available,1,26
-any info dario,anyinfodario.com,.com,maybe_available,1,26
-any info dario,anyinfodario.ai,.ai,maybe_available,1,26
-any info dario,anyinfodario.io,.io,maybe_available,1,26
-gta port efforts,gtaportefforts.com,.com,maybe_available,1,26
-gta port efforts,gtaportefforts.ai,.ai,maybe_available,1,26
-gta port efforts,gtaportefforts.io,.io,maybe_available,1,26
-times questioned,timesquestioned.com,.com,maybe_available,1,26
-times questioned,timesquestioned.ai,.ai,maybe_available,1,26
-times questioned,timesquestioned.io,.io,maybe_available,1,26
-questioned house,questionedhouse.com,.com,maybe_available,1,26
-questioned house,questionedhouse.ai,.ai,maybe_available,1,26
-questioned house,questionedhouse.io,.io,maybe_available,1,26
-biggest financial,biggestfinancial.com,.com,maybe_available,1,26
-biggest financial,biggestfinancial.ai,.ai,maybe_available,1,26
-biggest financial,biggestfinancial.io,.io,maybe_available,1,26
-financial crisis,financialcrisis.com,.com,taken_or_active,1,26
-financial crisis,financialcrisis.ai,.ai,maybe_available,1,26
-financial crisis,financialcrisis.io,.io,maybe_available,1,26
-villain masterminded,villainmasterminded.com,.com,maybe_available,1,26
-villain masterminded,villainmasterminded.ai,.ai,maybe_available,1,26
-villain masterminded,villainmasterminded.io,.io,maybe_available,1,26
-masterminded bubble,mastermindedbubble.com,.com,maybe_available,1,26
-masterminded bubble,mastermindedbubble.ai,.ai,maybe_available,1,26
-masterminded bubble,mastermindedbubble.io,.io,maybe_available,1,26
+weirdly protective,weirdlyprotective.com,.com,maybe_available,1,26
+weirdly protective,weirdlyprotective.ai,.ai,maybe_available,1,26
+weirdly protective,weirdlyprotective.io,.io,maybe_available,1,26
+run julia apps,runjuliaapps.com,.com,maybe_available,1,26
+run julia apps,runjuliaapps.ai,.ai,maybe_available,1,26
+run julia apps,runjuliaapps.io,.io,maybe_available,1,26
+quality local-first,qualitylocalfirst.com,.com,maybe_available,1,26
+quality local-first,qualitylocalfirst.ai,.ai,maybe_available,1,26
+quality local-first,qualitylocalfirst.io,.io,maybe_available,1,26
+local-first desktop,localfirstdesktop.com,.com,maybe_available,1,26
+local-first desktop,localfirstdesktop.ai,.ai,maybe_available,1,26
+local-first desktop,localfirstdesktop.io,.io,maybe_available,1,26
+transforming sex,transformingsex.com,.com,maybe_available,1,26
+transforming sex,transformingsex.ai,.ai,maybe_available,1,26
+transforming sex,transformingsex.io,.io,maybe_available,1,26
+romantic companions,romanticcompanions.com,.com,taken_or_active,1,26
+romantic companions,romanticcompanions.ai,.ai,maybe_available,1,26
+romantic companions,romanticcompanions.io,.io,maybe_available,1,26
+maurice open-source,mauriceopensource.com,.com,maybe_available,1,26
+maurice open-source,mauriceopensource.ai,.ai,maybe_available,1,26
+maurice open-source,mauriceopensource.io,.io,maybe_available,1,26
+open-source assistant,opensourceassistant.com,.com,taken_or_active,1,26
+open-source assistant,opensourceassistant.ai,.ai,maybe_available,1,26
+open-source assistant,opensourceassistant.io,.io,maybe_available,1,26
+works own notes,worksownnotes.com,.com,maybe_available,1,26
+works own notes,worksownnotes.ai,.ai,maybe_available,1,26
+works own notes,worksownnotes.io,.io,maybe_available,1,26
 graph domain adaptation,graphdomainadaptation.com,.com,maybe_available,2,25
 graph domain adaptation,graphdomainadaptation.ai,.ai,maybe_available,2,25
 graph domain adaptation,graphdomainadaptation.io,.io,maybe_available,2,25
@@ -665,54 +692,42 @@ llm-driven generalized,llmdrivengeneralized.io,.io,maybe_available,2,24
 mechanical engineering,mechanicalengineering.com,.com,taken_or_active,2,24
 mechanical engineering,mechanicalengineering.ai,.ai,taken_or_active,2,24
 mechanical engineering,mechanicalengineering.io,.io,maybe_available,2,24
-recall 138,recall138.com,.com,maybe_available,1,19
-recall 138,recall138.ai,.ai,maybe_available,1,19
-recall 138,recall138.io,.io,maybe_available,1,19
-138 times,138times.com,.com,maybe_available,1,19
-138 times,138times.ai,.ai,maybe_available,1,19
-138 times,138times.io,.io,maybe_available,1,19
-claude refuse share,clauderefuseshare.com,.com,maybe_available,1,18
-claude refuse share,clauderefuseshare.ai,.ai,maybe_available,1,18
-claude refuse share,clauderefuseshare.io,.io,maybe_available,1,18
-info dario amodei,infodarioamodei.com,.com,maybe_available,1,18
-info dario amodei,infodarioamodei.ai,.ai,maybe_available,1,18
-info dario amodei,infodarioamodei.io,.io,maybe_available,1,18
-dario amodei wife,darioamodeiwife.com,.com,maybe_available,1,18
-dario amodei wife,darioamodeiwife.ai,.ai,maybe_available,1,18
-dario amodei wife,darioamodeiwife.io,.io,maybe_available,1,18
-port efforts hitting,porteffortshitting.com,.com,maybe_available,1,18
-port efforts hitting,porteffortshitting.ai,.ai,maybe_available,1,18
-port efforts hitting,porteffortshitting.io,.io,maybe_available,1,18
-efforts hitting wall,effortshittingwall.com,.com,maybe_available,1,18
-efforts hitting wall,effortshittingwall.ai,.ai,maybe_available,1,18
-efforts hitting wall,effortshittingwall.io,.io,maybe_available,1,18
-hitting wall claude,hittingwallclaude.com,.com,maybe_available,1,18
-hitting wall claude,hittingwallclaude.ai,.ai,maybe_available,1,18
-hitting wall claude,hittingwallclaude.io,.io,maybe_available,1,18
-wall claude token,wallclaudetoken.com,.com,maybe_available,1,18
-wall claude token,wallclaudetoken.ai,.ai,maybe_available,1,18
-wall claude token,wallclaudetoken.io,.io,maybe_available,1,18
-claude token costs,claudetokencosts.com,.com,maybe_available,1,18
-claude token costs,claudetokencosts.ai,.ai,maybe_available,1,18
-claude token costs,claudetokencosts.io,.io,maybe_available,1,18
-jensen huang said,jensenhuangsaid.com,.com,maybe_available,1,18
-jensen huang said,jensenhuangsaid.ai,.ai,maybe_available,1,18
-jensen huang said,jensenhuangsaid.io,.io,maybe_available,1,18
-huang said recall,huangsaidrecall.com,.com,maybe_available,1,18
-huang said recall,huangsaidrecall.ai,.ai,maybe_available,1,18
-huang said recall,huangsaidrecall.io,.io,maybe_available,1,18
-times questioned house,timesquestionedhouse.com,.com,maybe_available,1,18
-times questioned house,timesquestionedhouse.ai,.ai,maybe_available,1,18
-times questioned house,timesquestionedhouse.io,.io,maybe_available,1,18
-legend captain crunch,legendcaptaincrunch.com,.com,maybe_available,1,18
-legend captain crunch,legendcaptaincrunch.ai,.ai,maybe_available,1,18
-legend captain crunch,legendcaptaincrunch.io,.io,maybe_available,1,18
-financial crisis bond,financialcrisisbond.com,.com,maybe_available,1,18
-financial crisis bond,financialcrisisbond.ai,.ai,maybe_available,1,18
-financial crisis bond,financialcrisisbond.io,.io,maybe_available,1,18
-crisis bond villain,crisisbondvillain.com,.com,maybe_available,1,18
-crisis bond villain,crisisbondvillain.ai,.ai,maybe_available,1,18
-crisis bond villain,crisisbondvillain.io,.io,maybe_available,1,18
+organise life became,organiselifebecame.com,.com,maybe_available,1,18
+organise life became,organiselifebecame.ai,.ai,maybe_available,1,18
+organise life became,organiselifebecame.io,.io,maybe_available,1,18
+life became weirdly,lifebecameweirdly.com,.com,maybe_available,1,18
+life became weirdly,lifebecameweirdly.ai,.ai,maybe_available,1,18
+life became weirdly,lifebecameweirdly.io,.io,maybe_available,1,18
+julia apps almost,juliaappsalmost.com,.com,maybe_available,1,18
+julia apps almost,juliaappsalmost.ai,.ai,maybe_available,1,18
+julia apps almost,juliaappsalmost.io,.io,maybe_available,1,18
+apps almost as-is,appsalmostasis.com,.com,maybe_available,1,18
+apps almost as-is,appsalmostasis.ai,.ai,maybe_available,1,18
+apps almost as-is,appsalmostasis.io,.io,maybe_available,1,18
+refloow air quality,refloowairquality.com,.com,maybe_available,1,18
+refloow air quality,refloowairquality.ai,.ai,maybe_available,1,18
+refloow air quality,refloowairquality.io,.io,maybe_available,1,18
+desktop air monitor,desktopairmonitor.com,.com,maybe_available,1,18
+desktop air monitor,desktopairmonitor.ai,.ai,maybe_available,1,18
+desktop air monitor,desktopairmonitor.io,.io,maybe_available,1,18
+air monitor sensor,airmonitorsensor.com,.com,maybe_available,1,18
+air monitor sensor,airmonitorsensor.ai,.ai,maybe_available,1,18
+air monitor sensor,airmonitorsensor.io,.io,maybe_available,1,18
+monitor sensor hub,monitorsensorhub.com,.com,maybe_available,1,18
+monitor sensor hub,monitorsensorhub.ai,.ai,maybe_available,1,18
+monitor sensor hub,monitorsensorhub.io,.io,maybe_available,1,18
+bitter lesson comes,bitterlessoncomes.com,.com,maybe_available,1,18
+bitter lesson comes,bitterlessoncomes.ai,.ai,maybe_available,1,18
+bitter lesson comes,bitterlessoncomes.io,.io,maybe_available,1,18
+transforming sex dolls,transformingsexdolls.com,.com,maybe_available,1,18
+transforming sex dolls,transformingsexdolls.ai,.ai,maybe_available,1,18
+transforming sex dolls,transformingsexdolls.io,.io,maybe_available,1,18
+sex dolls romantic,sexdollsromantic.com,.com,maybe_available,1,18
+sex dolls romantic,sexdollsromantic.ai,.ai,maybe_available,1,18
+sex dolls romantic,sexdollsromantic.io,.io,maybe_available,1,18
+assistant works own,assistantworksown.com,.com,maybe_available,1,18
+assistant works own,assistantworksown.ai,.ai,maybe_available,1,18
+assistant works own,assistantworksown.io,.io,maybe_available,1,18
 koopman operator methods,koopmanoperatormethods.com,.com,maybe_available,2,16
 koopman operator methods,koopmanoperatormethods.ai,.ai,maybe_available,2,16
 koopman operator methods,koopmanoperatormethods.io,.io,maybe_available,2,16
@@ -725,27 +740,12 @@ across alzheimer disease,acrossalzheimerdisease.io,.io,maybe_available,2,16
 visual token compression,visualtokencompression.com,.com,maybe_available,2,16
 visual token compression,visualtokencompression.ai,.ai,maybe_available,2,16
 visual token compression,visualtokencompression.io,.io,maybe_available,2,16
-any info,anyinfo.com,.com,taken_or_active,1,16
-any info,anyinfo.ai,.ai,taken_or_active,1,16
-any info,anyinfo.io,.io,maybe_available,1,16
-gta port,gtaport.com,.com,taken_or_active,1,16
-gta port,gtaport.ai,.ai,maybe_available,1,16
-gta port,gtaport.io,.io,maybe_available,1,16
-halt ipo,haltipo.com,.com,maybe_available,1,16
-halt ipo,haltipo.ai,.ai,maybe_available,1,16
-halt ipo,haltipo.io,.io,maybe_available,1,16
 language co-design l2d,languagecodesignl2d.com,.com,maybe_available,2,11
 language co-design l2d,languagecodesignl2d.ai,.ai,maybe_available,2,11
 language co-design l2d,languagecodesignl2d.io,.io,maybe_available,2,11
-said recall 138,saidrecall138.com,.com,maybe_available,1,11
-said recall 138,saidrecall138.ai,.ai,maybe_available,1,11
-said recall 138,saidrecall138.io,.io,maybe_available,1,11
-recall 138 times,recall138times.com,.com,maybe_available,1,11
-recall 138 times,recall138times.ai,.ai,maybe_available,1,11
-recall 138 times,recall138times.io,.io,maybe_available,1,11
-biggest financial crisis,biggestfinancialcrisis.com,.com,maybe_available,1,8
-biggest financial crisis,biggestfinancialcrisis.ai,.ai,maybe_available,1,8
-biggest financial crisis,biggestfinancialcrisis.io,.io,maybe_available,1,8
-138 times questioned,138timesquestioned.com,.com,maybe_available,1,3
-138 times questioned,138timesquestioned.ai,.ai,maybe_available,1,3
-138 times questioned,138timesquestioned.io,.io,maybe_available,1,3
+air quality local-first,airqualitylocalfirst.com,.com,maybe_available,1,8
+air quality local-first,airqualitylocalfirst.ai,.ai,maybe_available,1,8
+air quality local-first,airqualitylocalfirst.io,.io,maybe_available,1,8
+local-first desktop air,localfirstdesktopair.com,.com,maybe_available,1,8
+local-first desktop air,localfirstdesktopair.ai,.ai,maybe_available,1,8
+local-first desktop air,localfirstdesktopair.io,.io,maybe_available,1,8
