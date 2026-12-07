@@ -1,751 +1,751 @@
 phrase,domain,tld,rough_status,mentions,score
-coding agents,codingagents.com,.com,taken_or_active,4,76
-coding agents,codingagents.ai,.ai,taken_or_active,4,76
-coding agents,codingagents.io,.io,taken_or_active,4,76
-large language,largelanguage.com,.com,taken_or_active,6,74
-large language,largelanguage.ai,.ai,taken_or_active,6,74
-large language,largelanguage.io,.io,taken_or_active,6,74
-video diffusion,videodiffusion.com,.com,taken_or_active,5,66
-video diffusion,videodiffusion.ai,.ai,maybe_available,5,66
-video diffusion,videodiffusion.io,.io,taken_or_active,5,66
-tool-using agents,toolusingagents.com,.com,maybe_available,2,61
-tool-using agents,toolusingagents.ai,.ai,maybe_available,2,61
-tool-using agents,toolusingagents.io,.io,maybe_available,2,61
-training data,trainingdata.com,.com,taken_or_active,4,58
-training data,trainingdata.ai,.ai,maybe_available,4,58
-training data,trainingdata.io,.io,taken_or_active,4,58
-structure shift,structureshift.com,.com,taken_or_active,4,58
-structure shift,structureshift.ai,.ai,taken_or_active,4,58
-structure shift,structureshift.io,.io,maybe_available,4,58
-slice sampling,slicesampling.com,.com,maybe_available,4,58
-slice sampling,slicesampling.ai,.ai,maybe_available,4,58
-slice sampling,slicesampling.io,.io,maybe_available,4,58
-language-model agents,languagemodelagents.com,.com,maybe_available,2,52
-language-model agents,languagemodelagents.ai,.ai,maybe_available,2,52
-language-model agents,languagemodelagents.io,.io,maybe_available,2,52
-which agent,whichagent.com,.com,taken_or_active,2,51
-which agent,whichagent.ai,.ai,taken_or_active,2,51
-which agent,whichagent.io,.io,taken_or_active,2,51
-graph domain,graphdomain.com,.com,taken_or_active,2,51
-graph domain,graphdomain.ai,.ai,maybe_available,2,51
-graph domain,graphdomain.io,.io,maybe_available,2,51
-graph structure,graphstructure.com,.com,maybe_available,2,51
-graph structure,graphstructure.ai,.ai,maybe_available,2,51
-graph structure,graphstructure.io,.io,maybe_available,2,51
-discrete diffusion,discretediffusion.com,.com,taken_or_active,4,50
-discrete diffusion,discretediffusion.ai,.ai,maybe_available,4,50
-discrete diffusion,discretediffusion.io,.io,maybe_available,4,50
-prior work,priorwork.com,.com,taken_or_active,3,50
-prior work,priorwork.ai,.ai,maybe_available,3,50
-prior work,priorwork.io,.io,maybe_available,3,50
-feature caching,featurecaching.com,.com,maybe_available,3,50
-feature caching,featurecaching.ai,.ai,maybe_available,3,50
-feature caching,featurecaching.io,.io,maybe_available,3,50
-each token,eachtoken.com,.com,taken_or_active,3,50
-each token,eachtoken.ai,.ai,maybe_available,3,50
-each token,eachtoken.io,.io,maybe_available,3,50
-path grammars,pathgrammars.com,.com,maybe_available,3,50
-path grammars,pathgrammars.ai,.ai,maybe_available,3,50
-path grammars,pathgrammars.io,.io,maybe_available,3,50
-neural networks,neuralnetworks.com,.com,taken_or_active,3,50
-neural networks,neuralnetworks.ai,.ai,taken_or_active,3,50
-neural networks,neuralnetworks.io,.io,taken_or_active,3,50
-formal medical,formalmedical.com,.com,taken_or_active,3,50
-formal medical,formalmedical.ai,.ai,maybe_available,3,50
-formal medical,formalmedical.io,.io,maybe_available,3,50
-neural network,neuralnetwork.com,.com,taken_or_active,3,50
-neural network,neuralnetwork.ai,.ai,taken_or_active,3,50
-neural network,neuralnetwork.io,.io,maybe_available,3,50
-romance scam,romancescam.com,.com,taken_or_active,3,50
-romance scam,romancescam.ai,.ai,maybe_available,3,50
-romance scam,romancescam.io,.io,maybe_available,3,50
-agentic geometric,agenticgeometric.com,.com,maybe_available,2,43
-agentic geometric,agenticgeometric.ai,.ai,maybe_available,2,43
-agentic geometric,agenticgeometric.io,.io,maybe_available,2,43
-evaluation preference,evaluationpreference.com,.com,maybe_available,2,43
-evaluation preference,evaluationpreference.ai,.ai,maybe_available,2,43
-evaluation preference,evaluationpreference.io,.io,maybe_available,2,43
-neural contextual,neuralcontextual.com,.com,maybe_available,2,43
-neural contextual,neuralcontextual.ai,.ai,maybe_available,2,43
-neural contextual,neuralcontextual.io,.io,maybe_available,2,43
-contextual embeddings,contextualembeddings.com,.com,maybe_available,2,43
-contextual embeddings,contextualembeddings.ai,.ai,maybe_available,2,43
-contextual embeddings,contextualembeddings.io,.io,maybe_available,2,43
-sentence retrieval,sentenceretrieval.com,.com,maybe_available,2,43
-sentence retrieval,sentenceretrieval.ai,.ai,maybe_available,2,43
-sentence retrieval,sentenceretrieval.io,.io,maybe_available,2,43
-runtime protection,runtimeprotection.com,.com,taken_or_active,2,43
-runtime protection,runtimeprotection.ai,.ai,maybe_available,2,43
-runtime protection,runtimeprotection.io,.io,maybe_available,2,43
-engineering workflows,engineeringworkflows.com,.com,taken_or_active,2,43
-engineering workflows,engineeringworkflows.ai,.ai,maybe_available,2,43
-engineering workflows,engineeringworkflows.io,.io,maybe_available,2,43
-let agent,letagent.com,.com,taken_or_active,1,43
-let agent,letagent.ai,.ai,maybe_available,1,43
-let agent,letagent.io,.io,maybe_available,1,43
-agent organise,agentorganise.com,.com,maybe_available,1,43
-agent organise,agentorganise.ai,.ai,maybe_available,1,43
-agent organise,agentorganise.io,.io,maybe_available,1,43
-as-is browser,asisbrowser.com,.com,maybe_available,1,43
-as-is browser,asisbrowser.ai,.ai,maybe_available,1,43
-as-is browser,asisbrowser.io,.io,maybe_available,1,43
-browser cpu,browsercpu.com,.com,maybe_available,1,43
-browser cpu,browsercpu.ai,.ai,maybe_available,1,43
-browser cpu,browsercpu.io,.io,maybe_available,1,43
-comes agent,comesagent.com,.com,maybe_available,1,43
-comes agent,comesagent.ai,.ai,maybe_available,1,43
-comes agent,comesagent.io,.io,maybe_available,1,43
-agent harnesses,agentharnesses.com,.com,taken_or_active,1,43
-agent harnesses,agentharnesses.ai,.ai,taken_or_active,1,43
-agent harnesses,agentharnesses.io,.io,taken_or_active,1,43
-geometric perception,geometricperception.com,.com,maybe_available,3,42
-geometric perception,geometricperception.ai,.ai,maybe_available,3,42
-geometric perception,geometricperception.io,.io,maybe_available,3,42
-linear representation,linearrepresentation.com,.com,maybe_available,3,42
-linear representation,linearrepresentation.ai,.ai,maybe_available,3,42
-linear representation,linearrepresentation.io,.io,maybe_available,3,42
+large language,largelanguage.com,.com,taken_or_active,9,98
+large language,largelanguage.ai,.ai,taken_or_active,9,98
+large language,largelanguage.io,.io,taken_or_active,9,98
+neural networks,neuralnetworks.com,.com,taken_or_active,6,74
+neural networks,neuralnetworks.ai,.ai,taken_or_active,6,74
+neural networks,neuralnetworks.io,.io,taken_or_active,6,74
+scene graphs,scenegraphs.com,.com,taken_or_active,4,67
+scene graphs,scenegraphs.ai,.ai,maybe_available,4,67
+scene graphs,scenegraphs.io,.io,maybe_available,4,67
+neural network,neuralnetwork.com,.com,taken_or_active,5,66
+neural network,neuralnetwork.ai,.ai,taken_or_active,5,66
+neural network,neuralnetwork.io,.io,maybe_available,5,66
+completion tools,completiontools.com,.com,taken_or_active,3,60
+completion tools,completiontools.ai,.ai,maybe_available,3,60
+completion tools,completiontools.io,.io,maybe_available,3,60
+coding agents,codingagents.com,.com,taken_or_active,2,60
+coding agents,codingagents.ai,.ai,maybe_available,2,60
+coding agents,codingagents.io,.io,taken_or_active,2,60
+video world,videoworld.com,.com,taken_or_active,4,58
+video world,videoworld.ai,.ai,taken_or_active,4,58
+video world,videoworld.io,.io,maybe_available,4,58
+code completion tools,codecompletiontools.com,.com,maybe_available,3,52
+code completion tools,codecompletiontools.ai,.ai,maybe_available,3,52
+code completion tools,codecompletiontools.io,.io,maybe_available,3,52
+self-evolving agents,selfevolvingagents.com,.com,maybe_available,2,52
+self-evolving agents,selfevolvingagents.ai,.ai,taken_or_active,2,52
+self-evolving agents,selfevolvingagents.io,.io,maybe_available,2,52
+computer-use agents,computeruseagents.com,.com,taken_or_active,2,52
+computer-use agents,computeruseagents.ai,.ai,taken_or_active,2,52
+computer-use agents,computeruseagents.io,.io,maybe_available,2,52
+let agents,letagents.com,.com,taken_or_active,1,52
+let agents,letagents.ai,.ai,maybe_available,1,52
+let agents,letagents.io,.io,maybe_available,1,52
+agents audit,agentsaudit.com,.com,maybe_available,1,52
+agents audit,agentsaudit.ai,.ai,maybe_available,1,52
+agents audit,agentsaudit.io,.io,maybe_available,1,52
+quantum kernel,quantumkernel.com,.com,taken_or_active,2,51
+quantum kernel,quantumkernel.ai,.ai,taken_or_active,2,51
+quantum kernel,quantumkernel.io,.io,taken_or_active,2,51
+kernel learning,kernellearning.com,.com,taken_or_active,2,51
+kernel learning,kernellearning.ai,.ai,maybe_available,2,51
+kernel learning,kernellearning.io,.io,maybe_available,2,51
+agent x-ray,agentxray.com,.com,taken_or_active,2,51
+agent x-ray,agentxray.ai,.ai,taken_or_active,2,51
+agent x-ray,agentxray.io,.io,maybe_available,2,51
+agent neuro,agentneuro.com,.com,taken_or_active,2,51
+agent neuro,agentneuro.ai,.ai,taken_or_active,2,51
+agent neuro,agentneuro.io,.io,maybe_available,2,51
+agent skill,agentskill.com,.com,maybe_available,2,51
+agent skill,agentskill.ai,.ai,taken_or_active,2,51
+agent skill,agentskill.io,.io,taken_or_active,2,51
+character recognition,characterrecognition.com,.com,taken_or_active,4,50
+character recognition,characterrecognition.ai,.ai,maybe_available,4,50
+character recognition,characterrecognition.io,.io,maybe_available,4,50
+electron density,electrondensity.com,.com,maybe_available,4,50
+electron density,electrondensity.ai,.ai,maybe_available,4,50
+electron density,electrondensity.io,.io,maybe_available,4,50
+diffusion language,diffusionlanguage.com,.com,maybe_available,4,50
+diffusion language,diffusionlanguage.ai,.ai,maybe_available,4,50
+diffusion language,diffusionlanguage.io,.io,maybe_available,4,50
+during training,duringtraining.com,.com,maybe_available,3,50
+during training,duringtraining.ai,.ai,maybe_available,3,50
+during training,duringtraining.io,.io,maybe_available,3,50
+code completion,codecompletion.com,.com,taken_or_active,3,50
+code completion,codecompletion.ai,.ai,maybe_available,3,50
+code completion,codecompletion.io,.io,taken_or_active,3,50
+news sources,newssources.com,.com,taken_or_active,3,50
+news sources,newssources.ai,.ai,maybe_available,3,50
+news sources,newssources.io,.io,maybe_available,3,50
+every token,everytoken.com,.com,maybe_available,3,50
+every token,everytoken.ai,.ai,taken_or_active,3,50
+every token,everytoken.io,.io,maybe_available,3,50
+data processing,dataprocessing.com,.com,taken_or_active,3,50
+data processing,dataprocessing.ai,.ai,maybe_available,3,50
+data processing,dataprocessing.io,.io,taken_or_active,3,50
+time series,timeseries.com,.com,maybe_available,3,50
+time series,timeseries.ai,.ai,taken_or_active,3,50
+time series,timeseries.io,.io,taken_or_active,3,50
+state space,statespace.com,.com,taken_or_active,3,50
+state space,statespace.ai,.ai,taken_or_active,3,50
+state space,statespace.io,.io,taken_or_active,3,50
+way let agents,wayletagents.com,.com,maybe_available,1,44
+way let agents,wayletagents.ai,.ai,maybe_available,1,44
+way let agents,wayletagents.io,.io,maybe_available,1,44
+let agents audit,letagentsaudit.com,.com,maybe_available,1,44
+let agents audit,letagentsaudit.ai,.ai,maybe_available,1,44
+let agents audit,letagentsaudit.io,.io,maybe_available,1,44
+authorization context,authorizationcontext.com,.com,taken_or_active,2,43
+authorization context,authorizationcontext.ai,.ai,maybe_available,2,43
+authorization context,authorizationcontext.io,.io,maybe_available,2,43
+demographic attribute,demographicattribute.com,.com,maybe_available,2,43
+demographic attribute,demographicattribute.ai,.ai,maybe_available,2,43
+demographic attribute,demographicattribute.io,.io,maybe_available,2,43
+synthetic priors,syntheticpriors.com,.com,maybe_available,2,43
+synthetic priors,syntheticpriors.ai,.ai,maybe_available,2,43
+synthetic priors,syntheticpriors.io,.io,maybe_available,2,43
+controlled evaluation,controlledevaluation.com,.com,maybe_available,2,43
+controlled evaluation,controlledevaluation.ai,.ai,maybe_available,2,43
+controlled evaluation,controlledevaluation.io,.io,maybe_available,2,43
+evaluation protocol,evaluationprotocol.com,.com,maybe_available,2,43
+evaluation protocol,evaluationprotocol.ai,.ai,maybe_available,2,43
+evaluation protocol,evaluationprotocol.io,.io,maybe_available,2,43
+caption evaluation,captionevaluation.com,.com,maybe_available,2,43
+caption evaluation,captionevaluation.ai,.ai,maybe_available,2,43
+caption evaluation,captionevaluation.io,.io,maybe_available,2,43
+coding agent,codingagent.com,.com,taken_or_active,1,43
+coding agent,codingagent.ai,.ai,taken_or_active,1,43
+coding agent,codingagent.io,.io,taken_or_active,1,43
+agent gaming,agentgaming.com,.com,taken_or_active,1,43
+agent gaming,agentgaming.ai,.ai,taken_or_active,1,43
+agent gaming,agentgaming.io,.io,maybe_available,1,43
 existing approaches,existingapproaches.com,.com,maybe_available,3,42
 existing approaches,existingapproaches.ai,.ai,maybe_available,3,42
 existing approaches,existingapproaches.io,.io,maybe_available,3,42
-quantum reservoir,quantumreservoir.com,.com,taken_or_active,3,42
-quantum reservoir,quantumreservoir.ai,.ai,maybe_available,3,42
-quantum reservoir,quantumreservoir.io,.io,maybe_available,3,42
-visual foundation,visualfoundation.com,.com,taken_or_active,3,42
-visual foundation,visualfoundation.ai,.ai,maybe_available,3,42
-visual foundation,visualfoundation.io,.io,maybe_available,3,42
-while preserving,whilepreserving.com,.com,maybe_available,3,42
-while preserving,whilepreserving.ai,.ai,maybe_available,3,42
-while preserving,whilepreserving.io,.io,maybe_available,3,42
-uniform discrete,uniformdiscrete.com,.com,maybe_available,3,42
-uniform discrete,uniformdiscrete.ai,.ai,maybe_available,3,42
-uniform discrete,uniformdiscrete.io,.io,maybe_available,3,42
-distribution matching,distributionmatching.com,.com,taken_or_active,3,42
-distribution matching,distributionmatching.ai,.ai,maybe_available,3,42
-distribution matching,distributionmatching.io,.io,maybe_available,3,42
-preference learning,preferencelearning.com,.com,taken_or_active,3,42
-preference learning,preferencelearning.ai,.ai,maybe_available,3,42
-preference learning,preferencelearning.io,.io,maybe_available,3,42
+predictive coding,predictivecoding.com,.com,taken_or_active,3,42
+predictive coding,predictivecoding.ai,.ai,maybe_available,3,42
+predictive coding,predictivecoding.io,.io,maybe_available,3,42
+however existing,howeverexisting.com,.com,maybe_available,3,42
+however existing,howeverexisting.ai,.ai,maybe_available,3,42
+however existing,howeverexisting.io,.io,maybe_available,3,42
+high-stakes decisions,highstakesdecisions.com,.com,taken_or_active,3,42
+high-stakes decisions,highstakesdecisions.ai,.ai,taken_or_active,3,42
+high-stakes decisions,highstakesdecisions.io,.io,maybe_available,3,42
+reasoning planning,reasoningplanning.com,.com,maybe_available,3,42
+reasoning planning,reasoningplanning.ai,.ai,maybe_available,3,42
+reasoning planning,reasoningplanning.io,.io,maybe_available,3,42
+energy minimization,energyminimization.com,.com,maybe_available,3,42
+energy minimization,energyminimization.ai,.ai,maybe_available,3,42
+energy minimization,energyminimization.io,.io,maybe_available,3,42
+multimodal alignment,multimodalalignment.com,.com,maybe_available,3,42
+multimodal alignment,multimodalalignment.ai,.ai,maybe_available,3,42
+multimodal alignment,multimodalalignment.io,.io,maybe_available,3,42
+multimodal generation,multimodalgeneration.com,.com,maybe_available,3,42
+multimodal generation,multimodalgeneration.ai,.ai,maybe_available,3,42
+multimodal generation,multimodalgeneration.io,.io,maybe_available,3,42
 machine learning,machinelearning.com,.com,taken_or_active,3,42
 machine learning,machinelearning.ai,.ai,taken_or_active,3,42
 machine learning,machinelearning.io,.io,taken_or_active,3,42
-imagined articulated,imaginedarticulated.com,.com,maybe_available,3,42
-imagined articulated,imaginedarticulated.ai,.ai,maybe_available,3,42
-imagined articulated,imaginedarticulated.io,.io,maybe_available,3,42
-medical verification,medicalverification.com,.com,taken_or_active,3,42
-medical verification,medicalverification.ai,.ai,maybe_available,3,42
-medical verification,medicalverification.io,.io,maybe_available,3,42
-bound propagation,boundpropagation.com,.com,maybe_available,3,42
-bound propagation,boundpropagation.ai,.ai,maybe_available,3,42
-bound propagation,boundpropagation.io,.io,maybe_available,3,42
-distribution shifts,distributionshifts.com,.com,maybe_available,3,42
-distribution shifts,distributionshifts.ai,.ai,maybe_available,3,42
-distribution shifts,distributionshifts.io,.io,maybe_available,3,42
-bitter lesson,bitterlesson.com,.com,taken_or_active,2,42
-bitter lesson,bitterlesson.ai,.ai,taken_or_active,2,42
-bitter lesson,bitterlesson.io,.io,maybe_available,2,42
-claude code,claudecode.com,.com,maybe_available,2,42
-claude code,claudecode.ai,.ai,taken_or_active,2,42
-claude code,claudecode.io,.io,taken_or_active,2,42
-uses linear,useslinear.com,.com,maybe_available,2,42
-uses linear,useslinear.ai,.ai,maybe_available,2,42
-uses linear,useslinear.io,.io,maybe_available,2,42
-work develop,workdevelop.com,.com,taken_or_active,2,42
-work develop,workdevelop.ai,.ai,maybe_available,2,42
-work develop,workdevelop.io,.io,maybe_available,2,42
-learning learn,learninglearn.com,.com,taken_or_active,2,42
-learning learn,learninglearn.ai,.ai,maybe_available,2,42
-learning learn,learninglearn.io,.io,maybe_available,2,42
-later tasks,latertasks.com,.com,maybe_available,2,42
-later tasks,latertasks.ai,.ai,maybe_available,2,42
-later tasks,latertasks.io,.io,maybe_available,2,42
+processing inequality,processinginequality.com,.com,maybe_available,3,42
+processing inequality,processinginequality.ai,.ai,maybe_available,3,42
+processing inequality,processinginequality.io,.io,maybe_available,3,42
+reasoning traces,reasoningtraces.com,.com,taken_or_active,3,42
+reasoning traces,reasoningtraces.ai,.ai,maybe_available,3,42
+reasoning traces,reasoningtraces.io,.io,maybe_available,3,42
+day-ahead electricity,dayaheadelectricity.com,.com,maybe_available,3,42
+day-ahead electricity,dayaheadelectricity.ai,.ai,maybe_available,3,42
+day-ahead electricity,dayaheadelectricity.io,.io,maybe_available,3,42
+inference engine,inferenceengine.com,.com,taken_or_active,3,42
+inference engine,inferenceengine.ai,.ai,maybe_available,3,42
+inference engine,inferenceengine.io,.io,taken_or_active,3,42
+world action,worldaction.com,.com,taken_or_active,2,42
+world action,worldaction.ai,.ai,taken_or_active,2,42
+world action,worldaction.io,.io,maybe_available,2,42
+learning relies,learningrelies.com,.com,maybe_available,2,42
+learning relies,learningrelies.ai,.ai,maybe_available,2,42
+learning relies,learningrelies.io,.io,maybe_available,2,42
+training data,trainingdata.com,.com,taken_or_active,2,42
+training data,trainingdata.ai,.ai,maybe_available,2,42
+training data,trainingdata.io,.io,taken_or_active,2,42
+lie group,liegroup.com,.com,taken_or_active,2,42
+lie group,liegroup.ai,.ai,maybe_available,2,42
+lie group,liegroup.io,.io,maybe_available,2,42
+inference data,inferencedata.com,.com,taken_or_active,2,42
+inference data,inferencedata.ai,.ai,maybe_available,2,42
+inference data,inferencedata.io,.io,maybe_available,2,42
+wide range,widerange.com,.com,taken_or_active,2,42
+wide range,widerange.ai,.ai,maybe_available,2,42
+wide range,widerange.io,.io,maybe_available,2,42
+world predict,worldpredict.com,.com,taken_or_active,2,42
+world predict,worldpredict.ai,.ai,taken_or_active,2,42
+world predict,worldpredict.io,.io,maybe_available,2,42
+learned end,learnedend.com,.com,maybe_available,2,42
+learned end,learnedend.ai,.ai,maybe_available,2,42
+learned end,learnedend.io,.io,maybe_available,2,42
+across unseen,acrossunseen.com,.com,maybe_available,2,42
+across unseen,acrossunseen.ai,.ai,maybe_available,2,42
+across unseen,acrossunseen.io,.io,maybe_available,2,42
+robust quantum,robustquantum.com,.com,taken_or_active,2,42
+robust quantum,robustquantum.ai,.ai,maybe_available,2,42
+robust quantum,robustquantum.io,.io,maybe_available,2,42
+embedding space,embeddingspace.com,.com,taken_or_active,2,42
+embedding space,embeddingspace.ai,.ai,maybe_available,2,42
+embedding space,embeddingspace.io,.io,maybe_available,2,42
+collection data,collectiondata.com,.com,taken_or_active,2,42
+collection data,collectiondata.ai,.ai,maybe_available,2,42
+collection data,collectiondata.io,.io,maybe_available,2,42
+visual evidence,visualevidence.com,.com,taken_or_active,2,42
+visual evidence,visualevidence.ai,.ai,maybe_available,2,42
+visual evidence,visualevidence.io,.io,maybe_available,2,42
+study gap,studygap.com,.com,maybe_available,2,42
+study gap,studygap.ai,.ai,maybe_available,2,42
+study gap,studygap.io,.io,maybe_available,2,42
+gold standard,goldstandard.com,.com,taken_or_active,2,42
+gold standard,goldstandard.ai,.ai,taken_or_active,2,42
+gold standard,goldstandard.io,.io,taken_or_active,2,42
+most existing,mostexisting.com,.com,maybe_available,2,42
+most existing,mostexisting.ai,.ai,maybe_available,2,42
+most existing,mostexisting.io,.io,maybe_available,2,42
+address gap,addressgap.com,.com,maybe_available,2,42
+address gap,addressgap.ai,.ai,maybe_available,2,42
+address gap,addressgap.io,.io,maybe_available,2,42
+gap introduce,gapintroduce.com,.com,maybe_available,2,42
+gap introduce,gapintroduce.ai,.ai,maybe_available,2,42
+gap introduce,gapintroduce.io,.io,maybe_available,2,42
+lattice theory,latticetheory.com,.com,taken_or_active,2,42
+lattice theory,latticetheory.ai,.ai,maybe_available,2,42
+lattice theory,latticetheory.io,.io,maybe_available,2,42
+theory neural,theoryneural.com,.com,maybe_available,2,42
+theory neural,theoryneural.ai,.ai,maybe_available,2,42
+theory neural,theoryneural.io,.io,maybe_available,2,42
+fixed spatial,fixedspatial.com,.com,maybe_available,2,42
+fixed spatial,fixedspatial.ai,.ai,maybe_available,2,42
+fixed spatial,fixedspatial.io,.io,maybe_available,2,42
+prove every,proveevery.com,.com,maybe_available,2,42
+prove every,proveevery.ai,.ai,maybe_available,2,42
+prove every,proveevery.io,.io,maybe_available,2,42
 latent space,latentspace.com,.com,taken_or_active,2,42
 latent space,latentspace.ai,.ai,taken_or_active,2,42
 latent space,latentspace.io,.io,taken_or_active,2,42
-sphere encoders,sphereencoders.com,.com,maybe_available,2,42
-sphere encoders,sphereencoders.ai,.ai,maybe_available,2,42
-sphere encoders,sphereencoders.io,.io,maybe_available,2,42
-starting point,startingpoint.com,.com,taken_or_active,2,42
-starting point,startingpoint.ai,.ai,taken_or_active,2,42
-starting point,startingpoint.io,.io,taken_or_active,2,42
-these patterns,thesepatterns.com,.com,maybe_available,2,42
-these patterns,thesepatterns.ai,.ai,maybe_available,2,42
-these patterns,thesepatterns.io,.io,maybe_available,2,42
-matrix product,matrixproduct.com,.com,taken_or_active,2,42
-matrix product,matrixproduct.ai,.ai,maybe_available,2,42
-matrix product,matrixproduct.io,.io,maybe_available,2,42
-product density,productdensity.com,.com,maybe_available,2,42
-product density,productdensity.ai,.ai,maybe_available,2,42
-product density,productdensity.io,.io,maybe_available,2,42
-singular values,singularvalues.com,.com,taken_or_active,2,42
-singular values,singularvalues.ai,.ai,maybe_available,2,42
-singular values,singularvalues.io,.io,maybe_available,2,42
-singular value,singularvalue.com,.com,taken_or_active,2,42
-singular value,singularvalue.ai,.ai,maybe_available,2,42
-singular value,singularvalue.io,.io,maybe_available,2,42
-its initial,itsinitial.com,.com,maybe_available,2,42
-its initial,itsinitial.ai,.ai,maybe_available,2,42
-its initial,itsinitial.io,.io,maybe_available,2,42
-present method,presentmethod.com,.com,maybe_available,2,42
-present method,presentmethod.ai,.ai,maybe_available,2,42
-present method,presentmethod.io,.io,maybe_available,2,42
-while existing,whileexisting.com,.com,maybe_available,2,42
-while existing,whileexisting.ai,.ai,maybe_available,2,42
-while existing,whileexisting.io,.io,maybe_available,2,42
-remains limited,remainslimited.com,.com,maybe_available,2,42
-remains limited,remainslimited.ai,.ai,maybe_available,2,42
-remains limited,remainslimited.io,.io,maybe_available,2,42
-same time,sametime.com,.com,taken_or_active,2,42
-same time,sametime.ai,.ai,taken_or_active,2,42
-same time,sametime.io,.io,maybe_available,2,42
-forward pass,forwardpass.com,.com,taken_or_active,2,42
-forward pass,forwardpass.ai,.ai,taken_or_active,2,42
-forward pass,forwardpass.io,.io,taken_or_active,2,42
-three key,threekey.com,.com,taken_or_active,2,42
-three key,threekey.ai,.ai,taken_or_active,2,42
-three key,threekey.io,.io,taken_or_active,2,42
-phone control,phonecontrol.com,.com,taken_or_active,2,42
-phone control,phonecontrol.ai,.ai,maybe_available,2,42
-phone control,phonecontrol.io,.io,maybe_available,2,42
-learning linear,learninglinear.com,.com,maybe_available,2,42
-learning linear,learninglinear.ai,.ai,maybe_available,2,42
-learning linear,learninglinear.io,.io,maybe_available,2,42
-every token,everytoken.com,.com,maybe_available,2,42
-every token,everytoken.ai,.ai,taken_or_active,2,42
-every token,everytoken.io,.io,maybe_available,2,42
-framework turns,frameworkturns.com,.com,maybe_available,2,42
-framework turns,frameworkturns.ai,.ai,maybe_available,2,42
-framework turns,frameworkturns.io,.io,maybe_available,2,42
-address these,addressthese.com,.com,maybe_available,2,42
-address these,addressthese.ai,.ai,maybe_available,2,42
-address these,addressthese.io,.io,maybe_available,2,42
-score its,scoreits.com,.com,maybe_available,2,42
-score its,scoreits.ai,.ai,maybe_available,2,42
-score its,scoreits.io,.io,maybe_available,2,42
-visual policies,visualpolicies.com,.com,maybe_available,2,42
-visual policies,visualpolicies.ai,.ai,maybe_available,2,42
-visual policies,visualpolicies.io,.io,maybe_available,2,42
-global view,globalview.com,.com,taken_or_active,2,42
-global view,globalview.ai,.ai,taken_or_active,2,42
-global view,globalview.io,.io,taken_or_active,2,42
-every step,everystep.com,.com,taken_or_active,2,42
-every step,everystep.ai,.ai,taken_or_active,2,42
-every step,everystep.io,.io,maybe_available,2,42
-during training,duringtraining.com,.com,maybe_available,2,42
-during training,duringtraining.ai,.ai,maybe_available,2,42
-during training,duringtraining.io,.io,maybe_available,2,42
-both direct,bothdirect.com,.com,maybe_available,2,42
-both direct,bothdirect.ai,.ai,maybe_available,2,42
-both direct,bothdirect.io,.io,maybe_available,2,42
-direct indirect,directindirect.com,.com,taken_or_active,2,42
-direct indirect,directindirect.ai,.ai,maybe_available,2,42
-direct indirect,directindirect.io,.io,maybe_available,2,42
-image shared,imageshared.com,.com,maybe_available,2,42
-image shared,imageshared.ai,.ai,maybe_available,2,42
-image shared,imageshared.io,.io,maybe_available,2,42
-surface order,surfaceorder.com,.com,maybe_available,2,42
-surface order,surfaceorder.ai,.ai,maybe_available,2,42
-surface order,surfaceorder.io,.io,maybe_available,2,42
-scaling laws,scalinglaws.com,.com,maybe_available,2,42
-scaling laws,scalinglaws.ai,.ai,taken_or_active,2,42
-scaling laws,scalinglaws.io,.io,maybe_available,2,42
-view synthesis,viewsynthesis.com,.com,maybe_available,2,42
-view synthesis,viewsynthesis.ai,.ai,maybe_available,2,42
-view synthesis,viewsynthesis.io,.io,maybe_available,2,42
-yet existing,yetexisting.com,.com,maybe_available,2,42
-yet existing,yetexisting.ai,.ai,maybe_available,2,42
-yet existing,yetexisting.io,.io,maybe_available,2,42
-camera control,cameracontrol.com,.com,taken_or_active,2,42
-camera control,cameracontrol.ai,.ai,maybe_available,2,42
-camera control,cameracontrol.io,.io,taken_or_active,2,42
-gradient flow,gradientflow.com,.com,taken_or_active,2,42
-gradient flow,gradientflow.ai,.ai,taken_or_active,2,42
-gradient flow,gradientflow.io,.io,taken_or_active,2,42
-invariant set,invariantset.com,.com,maybe_available,2,42
-invariant set,invariantset.ai,.ai,maybe_available,2,42
-invariant set,invariantset.io,.io,maybe_available,2,42
-speech language,speechlanguage.com,.com,maybe_available,2,42
-speech language,speechlanguage.ai,.ai,maybe_available,2,42
-speech language,speechlanguage.io,.io,maybe_available,2,42
-eeg corpus,eegcorpus.com,.com,maybe_available,2,42
-eeg corpus,eegcorpus.ai,.ai,maybe_available,2,42
-eeg corpus,eegcorpus.io,.io,maybe_available,2,42
-corpus imagined,corpusimagined.com,.com,maybe_available,2,42
-corpus imagined,corpusimagined.ai,.ai,maybe_available,2,42
-corpus imagined,corpusimagined.io,.io,maybe_available,2,42
-speech moroccan,speechmoroccan.com,.com,maybe_available,2,42
-speech moroccan,speechmoroccan.ai,.ai,maybe_available,2,42
-speech moroccan,speechmoroccan.io,.io,maybe_available,2,42
-moroccan darija,moroccandarija.com,.com,taken_or_active,2,42
-moroccan darija,moroccandarija.ai,.ai,maybe_available,2,42
-moroccan darija,moroccandarija.io,.io,maybe_available,2,42
-prediction set,predictionset.com,.com,maybe_available,2,42
-prediction set,predictionset.ai,.ai,maybe_available,2,42
-prediction set,predictionset.io,.io,maybe_available,2,42
-often require,oftenrequire.com,.com,maybe_available,2,42
-often require,oftenrequire.ai,.ai,maybe_available,2,42
-often require,oftenrequire.io,.io,maybe_available,2,42
-absolute damage,absolutedamage.com,.com,maybe_available,2,42
-absolute damage,absolutedamage.ai,.ai,maybe_available,2,42
-absolute damage,absolutedamage.io,.io,maybe_available,2,42
-pull requests,pullrequests.com,.com,taken_or_active,2,42
-pull requests,pullrequests.ai,.ai,maybe_available,2,42
-pull requests,pullrequests.io,.io,maybe_available,2,42
-compared three,comparedthree.com,.com,maybe_available,2,42
-compared three,comparedthree.ai,.ai,maybe_available,2,42
-compared three,comparedthree.io,.io,maybe_available,2,42
-safety world,safetyworld.com,.com,taken_or_active,2,42
-safety world,safetyworld.ai,.ai,maybe_available,2,42
-safety world,safetyworld.io,.io,maybe_available,2,42
-low-light image,lowlightimage.com,.com,maybe_available,2,42
-low-light image,lowlightimage.ai,.ai,maybe_available,2,42
-low-light image,lowlightimage.io,.io,maybe_available,2,42
-usc aihub,uscaihub.com,.com,maybe_available,2,42
-usc aihub,uscaihub.ai,.ai,maybe_available,2,42
-usc aihub,uscaihub.io,.io,maybe_available,2,42
-strong promise,strongpromise.com,.com,taken_or_active,2,42
-strong promise,strongpromise.ai,.ai,maybe_available,2,42
-strong promise,strongpromise.io,.io,maybe_available,2,42
-always appear,alwaysappear.com,.com,maybe_available,2,42
-always appear,alwaysappear.ai,.ai,maybe_available,2,42
-always appear,alwaysappear.io,.io,maybe_available,2,42
-latent actions,latentactions.com,.com,taken_or_active,2,42
-latent actions,latentactions.ai,.ai,maybe_available,2,42
-latent actions,latentactions.io,.io,maybe_available,2,42
-latent action,latentaction.com,.com,taken_or_active,2,42
-latent action,latentaction.ai,.ai,taken_or_active,2,42
-latent action,latentaction.io,.io,maybe_available,2,42
-low-rank image,lowrankimage.com,.com,maybe_available,2,42
-low-rank image,lowrankimage.ai,.ai,maybe_available,2,42
-low-rank image,lowrankimage.io,.io,maybe_available,2,42
-image denoising,imagedenoising.com,.com,taken_or_active,2,42
-image denoising,imagedenoising.ai,.ai,maybe_available,2,42
-image denoising,imagedenoising.io,.io,maybe_available,2,42
-clinical trial,clinicaltrial.com,.com,taken_or_active,2,42
-clinical trial,clinicaltrial.ai,.ai,taken_or_active,2,42
-clinical trial,clinicaltrial.io,.io,taken_or_active,2,42
-change across,changeacross.com,.com,maybe_available,2,42
-change across,changeacross.ai,.ai,maybe_available,2,42
-change across,changeacross.io,.io,maybe_available,2,42
-pareto front,paretofront.com,.com,taken_or_active,2,42
-pareto front,paretofront.ai,.ai,maybe_available,2,42
-pareto front,paretofront.io,.io,maybe_available,2,42
-visual token,visualtoken.com,.com,taken_or_active,2,42
-visual token,visualtoken.ai,.ai,maybe_available,2,42
-visual token,visualtoken.io,.io,maybe_available,2,42
-graph structure shift,graphstructureshift.com,.com,maybe_available,2,35
-graph structure shift,graphstructureshift.ai,.ai,maybe_available,2,35
-graph structure shift,graphstructureshift.io,.io,maybe_available,2,35
-browser cpu gpu,browsercpugpu.com,.com,maybe_available,1,35
-browser cpu gpu,browsercpugpu.ai,.ai,maybe_available,1,35
-browser cpu gpu,browsercpugpu.io,.io,maybe_available,1,35
-different sources,differentsources.com,.com,taken_or_active,2,34
-different sources,differentsources.ai,.ai,maybe_available,2,34
-different sources,differentsources.io,.io,maybe_available,2,34
-existing methods,existingmethods.com,.com,maybe_available,2,34
-existing methods,existingmethods.ai,.ai,maybe_available,2,34
-existing methods,existingmethods.io,.io,maybe_available,2,34
-across timesteps,acrosstimesteps.com,.com,maybe_available,2,34
-across timesteps,acrosstimesteps.ai,.ai,maybe_available,2,34
-across timesteps,acrosstimesteps.io,.io,maybe_available,2,34
-training expressive,trainingexpressive.com,.com,maybe_available,2,34
-training expressive,trainingexpressive.ai,.ai,maybe_available,2,34
-training expressive,trainingexpressive.io,.io,maybe_available,2,34
-diffusion emerged,diffusionemerged.com,.com,maybe_available,2,34
-diffusion emerged,diffusionemerged.ai,.ai,maybe_available,2,34
-diffusion emerged,diffusionemerged.io,.io,maybe_available,2,34
-however existing,howeverexisting.com,.com,maybe_available,2,34
-however existing,howeverexisting.ai,.ai,maybe_available,2,34
-however existing,howeverexisting.io,.io,maybe_available,2,34
-remains challenging,remainschallenging.com,.com,maybe_available,2,34
-remains challenging,remainschallenging.ai,.ai,maybe_available,2,34
-remains challenging,remainschallenging.io,.io,maybe_available,2,34
-failure prediction,failureprediction.com,.com,taken_or_active,2,34
-failure prediction,failureprediction.ai,.ai,maybe_available,2,34
-failure prediction,failureprediction.io,.io,maybe_available,2,34
-relationships among,relationshipsamong.com,.com,maybe_available,2,34
-relationships among,relationshipsamong.ai,.ai,maybe_available,2,34
-relationships among,relationshipsamong.io,.io,maybe_available,2,34
-during execution,duringexecution.com,.com,maybe_available,2,34
-during execution,duringexecution.ai,.ai,maybe_available,2,34
-during execution,duringexecution.io,.io,maybe_available,2,34
-individual objects,individualobjects.com,.com,maybe_available,2,34
-individual objects,individualobjects.ai,.ai,maybe_available,2,34
-individual objects,individualobjects.io,.io,maybe_available,2,34
-residual networks,residualnetworks.com,.com,taken_or_active,2,34
-residual networks,residualnetworks.ai,.ai,maybe_available,2,34
-residual networks,residualnetworks.io,.io,maybe_available,2,34
-video generation,videogeneration.com,.com,taken_or_active,2,34
-video generation,videogeneration.ai,.ai,taken_or_active,2,34
-video generation,videogeneration.io,.io,taken_or_active,2,34
-question answering,questionanswering.com,.com,taken_or_active,2,34
-question answering,questionanswering.ai,.ai,maybe_available,2,34
-question answering,questionanswering.io,.io,maybe_available,2,34
-linear recurrent,linearrecurrent.com,.com,maybe_available,2,34
-linear recurrent,linearrecurrent.ai,.ai,maybe_available,2,34
-linear recurrent,linearrecurrent.io,.io,maybe_available,2,34
-recurrent networks,recurrentnetworks.com,.com,taken_or_active,2,34
-recurrent networks,recurrentnetworks.ai,.ai,maybe_available,2,34
-recurrent networks,recurrentnetworks.io,.io,maybe_available,2,34
-temporal responses,temporalresponses.com,.com,maybe_available,2,34
-temporal responses,temporalresponses.ai,.ai,maybe_available,2,34
-temporal responses,temporalresponses.io,.io,maybe_available,2,34
-language co-design,languagecodesign.com,.com,maybe_available,2,34
-language co-design,languagecodesign.ai,.ai,maybe_available,2,34
-language co-design,languagecodesign.io,.io,maybe_available,2,34
-text simplification,textsimplification.com,.com,maybe_available,2,34
-text simplification,textsimplification.ai,.ai,maybe_available,2,34
-text simplification,textsimplification.io,.io,maybe_available,2,34
-token probabilities,tokenprobabilities.com,.com,maybe_available,2,34
-token probabilities,tokenprobabilities.ai,.ai,maybe_available,2,34
-token probabilities,tokenprobabilities.io,.io,maybe_available,2,34
-speculative decoding,speculativedecoding.com,.com,taken_or_active,2,34
-speculative decoding,speculativedecoding.ai,.ai,maybe_available,2,34
-speculative decoding,speculativedecoding.io,.io,maybe_available,2,34
-glance global-local,glancegloballocal.com,.com,maybe_available,2,34
-glance global-local,glancegloballocal.ai,.ai,maybe_available,2,34
-glance global-local,glancegloballocal.io,.io,maybe_available,2,34
-alignment neural,alignmentneural.com,.com,maybe_available,2,34
-alignment neural,alignmentneural.ai,.ai,maybe_available,2,34
-alignment neural,alignmentneural.io,.io,maybe_available,2,34
-sparse transcoder,sparsetranscoder.com,.com,maybe_available,2,34
-sparse transcoder,sparsetranscoder.ai,.ai,maybe_available,2,34
-sparse transcoder,sparsetranscoder.io,.io,maybe_available,2,34
-articulated speech,articulatedspeech.com,.com,maybe_available,2,34
-articulated speech,articulatedspeech.ai,.ai,maybe_available,2,34
-articulated speech,articulatedspeech.io,.io,maybe_available,2,34
-reproducible decoding,reproducibledecoding.com,.com,maybe_available,2,34
-reproducible decoding,reproducibledecoding.ai,.ai,maybe_available,2,34
-reproducible decoding,reproducibledecoding.io,.io,maybe_available,2,34
-decoding benchmark,decodingbenchmark.com,.com,maybe_available,2,34
-decoding benchmark,decodingbenchmark.ai,.ai,maybe_available,2,34
-decoding benchmark,decodingbenchmark.io,.io,maybe_available,2,34
-balanced accuracy,balancedaccuracy.com,.com,maybe_available,2,34
-balanced accuracy,balancedaccuracy.ai,.ai,maybe_available,2,34
-balanced accuracy,balancedaccuracy.io,.io,maybe_available,2,34
-label proportions,labelproportions.com,.com,maybe_available,2,34
-label proportions,labelproportions.ai,.ai,maybe_available,2,34
-label proportions,labelproportions.io,.io,maybe_available,2,34
-spatial priorities,spatialpriorities.com,.com,maybe_available,2,34
-spatial priorities,spatialpriorities.ai,.ai,maybe_available,2,34
-spatial priorities,spatialpriorities.io,.io,maybe_available,2,34
-numerical replay,numericalreplay.com,.com,maybe_available,2,34
-numerical replay,numericalreplay.ai,.ai,maybe_available,2,34
-numerical replay,numericalreplay.io,.io,maybe_available,2,34
-further improvements,furtherimprovements.com,.com,maybe_available,2,34
-further improvements,furtherimprovements.ai,.ai,maybe_available,2,34
-further improvements,furtherimprovements.io,.io,maybe_available,2,34
-imitation learning,imitationlearning.com,.com,taken_or_active,2,34
-imitation learning,imitationlearning.ai,.ai,maybe_available,2,34
-imitation learning,imitationlearning.io,.io,maybe_available,2,34
-koopman operator,koopmanoperator.com,.com,taken_or_active,2,34
-koopman operator,koopmanoperator.ai,.ai,maybe_available,2,34
-koopman operator,koopmanoperator.io,.io,maybe_available,2,34
-operator methods,operatormethods.com,.com,maybe_available,2,34
-operator methods,operatormethods.ai,.ai,maybe_available,2,34
-operator methods,operatormethods.io,.io,maybe_available,2,34
-observable space,observablespace.com,.com,maybe_available,2,34
-observable space,observablespace.ai,.ai,taken_or_active,2,34
-observable space,observablespace.io,.io,maybe_available,2,34
-post-fix specificity,postfixspecificity.com,.com,maybe_available,2,34
-post-fix specificity,postfixspecificity.ai,.ai,maybe_available,2,34
-post-fix specificity,postfixspecificity.io,.io,maybe_available,2,34
-velocity control,velocitycontrol.com,.com,taken_or_active,2,34
-velocity control,velocitycontrol.ai,.ai,maybe_available,2,34
-velocity control,velocitycontrol.io,.io,maybe_available,2,34
-revision history,revisionhistory.com,.com,taken_or_active,2,34
-revision history,revisionhistory.ai,.ai,maybe_available,2,34
-revision history,revisionhistory.io,.io,maybe_available,2,34
-outpatient neurology,outpatientneurology.com,.com,maybe_available,2,34
-outpatient neurology,outpatientneurology.ai,.ai,maybe_available,2,34
-outpatient neurology,outpatientneurology.io,.io,maybe_available,2,34
-network verification,networkverification.com,.com,taken_or_active,2,34
-network verification,networkverification.ai,.ai,maybe_available,2,34
-network verification,networkverification.io,.io,maybe_available,2,34
-distributed -crown,distributedcrown.com,.com,maybe_available,2,34
-distributed -crown,distributedcrown.ai,.ai,maybe_available,2,34
-distributed -crown,distributedcrown.io,.io,maybe_available,2,34
+modalities data,modalitiesdata.com,.com,maybe_available,2,42
+modalities data,modalitiesdata.ai,.ai,maybe_available,2,42
+modalities data,modalitiesdata.io,.io,maybe_available,2,42
+mental code,mentalcode.com,.com,taken_or_active,2,42
+mental code,mentalcode.ai,.ai,taken_or_active,2,42
+mental code,mentalcode.io,.io,maybe_available,2,42
+here introduce,hereintroduce.com,.com,maybe_available,2,42
+here introduce,hereintroduce.ai,.ai,maybe_available,2,42
+here introduce,hereintroduce.io,.io,maybe_available,2,42
+research tasks,researchtasks.com,.com,taken_or_active,2,42
+research tasks,researchtasks.ai,.ai,maybe_available,2,42
+research tasks,researchtasks.io,.io,maybe_available,2,42
+tasks existing,tasksexisting.com,.com,maybe_available,2,42
+tasks existing,tasksexisting.ai,.ai,maybe_available,2,42
+tasks existing,tasksexisting.io,.io,maybe_available,2,42
+same events,sameevents.com,.com,maybe_available,2,42
+same events,sameevents.ai,.ai,maybe_available,2,42
+same events,sameevents.io,.io,maybe_available,2,42
+events across,eventsacross.com,.com,maybe_available,2,42
+events across,eventsacross.ai,.ai,maybe_available,2,42
+events across,eventsacross.io,.io,maybe_available,2,42
+visual modality,visualmodality.com,.com,maybe_available,2,42
+visual modality,visualmodality.ai,.ai,maybe_available,2,42
+visual modality,visualmodality.io,.io,maybe_available,2,42
+inductive bias,inductivebias.com,.com,taken_or_active,2,42
+inductive bias,inductivebias.ai,.ai,maybe_available,2,42
+inductive bias,inductivebias.io,.io,maybe_available,2,42
+fall short,fallshort.com,.com,taken_or_active,2,42
+fall short,fallshort.ai,.ai,maybe_available,2,42
+fall short,fallshort.io,.io,maybe_available,2,42
+deep learning,deeplearning.com,.com,taken_or_active,2,42
+deep learning,deeplearning.ai,.ai,taken_or_active,2,42
+deep learning,deeplearning.io,.io,taken_or_active,2,42
+neural operator,neuraloperator.com,.com,maybe_available,2,42
+neural operator,neuraloperator.ai,.ai,taken_or_active,2,42
+neural operator,neuraloperator.io,.io,maybe_available,2,42
+binary patterns,binarypatterns.com,.com,taken_or_active,2,42
+binary patterns,binarypatterns.ai,.ai,maybe_available,2,42
+binary patterns,binarypatterns.io,.io,maybe_available,2,42
+full rollouts,fullrollouts.com,.com,maybe_available,2,42
+full rollouts,fullrollouts.ai,.ai,maybe_available,2,42
+full rollouts,fullrollouts.io,.io,maybe_available,2,42
+lengths turn,lengthsturn.com,.com,maybe_available,2,42
+lengths turn,lengthsturn.ai,.ai,maybe_available,2,42
+lengths turn,lengthsturn.io,.io,maybe_available,2,42
+turn angles,turnangles.com,.com,maybe_available,2,42
+turn angles,turnangles.ai,.ai,maybe_available,2,42
+turn angles,turnangles.io,.io,maybe_available,2,42
+maneuver type,maneuvertype.com,.com,maybe_available,2,42
+maneuver type,maneuvertype.ai,.ai,maybe_available,2,42
+maneuver type,maneuvertype.io,.io,maybe_available,2,42
+learning curve,learningcurve.com,.com,taken_or_active,2,42
+learning curve,learningcurve.ai,.ai,taken_or_active,2,42
+learning curve,learningcurve.io,.io,taken_or_active,2,42
+data collection,datacollection.com,.com,taken_or_active,2,42
+data collection,datacollection.ai,.ai,taken_or_active,2,42
+data collection,datacollection.io,.io,taken_or_active,2,42
+learning curves,learningcurves.com,.com,taken_or_active,2,42
+learning curves,learningcurves.ai,.ai,maybe_available,2,42
+learning curves,learningcurves.io,.io,maybe_available,2,42
+style thinking,stylethinking.com,.com,maybe_available,2,42
+style thinking,stylethinking.ai,.ai,maybe_available,2,42
+style thinking,stylethinking.io,.io,maybe_available,2,42
+across three,acrossthree.com,.com,maybe_available,2,42
+across three,acrossthree.ai,.ai,maybe_available,2,42
+across three,acrossthree.io,.io,maybe_available,2,42
+address problem,addressproblem.com,.com,maybe_available,2,42
+address problem,addressproblem.ai,.ai,maybe_available,2,42
+address problem,addressproblem.io,.io,maybe_available,2,42
+spiking neural,spikingneural.com,.com,taken_or_active,2,42
+spiking neural,spikingneural.ai,.ai,maybe_available,2,42
+spiking neural,spikingneural.io,.io,maybe_available,2,42
+wild ginseng,wildginseng.com,.com,taken_or_active,2,42
+wild ginseng,wildginseng.ai,.ai,maybe_available,2,42
+wild ginseng,wildginseng.io,.io,maybe_available,2,42
+point clouds,pointclouds.com,.com,maybe_available,2,42
+point clouds,pointclouds.ai,.ai,maybe_available,2,42
+point clouds,pointclouds.io,.io,maybe_available,2,42
+gibbs sampling,gibbssampling.com,.com,maybe_available,2,42
+gibbs sampling,gibbssampling.ai,.ai,maybe_available,2,42
+gibbs sampling,gibbssampling.io,.io,maybe_available,2,42
+much usable,muchusable.com,.com,maybe_available,2,42
+much usable,muchusable.ai,.ai,maybe_available,2,42
+much usable,muchusable.io,.io,maybe_available,2,42
+dense video,densevideo.com,.com,maybe_available,2,42
+dense video,densevideo.ai,.ai,maybe_available,2,42
+dense video,densevideo.io,.io,maybe_available,2,42
+video directed,videodirected.com,.com,maybe_available,2,42
+video directed,videodirected.ai,.ai,maybe_available,2,42
+video directed,videodirected.io,.io,maybe_available,2,42
+directed scene,directedscene.com,.com,maybe_available,2,42
+directed scene,directedscene.ai,.ai,maybe_available,2,42
+directed scene,directedscene.io,.io,maybe_available,2,42
+linear networks,linearnetworks.com,.com,taken_or_active,2,42
+linear networks,linearnetworks.ai,.ai,maybe_available,2,42
+linear networks,linearnetworks.io,.io,maybe_available,2,42
+global minimum,globalminimum.com,.com,taken_or_active,2,42
+global minimum,globalminimum.ai,.ai,maybe_available,2,42
+global minimum,globalminimum.io,.io,maybe_available,2,42
+text generated,textgenerated.com,.com,taken_or_active,2,42
+text generated,textgenerated.ai,.ai,maybe_available,2,42
+text generated,textgenerated.io,.io,maybe_available,2,42
+selective state,selectivestate.com,.com,taken_or_active,2,42
+selective state,selectivestate.ai,.ai,maybe_available,2,42
+selective state,selectivestate.io,.io,maybe_available,2,42
+apple silicon,applesilicon.com,.com,taken_or_active,2,42
+apple silicon,applesilicon.ai,.ai,maybe_available,2,42
+apple silicon,applesilicon.io,.io,maybe_available,2,42
+flectar mail,flectarmail.com,.com,maybe_available,2,42
+flectar mail,flectarmail.ai,.ai,maybe_available,2,42
+flectar mail,flectarmail.io,.io,maybe_available,2,42
+representation learning,representationlearning.com,.com,taken_or_active,4,40
+representation learning,representationlearning.ai,.ai,maybe_available,4,40
+representation learning,representationlearning.io,.io,maybe_available,4,40
+artificial intelligence,artificialintelligence.com,.com,taken_or_active,4,40
+artificial intelligence,artificialintelligence.ai,.ai,taken_or_active,4,40
+artificial intelligence,artificialintelligence.io,.io,taken_or_active,4,40
+reinforcement learning,reinforcementlearning.com,.com,taken_or_active,4,40
+reinforcement learning,reinforcementlearning.ai,.ai,taken_or_active,4,40
+reinforcement learning,reinforcementlearning.io,.io,maybe_available,4,40
+agents audit redis,agentsauditredis.com,.com,maybe_available,1,36
+agents audit redis,agentsauditredis.ai,.ai,maybe_available,1,36
+agents audit redis,agentsauditredis.io,.io,maybe_available,1,36
+robust quantum kernel,robustquantumkernel.com,.com,maybe_available,2,35
+robust quantum kernel,robustquantumkernel.ai,.ai,maybe_available,2,35
+robust quantum kernel,robustquantumkernel.io,.io,maybe_available,2,35
+directed scene graphs,directedscenegraphs.com,.com,maybe_available,2,35
+directed scene graphs,directedscenegraphs.ai,.ai,maybe_available,2,35
+directed scene graphs,directedscenegraphs.io,.io,maybe_available,2,35
+agent gaming gpu,agentgaminggpu.com,.com,maybe_available,1,35
+agent gaming gpu,agentgaminggpu.ai,.ai,maybe_available,1,35
+agent gaming gpu,agentgaminggpu.io,.io,maybe_available,1,35
+function coordinates,functioncoordinates.com,.com,maybe_available,2,34
+function coordinates,functioncoordinates.ai,.ai,maybe_available,2,34
+function coordinates,functioncoordinates.io,.io,maybe_available,2,34
+partial training,partialtraining.com,.com,maybe_available,2,34
+partial training,partialtraining.ai,.ai,maybe_available,2,34
+partial training,partialtraining.io,.io,maybe_available,2,34
+dynamics however,dynamicshowever.com,.com,maybe_available,2,34
+dynamics however,dynamicshowever.ai,.ai,maybe_available,2,34
+dynamics however,dynamicshowever.io,.io,maybe_available,2,34
+matrix manifolds,matrixmanifolds.com,.com,maybe_available,2,34
+matrix manifolds,matrixmanifolds.ai,.ai,maybe_available,2,34
+matrix manifolds,matrixmanifolds.io,.io,maybe_available,2,34
+denoising predictive,denoisingpredictive.com,.com,maybe_available,2,34
+denoising predictive,denoisingpredictive.ai,.ai,maybe_available,2,34
+denoising predictive,denoisingpredictive.io,.io,maybe_available,2,34
+observations actions,observationsactions.com,.com,maybe_available,2,34
+observations actions,observationsactions.ai,.ai,maybe_available,2,34
+observations actions,observationsactions.io,.io,maybe_available,2,34
+stochastic world,stochasticworld.com,.com,taken_or_active,2,34
+stochastic world,stochasticworld.ai,.ai,maybe_available,2,34
+stochastic world,stochasticworld.io,.io,maybe_available,2,34
+learned end end,learnedendend.com,.com,maybe_available,2,34
+learned end end,learnedendend.ai,.ai,maybe_available,2,34
+learned end end,learnedendend.io,.io,maybe_available,2,34
+parkinsonian gait,parkinsoniangait.com,.com,maybe_available,2,34
+parkinsonian gait,parkinsoniangait.ai,.ai,maybe_available,2,34
+parkinsonian gait,parkinsoniangait.io,.io,maybe_available,2,34
+pretrained motion,pretrainedmotion.com,.com,maybe_available,2,34
+pretrained motion,pretrainedmotion.ai,.ai,maybe_available,2,34
+pretrained motion,pretrainedmotion.io,.io,maybe_available,2,34
+these measurements,thesemeasurements.com,.com,maybe_available,2,34
+these measurements,thesemeasurements.ai,.ai,maybe_available,2,34
+these measurements,thesemeasurements.io,.io,maybe_available,2,34
+while preserving,whilepreserving.com,.com,maybe_available,2,34
+while preserving,whilepreserving.ai,.ai,maybe_available,2,34
+while preserving,whilepreserving.io,.io,maybe_available,2,34
+features causally,featurescausally.com,.com,maybe_available,2,34
+features causally,featurescausally.ai,.ai,maybe_available,2,34
+features causally,featurescausally.io,.io,maybe_available,2,34
+sparse autoencoders,sparseautoencoders.com,.com,maybe_available,2,34
+sparse autoencoders,sparseautoencoders.ai,.ai,maybe_available,2,34
+sparse autoencoders,sparseautoencoders.io,.io,maybe_available,2,34
+autoencoders saes,autoencoderssaes.com,.com,maybe_available,2,34
+autoencoders saes,autoencoderssaes.ai,.ai,maybe_available,2,34
+autoencoders saes,autoencoderssaes.io,.io,maybe_available,2,34
 distribution shift,distributionshift.com,.com,maybe_available,2,34
 distribution shift,distributionshift.ai,.ai,maybe_available,2,34
 distribution shift,distributionshift.io,.io,maybe_available,2,34
-across alzheimer,acrossalzheimer.com,.com,maybe_available,2,34
-across alzheimer,acrossalzheimer.ai,.ai,maybe_available,2,34
-across alzheimer,acrossalzheimer.io,.io,maybe_available,2,34
-alzheimer disease,alzheimerdisease.com,.com,taken_or_active,2,34
-alzheimer disease,alzheimerdisease.ai,.ai,maybe_available,2,34
-alzheimer disease,alzheimerdisease.io,.io,maybe_available,2,34
-disease continuum,diseasecontinuum.com,.com,maybe_available,2,34
-disease continuum,diseasecontinuum.ai,.ai,maybe_available,2,34
-disease continuum,diseasecontinuum.io,.io,maybe_available,2,34
-national elections,nationalelections.com,.com,taken_or_active,2,34
-national elections,nationalelections.ai,.ai,maybe_available,2,34
-national elections,nationalelections.io,.io,maybe_available,2,34
-unified pairwise,unifiedpairwise.com,.com,maybe_available,2,34
-unified pairwise,unifiedpairwise.ai,.ai,maybe_available,2,34
-unified pairwise,unifiedpairwise.io,.io,maybe_available,2,34
-pairwise distribution,pairwisedistribution.com,.com,maybe_available,2,34
-pairwise distribution,pairwisedistribution.ai,.ai,maybe_available,2,34
-pairwise distribution,pairwisedistribution.io,.io,maybe_available,2,34
-matching framework,matchingframework.com,.com,maybe_available,2,34
-matching framework,matchingframework.ai,.ai,maybe_available,2,34
-matching framework,matchingframework.io,.io,maybe_available,2,34
-domain adaptation,domainadaptation.com,.com,taken_or_active,2,34
-domain adaptation,domainadaptation.ai,.ai,maybe_available,2,34
-domain adaptation,domainadaptation.io,.io,maybe_available,2,34
-flow-based slice,flowbasedslice.com,.com,maybe_available,2,34
-flow-based slice,flowbasedslice.ai,.ai,maybe_available,2,34
-flow-based slice,flowbasedslice.io,.io,maybe_available,2,34
-masked diffusion,maskeddiffusion.com,.com,maybe_available,2,34
-masked diffusion,maskeddiffusion.ai,.ai,maybe_available,2,34
-masked diffusion,maskeddiffusion.io,.io,maybe_available,2,34
-learning dynamics,learningdynamics.com,.com,taken_or_active,2,34
-learning dynamics,learningdynamics.ai,.ai,maybe_available,2,34
-learning dynamics,learningdynamics.io,.io,maybe_available,2,34
-dynamics recurrent,dynamicsrecurrent.com,.com,maybe_available,2,34
-dynamics recurrent,dynamicsrecurrent.ai,.ai,maybe_available,2,34
-dynamics recurrent,dynamicsrecurrent.io,.io,maybe_available,2,34
-recurrent neural,recurrentneural.com,.com,taken_or_active,2,34
-recurrent neural,recurrentneural.ai,.ai,maybe_available,2,34
-recurrent neural,recurrentneural.io,.io,maybe_available,2,34
-two-stage llm-driven,twostagellmdriven.com,.com,maybe_available,2,34
-two-stage llm-driven,twostagellmdriven.ai,.ai,maybe_available,2,34
-two-stage llm-driven,twostagellmdriven.io,.io,maybe_available,2,34
-generalized framework,generalizedframework.com,.com,maybe_available,2,34
-generalized framework,generalizedframework.ai,.ai,maybe_available,2,34
-generalized framework,generalizedframework.io,.io,maybe_available,2,34
-skip connections,skipconnections.com,.com,maybe_available,2,34
-skip connections,skipconnections.ai,.ai,maybe_available,2,34
-skip connections,skipconnections.io,.io,maybe_available,2,34
-end-to-end mechanical,endtoendmechanical.com,.com,maybe_available,2,34
-end-to-end mechanical,endtoendmechanical.ai,.ai,maybe_available,2,34
-end-to-end mechanical,endtoendmechanical.io,.io,maybe_available,2,34
-drivezip geometry-,drivezipgeometry.com,.com,maybe_available,2,34
-drivezip geometry-,drivezipgeometry.ai,.ai,maybe_available,2,34
-drivezip geometry-,drivezipgeometry.io,.io,maybe_available,2,34
-token compression,tokencompression.com,.com,taken_or_active,2,34
-token compression,tokencompression.ai,.ai,maybe_available,2,34
-token compression,tokencompression.io,.io,maybe_available,2,34
+remains challenging,remainschallenging.com,.com,maybe_available,2,34
+remains challenging,remainschallenging.ai,.ai,maybe_available,2,34
+remains challenging,remainschallenging.io,.io,maybe_available,2,34
+molecular systems,molecularsystems.com,.com,taken_or_active,2,34
+molecular systems,molecularsystems.ai,.ai,maybe_available,2,34
+molecular systems,molecularsystems.io,.io,maybe_available,2,34
+gender-predict open,genderpredictopen.com,.com,maybe_available,2,34
+gender-predict open,genderpredictopen.ai,.ai,maybe_available,2,34
+gender-predict open,genderpredictopen.io,.io,maybe_available,2,34
+emotion annotation,emotionannotation.com,.com,maybe_available,2,34
+emotion annotation,emotionannotation.ai,.ai,maybe_available,2,34
+emotion annotation,emotionannotation.io,.io,maybe_available,2,34
+sentiment analysis,sentimentanalysis.com,.com,taken_or_active,2,34
+sentiment analysis,sentimentanalysis.ai,.ai,taken_or_active,2,34
+sentiment analysis,sentimentanalysis.io,.io,maybe_available,2,34
+learned behavior,learnedbehavior.com,.com,taken_or_active,2,34
+learned behavior,learnedbehavior.ai,.ai,maybe_available,2,34
+learned behavior,learnedbehavior.io,.io,maybe_available,2,34
+ambient authority,ambientauthority.com,.com,taken_or_active,2,34
+ambient authority,ambientauthority.ai,.ai,maybe_available,2,34
+ambient authority,ambientauthority.io,.io,maybe_available,2,34
+planning through,planningthrough.com,.com,maybe_available,2,34
+planning through,planningthrough.ai,.ai,maybe_available,2,34
+planning through,planningthrough.io,.io,maybe_available,2,34
+existing methods,existingmethods.com,.com,maybe_available,2,34
+existing methods,existingmethods.ai,.ai,maybe_available,2,34
+existing methods,existingmethods.io,.io,maybe_available,2,34
+keypoints sequence,keypointssequence.com,.com,maybe_available,2,34
+keypoints sequence,keypointssequence.ai,.ai,maybe_available,2,34
+keypoints sequence,keypointssequence.io,.io,maybe_available,2,34
+different modalities,differentmodalities.com,.com,maybe_available,2,34
+different modalities,differentmodalities.ai,.ai,maybe_available,2,34
+different modalities,differentmodalities.io,.io,maybe_available,2,34
+dataset benchmark,datasetbenchmark.com,.com,maybe_available,2,34
+dataset benchmark,datasetbenchmark.ai,.ai,maybe_available,2,34
+dataset benchmark,datasetbenchmark.io,.io,maybe_available,2,34
+archaeological texts,archaeologicaltexts.com,.com,maybe_available,2,34
+archaeological texts,archaeologicaltexts.ai,.ai,maybe_available,2,34
+archaeological texts,archaeologicaltexts.io,.io,maybe_available,2,34
+leverage pretraining,leveragepretraining.com,.com,maybe_available,2,34
+leverage pretraining,leveragepretraining.ai,.ai,maybe_available,2,34
+leverage pretraining,leveragepretraining.io,.io,maybe_available,2,34
+pretraining quickly,pretrainingquickly.com,.com,maybe_available,2,34
+pretraining quickly,pretrainingquickly.ai,.ai,maybe_available,2,34
+pretraining quickly,pretrainingquickly.io,.io,maybe_available,2,34
+recorded history,recordedhistory.com,.com,maybe_available,2,34
+recorded history,recordedhistory.ai,.ai,maybe_available,2,34
+recorded history,recordedhistory.io,.io,maybe_available,2,34
+blind screen-reader,blindscreenreader.com,.com,maybe_available,2,34
+blind screen-reader,blindscreenreader.ai,.ai,maybe_available,2,34
+blind screen-reader,blindscreenreader.io,.io,maybe_available,2,34
+screen-reader users,screenreaderusers.com,.com,maybe_available,2,34
+screen-reader users,screenreaderusers.ai,.ai,maybe_available,2,34
+screen-reader users,screenreaderusers.io,.io,maybe_available,2,34
+technical report,technicalreport.com,.com,taken_or_active,2,34
+technical report,technicalreport.ai,.ai,maybe_available,2,34
+technical report,technicalreport.io,.io,maybe_available,2,34
+evidence reinspection,evidencereinspection.com,.com,maybe_available,2,34
+evidence reinspection,evidencereinspection.ai,.ai,maybe_available,2,34
+evidence reinspection,evidencereinspection.io,.io,maybe_available,2,34
+prediction retention,predictionretention.com,.com,maybe_available,2,34
+prediction retention,predictionretention.ai,.ai,maybe_available,2,34
+prediction retention,predictionretention.io,.io,maybe_available,2,34
+dreaming hopfield,dreaminghopfield.com,.com,maybe_available,2,34
+dreaming hopfield,dreaminghopfield.ai,.ai,maybe_available,2,34
+dreaming hopfield,dreaminghopfield.io,.io,maybe_available,2,34
+hopfield dynamics,hopfielddynamics.com,.com,maybe_available,2,34
+hopfield dynamics,hopfielddynamics.ai,.ai,maybe_available,2,34
+hopfield dynamics,hopfielddynamics.io,.io,maybe_available,2,34
+distillation without,distillationwithout.com,.com,maybe_available,2,34
+distillation without,distillationwithout.ai,.ai,maybe_available,2,34
+distillation without,distillationwithout.io,.io,maybe_available,2,34
+without completion,withoutcompletion.com,.com,maybe_available,2,34
+without completion,withoutcompletion.ai,.ai,maybe_available,2,34
+without completion,withoutcompletion.io,.io,maybe_available,2,34
+full vocabularies,fullvocabularies.com,.com,maybe_available,2,34
+full vocabularies,fullvocabularies.ai,.ai,maybe_available,2,34
+full vocabularies,fullvocabularies.io,.io,maybe_available,2,34
+vocabularies full,vocabulariesfull.com,.com,maybe_available,2,34
+vocabularies full,vocabulariesfull.ai,.ai,maybe_available,2,34
+vocabularies full,vocabulariesfull.io,.io,maybe_available,2,34
+teacher supervision,teachersupervision.com,.com,maybe_available,2,34
+teacher supervision,teachersupervision.ai,.ai,maybe_available,2,34
+teacher supervision,teachersupervision.io,.io,maybe_available,2,34
+vision-action policy,visionactionpolicy.com,.com,maybe_available,2,34
+vision-action policy,visionactionpolicy.ai,.ai,maybe_available,2,34
+vision-action policy,visionactionpolicy.io,.io,maybe_available,2,34
+straight lengths,straightlengths.com,.com,maybe_available,2,34
+straight lengths,straightlengths.ai,.ai,maybe_available,2,34
+straight lengths,straightlengths.io,.io,maybe_available,2,34
+conformal prediction,conformalprediction.com,.com,taken_or_active,2,34
+conformal prediction,conformalprediction.ai,.ai,taken_or_active,2,34
+conformal prediction,conformalprediction.io,.io,taken_or_active,2,34
+erroneous reasoning,erroneousreasoning.com,.com,maybe_available,2,34
+erroneous reasoning,erroneousreasoning.ai,.ai,maybe_available,2,34
+erroneous reasoning,erroneousreasoning.io,.io,maybe_available,2,34
+genomic language,genomiclanguage.com,.com,taken_or_active,2,34
+genomic language,genomiclanguage.ai,.ai,maybe_available,2,34
+genomic language,genomiclanguage.io,.io,maybe_available,2,34
+topological recurrent,topologicalrecurrent.com,.com,maybe_available,2,34
+topological recurrent,topologicalrecurrent.ai,.ai,maybe_available,2,34
+topological recurrent,topologicalrecurrent.io,.io,maybe_available,2,34
+data assimilation,dataassimilation.com,.com,taken_or_active,2,34
+data assimilation,dataassimilation.ai,.ai,maybe_available,2,34
+data assimilation,dataassimilation.io,.io,maybe_available,2,34
+renormalization group,renormalizationgroup.com,.com,maybe_available,2,34
+renormalization group,renormalizationgroup.ai,.ai,maybe_available,2,34
+renormalization group,renormalizationgroup.io,.io,maybe_available,2,34
+electricity price,electricityprice.com,.com,taken_or_active,2,34
+electricity price,electricityprice.ai,.ai,maybe_available,2,34
+electricity price,electricityprice.io,.io,maybe_available,2,34
+price forecasting,priceforecasting.com,.com,taken_or_active,2,34
+price forecasting,priceforecasting.ai,.ai,maybe_available,2,34
+price forecasting,priceforecasting.io,.io,maybe_available,2,34
+reservoir computing,reservoircomputing.com,.com,taken_or_active,2,34
+reservoir computing,reservoircomputing.ai,.ai,maybe_available,2,34
+reservoir computing,reservoircomputing.io,.io,maybe_available,2,34
+continual learning,continuallearning.com,.com,taken_or_active,2,34
+continual learning,continuallearning.ai,.ai,taken_or_active,2,34
+continual learning,continuallearning.io,.io,maybe_available,2,34
+usable scientific,usablescientific.com,.com,maybe_available,2,34
+usable scientific,usablescientific.ai,.ai,maybe_available,2,34
+usable scientific,usablescientific.io,.io,maybe_available,2,34
+scientific knowledge,scientificknowledge.com,.com,taken_or_active,2,34
+scientific knowledge,scientificknowledge.ai,.ai,taken_or_active,2,34
+scientific knowledge,scientificknowledge.io,.io,maybe_available,2,34
+knowledge zero-shot,knowledgezeroshot.com,.com,maybe_available,2,34
+knowledge zero-shot,knowledgezeroshot.ai,.ai,maybe_available,2,34
+knowledge zero-shot,knowledgezeroshot.io,.io,maybe_available,2,34
+causal representation,causalrepresentation.com,.com,maybe_available,2,34
+causal representation,causalrepresentation.ai,.ai,maybe_available,2,34
+causal representation,causalrepresentation.io,.io,maybe_available,2,34
+gradient descent,gradientdescent.com,.com,taken_or_active,2,34
+gradient descent,gradientdescent.ai,.ai,taken_or_active,2,34
+gradient descent,gradientdescent.io,.io,maybe_available,2,34
 infisical infisical,infisicalinfisical.com,.com,maybe_available,2,34
 infisical infisical,infisicalinfisical.ai,.ai,maybe_available,2,34
 infisical infisical,infisicalinfisical.io,.io,maybe_available,2,34
-organise life,organiselife.com,.com,taken_or_active,1,34
-organise life,organiselife.ai,.ai,maybe_available,1,34
-organise life,organiselife.io,.io,maybe_available,1,34
-life became,lifebecame.com,.com,maybe_available,1,34
-life became,lifebecame.ai,.ai,maybe_available,1,34
-life became,lifebecame.io,.io,maybe_available,1,34
-became weirdly,becameweirdly.com,.com,maybe_available,1,34
-became weirdly,becameweirdly.ai,.ai,maybe_available,1,34
-became weirdly,becameweirdly.io,.io,maybe_available,1,34
-run julia,runjulia.com,.com,maybe_available,1,34
-run julia,runjulia.ai,.ai,maybe_available,1,34
-run julia,runjulia.io,.io,maybe_available,1,34
-julia apps,juliaapps.com,.com,taken_or_active,1,34
-julia apps,juliaapps.ai,.ai,maybe_available,1,34
-julia apps,juliaapps.io,.io,maybe_available,1,34
-apps almost,appsalmost.com,.com,maybe_available,1,34
-apps almost,appsalmost.ai,.ai,maybe_available,1,34
-apps almost,appsalmost.io,.io,maybe_available,1,34
-almost as-is,almostasis.com,.com,maybe_available,1,34
-almost as-is,almostasis.ai,.ai,maybe_available,1,34
-almost as-is,almostasis.io,.io,maybe_available,1,34
-refloow air,refloowair.com,.com,maybe_available,1,34
-refloow air,refloowair.ai,.ai,maybe_available,1,34
-refloow air,refloowair.io,.io,maybe_available,1,34
-air quality,airquality.com,.com,taken_or_active,1,34
-air quality,airquality.ai,.ai,taken_or_active,1,34
-air quality,airquality.io,.io,maybe_available,1,34
-desktop air,desktopair.com,.com,taken_or_active,1,34
-desktop air,desktopair.ai,.ai,maybe_available,1,34
-desktop air,desktopair.io,.io,maybe_available,1,34
-air monitor,airmonitor.com,.com,taken_or_active,1,34
-air monitor,airmonitor.ai,.ai,taken_or_active,1,34
-air monitor,airmonitor.io,.io,maybe_available,1,34
-monitor sensor,monitorsensor.com,.com,maybe_available,1,34
-monitor sensor,monitorsensor.ai,.ai,maybe_available,1,34
-monitor sensor,monitorsensor.io,.io,maybe_available,1,34
-sensor hub,sensorhub.com,.com,taken_or_active,1,34
-sensor hub,sensorhub.ai,.ai,taken_or_active,1,34
-sensor hub,sensorhub.io,.io,taken_or_active,1,34
-lesson comes,lessoncomes.com,.com,maybe_available,1,34
-lesson comes,lessoncomes.ai,.ai,maybe_available,1,34
-lesson comes,lessoncomes.io,.io,maybe_available,1,34
-sex dolls,sexdolls.com,.com,taken_or_active,1,34
-sex dolls,sexdolls.ai,.ai,taken_or_active,1,34
-sex dolls,sexdolls.io,.io,maybe_available,1,34
-dolls romantic,dollsromantic.com,.com,maybe_available,1,34
-dolls romantic,dollsromantic.ai,.ai,maybe_available,1,34
-dolls romantic,dollsromantic.io,.io,maybe_available,1,34
-assistant works,assistantworks.com,.com,taken_or_active,1,34
-assistant works,assistantworks.ai,.ai,taken_or_active,1,34
-assistant works,assistantworks.io,.io,maybe_available,1,34
-works own,worksown.com,.com,maybe_available,1,34
-works own,worksown.ai,.ai,maybe_available,1,34
-works own,worksown.io,.io,maybe_available,1,34
-own notes,ownnotes.com,.com,taken_or_active,1,34
-own notes,ownnotes.ai,.ai,maybe_available,1,34
-own notes,ownnotes.io,.io,maybe_available,1,34
-distributionally robust,distributionallyrobust.com,.com,maybe_available,3,32
-distributionally robust,distributionallyrobust.ai,.ai,maybe_available,3,32
-distributionally robust,distributionallyrobust.io,.io,maybe_available,3,32
-co-design l2d,codesignl2d.com,.com,maybe_available,2,27
-co-design l2d,codesignl2d.ai,.ai,maybe_available,2,27
-co-design l2d,codesignl2d.io,.io,maybe_available,2,27
-let agent organise,letagentorganise.com,.com,maybe_available,1,27
-let agent organise,letagentorganise.ai,.ai,maybe_available,1,27
-let agent organise,letagentorganise.io,.io,maybe_available,1,27
-agent organise life,agentorganiselife.com,.com,maybe_available,1,27
-agent organise life,agentorganiselife.ai,.ai,maybe_available,1,27
-agent organise life,agentorganiselife.io,.io,maybe_available,1,27
-almost as-is browser,almostasisbrowser.com,.com,maybe_available,1,27
-almost as-is browser,almostasisbrowser.ai,.ai,maybe_available,1,27
-almost as-is browser,almostasisbrowser.io,.io,maybe_available,1,27
-as-is browser cpu,asisbrowsercpu.com,.com,maybe_available,1,27
-as-is browser cpu,asisbrowsercpu.ai,.ai,maybe_available,1,27
-as-is browser cpu,asisbrowsercpu.io,.io,maybe_available,1,27
-lesson comes agent,lessoncomesagent.com,.com,maybe_available,1,27
-lesson comes agent,lessoncomesagent.ai,.ai,maybe_available,1,27
-lesson comes agent,lessoncomesagent.io,.io,maybe_available,1,27
-comes agent harnesses,comesagentharnesses.com,.com,maybe_available,1,27
-comes agent harnesses,comesagentharnesses.ai,.ai,maybe_available,1,27
-comes agent harnesses,comesagentharnesses.io,.io,maybe_available,1,27
-matrix product density,matrixproductdensity.com,.com,maybe_available,2,26
-matrix product density,matrixproductdensity.ai,.ai,maybe_available,2,26
-matrix product density,matrixproductdensity.io,.io,maybe_available,2,26
-both direct indirect,bothdirectindirect.com,.com,maybe_available,2,26
-both direct indirect,bothdirectindirect.ai,.ai,maybe_available,2,26
-both direct indirect,bothdirectindirect.io,.io,maybe_available,2,26
-eeg corpus imagined,eegcorpusimagined.com,.com,maybe_available,2,26
-eeg corpus imagined,eegcorpusimagined.ai,.ai,maybe_available,2,26
-eeg corpus imagined,eegcorpusimagined.io,.io,maybe_available,2,26
-speech moroccan darija,speechmoroccandarija.com,.com,maybe_available,2,26
-speech moroccan darija,speechmoroccandarija.ai,.ai,maybe_available,2,26
-speech moroccan darija,speechmoroccandarija.io,.io,maybe_available,2,26
-weirdly protective,weirdlyprotective.com,.com,maybe_available,1,26
-weirdly protective,weirdlyprotective.ai,.ai,maybe_available,1,26
-weirdly protective,weirdlyprotective.io,.io,maybe_available,1,26
-run julia apps,runjuliaapps.com,.com,maybe_available,1,26
-run julia apps,runjuliaapps.ai,.ai,maybe_available,1,26
-run julia apps,runjuliaapps.io,.io,maybe_available,1,26
-quality local-first,qualitylocalfirst.com,.com,maybe_available,1,26
-quality local-first,qualitylocalfirst.ai,.ai,maybe_available,1,26
-quality local-first,qualitylocalfirst.io,.io,maybe_available,1,26
-local-first desktop,localfirstdesktop.com,.com,maybe_available,1,26
-local-first desktop,localfirstdesktop.ai,.ai,maybe_available,1,26
-local-first desktop,localfirstdesktop.io,.io,maybe_available,1,26
-transforming sex,transformingsex.com,.com,maybe_available,1,26
-transforming sex,transformingsex.ai,.ai,maybe_available,1,26
-transforming sex,transformingsex.io,.io,maybe_available,1,26
-romantic companions,romanticcompanions.com,.com,taken_or_active,1,26
-romantic companions,romanticcompanions.ai,.ai,maybe_available,1,26
-romantic companions,romanticcompanions.io,.io,maybe_available,1,26
-maurice open-source,mauriceopensource.com,.com,maybe_available,1,26
-maurice open-source,mauriceopensource.ai,.ai,maybe_available,1,26
-maurice open-source,mauriceopensource.io,.io,maybe_available,1,26
-open-source assistant,opensourceassistant.com,.com,taken_or_active,1,26
-open-source assistant,opensourceassistant.ai,.ai,maybe_available,1,26
-open-source assistant,opensourceassistant.io,.io,maybe_available,1,26
-works own notes,worksownnotes.com,.com,maybe_available,1,26
-works own notes,worksownnotes.ai,.ai,maybe_available,1,26
-works own notes,worksownnotes.io,.io,maybe_available,1,26
-graph domain adaptation,graphdomainadaptation.com,.com,maybe_available,2,25
-graph domain adaptation,graphdomainadaptation.ai,.ai,maybe_available,2,25
-graph domain adaptation,graphdomainadaptation.io,.io,maybe_available,2,25
-experiential knowledge,experientialknowledge.com,.com,taken_or_active,2,24
-experiential knowledge,experientialknowledge.ai,.ai,maybe_available,2,24
-experiential knowledge,experientialknowledge.io,.io,maybe_available,2,24
-one-step text-to-image,onesteptexttoimage.com,.com,maybe_available,2,24
-one-step text-to-image,onesteptexttoimage.ai,.ai,maybe_available,2,24
-one-step text-to-image,onesteptexttoimage.io,.io,maybe_available,2,24
-introspective features,introspectivefeatures.com,.com,maybe_available,2,24
-introspective features,introspectivefeatures.ai,.ai,maybe_available,2,24
-introspective features,introspectivefeatures.io,.io,maybe_available,2,24
-representations however,representationshowever.com,.com,maybe_available,2,24
-representations however,representationshowever.ai,.ai,maybe_available,2,24
-representations however,representationshowever.io,.io,maybe_available,2,24
-instance discrimination,instancediscrimination.com,.com,maybe_available,2,24
-instance discrimination,instancediscrimination.ai,.ai,maybe_available,2,24
-instance discrimination,instancediscrimination.io,.io,maybe_available,2,24
-representation learning,representationlearning.com,.com,taken_or_active,2,24
-representation learning,representationlearning.ai,.ai,maybe_available,2,24
-representation learning,representationlearning.io,.io,maybe_available,2,24
-global-local alignment,globallocalalignment.com,.com,maybe_available,2,24
-global-local alignment,globallocalalignment.ai,.ai,maybe_available,2,24
-global-local alignment,globallocalalignment.io,.io,maybe_available,2,24
-multi-token prediction,multitokenprediction.com,.com,maybe_available,2,24
-multi-token prediction,multitokenprediction.ai,.ai,maybe_available,2,24
-multi-token prediction,multitokenprediction.io,.io,maybe_available,2,24
-structural calculation,structuralcalculation.com,.com,taken_or_active,2,24
-structural calculation,structuralcalculation.ai,.ai,maybe_available,2,24
-structural calculation,structuralcalculation.io,.io,maybe_available,2,24
-vulnerability discovery,vulnerabilitydiscovery.com,.com,taken_or_active,2,24
-vulnerability discovery,vulnerabilitydiscovery.ai,.ai,maybe_available,2,24
-vulnerability discovery,vulnerabilitydiscovery.io,.io,maybe_available,2,24
-sun moon,sunmoon.com,.com,taken_or_active,2,24
-sun moon,sunmoon.ai,.ai,taken_or_active,2,24
-sun moon,sunmoon.io,.io,taken_or_active,2,24
-action representations,actionrepresentations.com,.com,maybe_available,2,24
-action representations,actionrepresentations.ai,.ai,maybe_available,2,24
-action representations,actionrepresentations.io,.io,maybe_available,2,24
-llm-driven generalized,llmdrivengeneralized.com,.com,maybe_available,2,24
-llm-driven generalized,llmdrivengeneralized.ai,.ai,maybe_available,2,24
-llm-driven generalized,llmdrivengeneralized.io,.io,maybe_available,2,24
-mechanical engineering,mechanicalengineering.com,.com,taken_or_active,2,24
-mechanical engineering,mechanicalengineering.ai,.ai,taken_or_active,2,24
-mechanical engineering,mechanicalengineering.io,.io,maybe_available,2,24
-organise life became,organiselifebecame.com,.com,maybe_available,1,18
-organise life became,organiselifebecame.ai,.ai,maybe_available,1,18
-organise life became,organiselifebecame.io,.io,maybe_available,1,18
-life became weirdly,lifebecameweirdly.com,.com,maybe_available,1,18
-life became weirdly,lifebecameweirdly.ai,.ai,maybe_available,1,18
-life became weirdly,lifebecameweirdly.io,.io,maybe_available,1,18
-julia apps almost,juliaappsalmost.com,.com,maybe_available,1,18
-julia apps almost,juliaappsalmost.ai,.ai,maybe_available,1,18
-julia apps almost,juliaappsalmost.io,.io,maybe_available,1,18
-apps almost as-is,appsalmostasis.com,.com,maybe_available,1,18
-apps almost as-is,appsalmostasis.ai,.ai,maybe_available,1,18
-apps almost as-is,appsalmostasis.io,.io,maybe_available,1,18
-refloow air quality,refloowairquality.com,.com,maybe_available,1,18
-refloow air quality,refloowairquality.ai,.ai,maybe_available,1,18
-refloow air quality,refloowairquality.io,.io,maybe_available,1,18
-desktop air monitor,desktopairmonitor.com,.com,maybe_available,1,18
-desktop air monitor,desktopairmonitor.ai,.ai,maybe_available,1,18
-desktop air monitor,desktopairmonitor.io,.io,maybe_available,1,18
-air monitor sensor,airmonitorsensor.com,.com,maybe_available,1,18
-air monitor sensor,airmonitorsensor.ai,.ai,maybe_available,1,18
-air monitor sensor,airmonitorsensor.io,.io,maybe_available,1,18
-monitor sensor hub,monitorsensorhub.com,.com,maybe_available,1,18
-monitor sensor hub,monitorsensorhub.ai,.ai,maybe_available,1,18
-monitor sensor hub,monitorsensorhub.io,.io,maybe_available,1,18
-bitter lesson comes,bitterlessoncomes.com,.com,maybe_available,1,18
-bitter lesson comes,bitterlessoncomes.ai,.ai,maybe_available,1,18
-bitter lesson comes,bitterlessoncomes.io,.io,maybe_available,1,18
-transforming sex dolls,transformingsexdolls.com,.com,maybe_available,1,18
-transforming sex dolls,transformingsexdolls.ai,.ai,maybe_available,1,18
-transforming sex dolls,transformingsexdolls.io,.io,maybe_available,1,18
-sex dolls romantic,sexdollsromantic.com,.com,maybe_available,1,18
-sex dolls romantic,sexdollsromantic.ai,.ai,maybe_available,1,18
-sex dolls romantic,sexdollsromantic.io,.io,maybe_available,1,18
-assistant works own,assistantworksown.com,.com,maybe_available,1,18
-assistant works own,assistantworksown.ai,.ai,maybe_available,1,18
-assistant works own,assistantworksown.io,.io,maybe_available,1,18
-koopman operator methods,koopmanoperatormethods.com,.com,maybe_available,2,16
-koopman operator methods,koopmanoperatormethods.ai,.ai,maybe_available,2,16
-koopman operator methods,koopmanoperatormethods.io,.io,maybe_available,2,16
-low-rank image denoising,lowrankimagedenoising.com,.com,maybe_available,2,16
-low-rank image denoising,lowrankimagedenoising.ai,.ai,maybe_available,2,16
-low-rank image denoising,lowrankimagedenoising.io,.io,maybe_available,2,16
-across alzheimer disease,acrossalzheimerdisease.com,.com,maybe_available,2,16
-across alzheimer disease,acrossalzheimerdisease.ai,.ai,maybe_available,2,16
-across alzheimer disease,acrossalzheimerdisease.io,.io,maybe_available,2,16
-visual token compression,visualtokencompression.com,.com,maybe_available,2,16
-visual token compression,visualtokencompression.ai,.ai,maybe_available,2,16
-visual token compression,visualtokencompression.io,.io,maybe_available,2,16
-language co-design l2d,languagecodesignl2d.com,.com,maybe_available,2,11
-language co-design l2d,languagecodesignl2d.ai,.ai,maybe_available,2,11
-language co-design l2d,languagecodesignl2d.io,.io,maybe_available,2,11
-air quality local-first,airqualitylocalfirst.com,.com,maybe_available,1,8
-air quality local-first,airqualitylocalfirst.ai,.ai,maybe_available,1,8
-air quality local-first,airqualitylocalfirst.io,.io,maybe_available,1,8
-local-first desktop air,localfirstdesktopair.com,.com,maybe_available,1,8
-local-first desktop air,localfirstdesktopair.ai,.ai,maybe_available,1,8
-local-first desktop air,localfirstdesktopair.io,.io,maybe_available,1,8
+china clamps,chinaclamps.com,.com,taken_or_active,1,34
+china clamps,chinaclamps.ai,.ai,maybe_available,1,34
+china clamps,chinaclamps.io,.io,maybe_available,1,34
+clamps down,clampsdown.com,.com,maybe_available,1,34
+clamps down,clampsdown.ai,.ai,maybe_available,1,34
+clamps down,clampsdown.io,.io,maybe_available,1,34
+down flood,downflood.com,.com,maybe_available,1,34
+down flood,downflood.ai,.ai,maybe_available,1,34
+down flood,downflood.io,.io,maybe_available,1,34
+flood vulgar,floodvulgar.com,.com,maybe_available,1,34
+flood vulgar,floodvulgar.ai,.ai,maybe_available,1,34
+flood vulgar,floodvulgar.io,.io,maybe_available,1,34
+did squid,didsquid.com,.com,maybe_available,1,34
+did squid,didsquid.ai,.ai,maybe_available,1,34
+did squid,didsquid.io,.io,maybe_available,1,34
+squid octopuses,squidoctopuses.com,.com,maybe_available,1,34
+squid octopuses,squidoctopuses.ai,.ai,maybe_available,1,34
+squid octopuses,squidoctopuses.io,.io,maybe_available,1,34
+octopuses get,octopusesget.com,.com,maybe_available,1,34
+octopuses get,octopusesget.ai,.ai,maybe_available,1,34
+octopuses get,octopusesget.io,.io,maybe_available,1,34
+get smart,getsmart.com,.com,maybe_available,1,34
+get smart,getsmart.ai,.ai,taken_or_active,1,34
+get smart,getsmart.io,.io,taken_or_active,1,34
+smart answer,smartanswer.com,.com,maybe_available,1,34
+smart answer,smartanswer.ai,.ai,taken_or_active,1,34
+smart answer,smartanswer.io,.io,maybe_available,1,34
+answer found,answerfound.com,.com,taken_or_active,1,34
+answer found,answerfound.ai,.ai,maybe_available,1,34
+answer found,answerfound.io,.io,maybe_available,1,34
+found outside,foundoutside.com,.com,taken_or_active,1,34
+found outside,foundoutside.ai,.ai,maybe_available,1,34
+found outside,foundoutside.io,.io,maybe_available,1,34
+outside brains,outsidebrains.com,.com,taken_or_active,1,34
+outside brains,outsidebrains.ai,.ai,maybe_available,1,34
+outside brains,outsidebrains.io,.io,maybe_available,1,34
+safer way,saferway.com,.com,taken_or_active,1,34
+safer way,saferway.ai,.ai,maybe_available,1,34
+safer way,saferway.io,.io,taken_or_active,1,34
+audit redis,auditredis.com,.com,maybe_available,1,34
+audit redis,auditredis.ai,.ai,maybe_available,1,34
+audit redis,auditredis.io,.io,maybe_available,1,34
+redis valkey,redisvalkey.com,.com,maybe_available,1,34
+redis valkey,redisvalkey.ai,.ai,maybe_available,1,34
+redis valkey,redisvalkey.io,.io,maybe_available,1,34
+one-step local,onesteplocal.com,.com,maybe_available,1,34
+one-step local,onesteplocal.ai,.ai,maybe_available,1,34
+one-step local,onesteplocal.io,.io,maybe_available,1,34
+local coding,localcoding.com,.com,taken_or_active,1,34
+local coding,localcoding.ai,.ai,maybe_available,1,34
+local coding,localcoding.io,.io,maybe_available,1,34
+gaming gpu,gaminggpu.com,.com,maybe_available,1,34
+gaming gpu,gaminggpu.ai,.ai,maybe_available,1,34
+gaming gpu,gaminggpu.io,.io,maybe_available,1,34
+little snitch,littlesnitch.com,.com,taken_or_active,1,34
+little snitch,littlesnitch.ai,.ai,maybe_available,1,34
+little snitch,littlesnitch.io,.io,taken_or_active,1,34
+buying fire,buyingfire.com,.com,maybe_available,1,34
+buying fire,buyingfire.ai,.ai,maybe_available,1,34
+buying fire,buyingfire.io,.io,maybe_available,1,34
+bankers fume,bankersfume.com,.com,maybe_available,1,34
+bankers fume,bankersfume.ai,.ai,maybe_available,1,34
+bankers fume,bankersfume.io,.io,maybe_available,1,34
+feynman-0 flash,feynman0flash.com,.com,maybe_available,2,27
+feynman-0 flash,feynman0flash.ai,.ai,maybe_available,2,27
+feynman-0 flash,feynman0flash.io,.io,maybe_available,2,27
+glm-5 3-flash,glm53flash.com,.com,maybe_available,2,27
+glm-5 3-flash,glm53flash.ai,.ai,maybe_available,2,27
+glm-5 3-flash,glm53flash.io,.io,maybe_available,2,27
+local coding agent,localcodingagent.com,.com,maybe_available,1,27
+local coding agent,localcodingagent.ai,.ai,maybe_available,1,27
+local coding agent,localcodingagent.io,.io,maybe_available,1,27
+coding agent gaming,codingagentgaming.com,.com,maybe_available,1,27
+coding agent gaming,codingagentgaming.ai,.ai,maybe_available,1,27
+coding agent gaming,codingagentgaming.io,.io,maybe_available,1,27
+address gap introduce,addressgapintroduce.com,.com,maybe_available,2,26
+address gap introduce,addressgapintroduce.ai,.ai,maybe_available,2,26
+address gap introduce,addressgapintroduce.io,.io,maybe_available,2,26
+lattice theory neural,latticetheoryneural.com,.com,maybe_available,2,26
+lattice theory neural,latticetheoryneural.ai,.ai,maybe_available,2,26
+lattice theory neural,latticetheoryneural.io,.io,maybe_available,2,26
+mental code completion,mentalcodecompletion.com,.com,maybe_available,2,26
+mental code completion,mentalcodecompletion.ai,.ai,maybe_available,2,26
+mental code completion,mentalcodecompletion.io,.io,maybe_available,2,26
+full vocabularies full,fullvocabulariesfull.com,.com,maybe_available,2,26
+full vocabularies full,fullvocabulariesfull.ai,.ai,maybe_available,2,26
+full vocabularies full,fullvocabulariesfull.io,.io,maybe_available,2,26
+straight lengths turn,straightlengthsturn.com,.com,maybe_available,2,26
+straight lengths turn,straightlengthsturn.ai,.ai,maybe_available,2,26
+straight lengths turn,straightlengthsturn.io,.io,maybe_available,2,26
+lengths turn angles,lengthsturnangles.com,.com,maybe_available,2,26
+lengths turn angles,lengthsturnangles.ai,.ai,maybe_available,2,26
+lengths turn angles,lengthsturnangles.io,.io,maybe_available,2,26
+much usable scientific,muchusablescientific.com,.com,maybe_available,2,26
+much usable scientific,muchusablescientific.ai,.ai,maybe_available,2,26
+much usable scientific,muchusablescientific.io,.io,maybe_available,2,26
+video directed scene,videodirectedscene.com,.com,maybe_available,2,26
+video directed scene,videodirectedscene.ai,.ai,maybe_available,2,26
+video directed scene,videodirectedscene.io,.io,maybe_available,2,26
+selective state space,selectivestatespace.com,.com,maybe_available,2,26
+selective state space,selectivestatespace.ai,.ai,maybe_available,2,26
+selective state space,selectivestatespace.io,.io,maybe_available,2,26
+nats distributed,natsdistributed.com,.com,maybe_available,1,26
+nats distributed,natsdistributed.ai,.ai,maybe_available,1,26
+nats distributed,natsdistributed.io,.io,maybe_available,1,26
+distributed computing,distributedcomputing.com,.com,taken_or_active,1,26
+distributed computing,distributedcomputing.ai,.ai,taken_or_active,1,26
+distributed computing,distributedcomputing.io,.io,maybe_available,1,26
+vulgar homogeneous,vulgarhomogeneous.com,.com,maybe_available,1,26
+vulgar homogeneous,vulgarhomogeneous.ai,.ai,maybe_available,1,26
+vulgar homogeneous,vulgarhomogeneous.io,.io,maybe_available,1,26
+get smart answer,getsmartanswer.com,.com,taken_or_active,1,26
+get smart answer,getsmartanswer.ai,.ai,maybe_available,1,26
+get smart answer,getsmartanswer.io,.io,maybe_available,1,26
+safer way let,saferwaylet.com,.com,maybe_available,1,26
+safer way let,saferwaylet.ai,.ai,maybe_available,1,26
+safer way let,saferwaylet.io,.io,maybe_available,1,26
+snitch available,snitchavailable.com,.com,maybe_available,1,26
+snitch available,snitchavailable.ai,.ai,maybe_available,1,26
+snitch available,snitchavailable.io,.io,maybe_available,1,26
+fire extinguisher,fireextinguisher.com,.com,taken_or_active,1,26
+fire extinguisher,fireextinguisher.ai,.ai,maybe_available,1,26
+fire extinguisher,fireextinguisher.io,.io,maybe_available,1,26
+arsonists bankers,arsonistsbankers.com,.com,maybe_available,1,26
+arsonists bankers,arsonistsbankers.ai,.ai,maybe_available,1,26
+arsonists bankers,arsonistsbankers.io,.io,maybe_available,1,26
+quantum kernel learning,quantumkernellearning.com,.com,maybe_available,2,25
+quantum kernel learning,quantumkernellearning.ai,.ai,maybe_available,2,25
+quantum kernel learning,quantumkernellearning.io,.io,maybe_available,2,25
+closed-form expressions,closedformexpressions.com,.com,maybe_available,2,24
+closed-form expressions,closedformexpressions.ai,.ai,maybe_available,2,24
+closed-form expressions,closedformexpressions.io,.io,maybe_available,2,24
+representation learned,representationlearned.com,.com,maybe_available,2,24
+representation learned,representationlearned.ai,.ai,maybe_available,2,24
+representation learned,representationlearned.io,.io,maybe_available,2,24
+functional information,functionalinformation.com,.com,maybe_available,2,24
+functional information,functionalinformation.ai,.ai,maybe_available,2,24
+functional information,functionalinformation.io,.io,maybe_available,2,24
+distributionally robust,distributionallyrobust.com,.com,maybe_available,2,24
+distributionally robust,distributionallyrobust.ai,.ai,maybe_available,2,24
+distributionally robust,distributionallyrobust.io,.io,maybe_available,2,24
+reference-pool interval,referencepoolinterval.com,.com,maybe_available,2,24
+reference-pool interval,referencepoolinterval.ai,.ai,maybe_available,2,24
+reference-pool interval,referencepoolinterval.io,.io,maybe_available,2,24
+physics-informed neural,physicsinformedneural.com,.com,maybe_available,2,24
+physics-informed neural,physicsinformedneural.ai,.ai,maybe_available,2,24
+physics-informed neural,physicsinformedneural.io,.io,maybe_available,2,24
+on-policy distillation,onpolicydistillation.com,.com,maybe_available,2,24
+on-policy distillation,onpolicydistillation.ai,.ai,maybe_available,2,24
+on-policy distillation,onpolicydistillation.io,.io,maybe_available,2,24
+reeds--shepp primitive,reedssheppprimitive.com,.com,maybe_available,2,24
+reeds--shepp primitive,reedssheppprimitive.ai,.ai,maybe_available,2,24
+reeds--shepp primitive,reedssheppprimitive.io,.io,maybe_available,2,24
+linguistic fingerprints,linguisticfingerprints.com,.com,maybe_available,2,24
+linguistic fingerprints,linguisticfingerprints.ai,.ai,maybe_available,2,24
+linguistic fingerprints,linguisticfingerprints.io,.io,maybe_available,2,24
+fingerprints reasoning,fingerprintsreasoning.com,.com,maybe_available,2,24
+fingerprints reasoning,fingerprintsreasoning.ai,.ai,maybe_available,2,24
+fingerprints reasoning,fingerprintsreasoning.io,.io,maybe_available,2,24
+simplicial topological,simplicialtopological.com,.com,maybe_available,2,24
+simplicial topological,simplicialtopological.ai,.ai,maybe_available,2,24
+simplicial topological,simplicialtopological.io,.io,maybe_available,2,24
+per task,pertask.com,.com,taken_or_active,2,24
+per task,pertask.ai,.ai,maybe_available,2,24
+per task,pertask.io,.io,maybe_available,2,24
+china clamps down,chinaclampsdown.com,.com,maybe_available,1,18
+china clamps down,chinaclampsdown.ai,.ai,maybe_available,1,18
+china clamps down,chinaclampsdown.io,.io,maybe_available,1,18
+clamps down flood,clampsdownflood.com,.com,maybe_available,1,18
+clamps down flood,clampsdownflood.ai,.ai,maybe_available,1,18
+clamps down flood,clampsdownflood.io,.io,maybe_available,1,18
+down flood vulgar,downfloodvulgar.com,.com,maybe_available,1,18
+down flood vulgar,downfloodvulgar.ai,.ai,maybe_available,1,18
+down flood vulgar,downfloodvulgar.io,.io,maybe_available,1,18
+did squid octopuses,didsquidoctopuses.com,.com,maybe_available,1,18
+did squid octopuses,didsquidoctopuses.ai,.ai,maybe_available,1,18
+did squid octopuses,didsquidoctopuses.io,.io,maybe_available,1,18
+squid octopuses get,squidoctopusesget.com,.com,maybe_available,1,18
+squid octopuses get,squidoctopusesget.ai,.ai,maybe_available,1,18
+squid octopuses get,squidoctopusesget.io,.io,maybe_available,1,18
+octopuses get smart,octopusesgetsmart.com,.com,maybe_available,1,18
+octopuses get smart,octopusesgetsmart.ai,.ai,maybe_available,1,18
+octopuses get smart,octopusesgetsmart.io,.io,maybe_available,1,18
+smart answer found,smartanswerfound.com,.com,maybe_available,1,18
+smart answer found,smartanswerfound.ai,.ai,maybe_available,1,18
+smart answer found,smartanswerfound.io,.io,maybe_available,1,18
+answer found outside,answerfoundoutside.com,.com,maybe_available,1,18
+answer found outside,answerfoundoutside.ai,.ai,maybe_available,1,18
+answer found outside,answerfoundoutside.io,.io,maybe_available,1,18
+found outside brains,foundoutsidebrains.com,.com,maybe_available,1,18
+found outside brains,foundoutsidebrains.ai,.ai,maybe_available,1,18
+found outside brains,foundoutsidebrains.io,.io,maybe_available,1,18
+audit redis valkey,auditredisvalkey.com,.com,maybe_available,1,18
+audit redis valkey,auditredisvalkey.ai,.ai,maybe_available,1,18
+audit redis valkey,auditredisvalkey.io,.io,maybe_available,1,18
+one-step local coding,onesteplocalcoding.com,.com,maybe_available,1,18
+one-step local coding,onesteplocalcoding.ai,.ai,maybe_available,1,18
+one-step local coding,onesteplocalcoding.io,.io,maybe_available,1,18
+sparse autoencoders saes,sparseautoencoderssaes.com,.com,maybe_available,2,16
+sparse autoencoders saes,sparseautoencoderssaes.ai,.ai,maybe_available,2,16
+sparse autoencoders saes,sparseautoencoderssaes.io,.io,maybe_available,2,16
+homogeneous microdramas,homogeneousmicrodramas.com,.com,maybe_available,1,16
+homogeneous microdramas,homogeneousmicrodramas.ai,.ai,maybe_available,1,16
+homogeneous microdramas,homogeneousmicrodramas.io,.io,maybe_available,1,16
+extinguisher arsonists,extinguisherarsonists.com,.com,maybe_available,1,16
+extinguisher arsonists,extinguisherarsonists.ai,.ai,maybe_available,1,16
+extinguisher arsonists,extinguisherarsonists.io,.io,maybe_available,1,16
+flood vulgar homogeneous,floodvulgarhomogeneous.com,.com,maybe_available,1,8
+flood vulgar homogeneous,floodvulgarhomogeneous.ai,.ai,maybe_available,1,8
+flood vulgar homogeneous,floodvulgarhomogeneous.io,.io,maybe_available,1,8
+little snitch available,littlesnitchavailable.com,.com,maybe_available,1,8
+little snitch available,littlesnitchavailable.ai,.ai,maybe_available,1,8
+little snitch available,littlesnitchavailable.io,.io,maybe_available,1,8
