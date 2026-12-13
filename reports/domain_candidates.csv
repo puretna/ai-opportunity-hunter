@@ -11,12 +11,9 @@ driving world,drivingworld.io,.io,maybe_available,5,66
 tool-calling agents,toolcallingagents.com,.com,taken_or_active,2,61
 tool-calling agents,toolcallingagents.ai,.ai,maybe_available,2,61
 tool-calling agents,toolcallingagents.io,.io,maybe_available,2,61
-agent workflow,agentworkflow.com,.com,taken_or_active,2,60
-agent workflow,agentworkflow.ai,.ai,taken_or_active,2,60
-agent workflow,agentworkflow.io,.io,taken_or_active,2,60
-agents work,agentswork.com,.com,taken_or_active,2,60
-agents work,agentswork.ai,.ai,taken_or_active,2,60
-agents work,agentswork.io,.io,taken_or_active,2,60
+coding agents,codingagents.com,.com,taken_or_active,2,60
+coding agents,codingagents.ai,.ai,maybe_available,2,60
+coding agents,codingagents.io,.io,taken_or_active,2,60
 mathcal mkern-2mu,mathcalmkern2mu.com,.com,maybe_available,7,59
 mathcal mkern-2mu,mathcalmkern2mu.ai,.ai,maybe_available,7,59
 mathcal mkern-2mu,mathcalmkern2mu.io,.io,maybe_available,7,59
@@ -32,6 +29,9 @@ deep learning,deeplearning.io,.io,taken_or_active,4,58
 schr dinger,schrdinger.com,.com,maybe_available,4,58
 schr dinger,schrdinger.ai,.ai,maybe_available,4,58
 schr dinger,schrdinger.io,.io,maybe_available,4,58
+agent systems,agentsystems.com,.com,taken_or_active,2,51
+agent systems,agentsystems.ai,.ai,taken_or_active,2,51
+agent systems,agentsystems.io,.io,taken_or_active,2,51
 shared autonomy,sharedautonomy.com,.com,taken_or_active,2,51
 shared autonomy,sharedautonomy.ai,.ai,maybe_available,2,51
 shared autonomy,sharedautonomy.io,.io,maybe_available,2,51
@@ -92,6 +92,9 @@ dinger bridges,dingerbridges.io,.io,maybe_available,3,50
 reinforcement learning,reinforcementlearning.com,.com,taken_or_active,5,48
 reinforcement learning,reinforcementlearning.ai,.ai,taken_or_active,5,48
 reinforcement learning,reinforcementlearning.io,.io,maybe_available,5,48
+always-on agents,alwaysonagents.com,.com,taken_or_active,1,44
+always-on agents,alwaysonagents.ai,.ai,taken_or_active,1,44
+always-on agents,alwaysonagents.io,.io,maybe_available,1,44
 privileged context,privilegedcontext.com,.com,maybe_available,2,43
 privileged context,privilegedcontext.ai,.ai,maybe_available,2,43
 privileged context,privilegedcontext.io,.io,maybe_available,2,43
@@ -155,6 +158,15 @@ source verification,sourceverification.io,.io,maybe_available,3,42
 riemannian manifolds,riemannianmanifolds.com,.com,maybe_available,3,42
 riemannian manifolds,riemannianmanifolds.ai,.ai,maybe_available,3,42
 riemannian manifolds,riemannianmanifolds.io,.io,maybe_available,3,42
+built around,builtaround.com,.com,taken_or_active,2,42
+built around,builtaround.ai,.ai,taken_or_active,2,42
+built around,builtaround.io,.io,maybe_available,2,42
+claude code,claudecode.com,.com,maybe_available,2,42
+claude code,claudecode.ai,.ai,taken_or_active,2,42
+claude code,claudecode.io,.io,taken_or_active,2,42
+code codex,codecodex.com,.com,taken_or_active,2,42
+code codex,codecodex.ai,.ai,taken_or_active,2,42
+code codex,codecodex.io,.io,taken_or_active,2,42
 typically rely,typicallyrely.com,.com,maybe_available,2,42
 typically rely,typicallyrely.ai,.ai,maybe_available,2,42
 typically rely,typicallyrely.io,.io,maybe_available,2,42
@@ -167,7 +179,7 @@ video motion,videomotion.io,.io,maybe_available,2,42
 motion editing,motionediting.com,.com,maybe_available,2,42
 motion editing,motionediting.ai,.ai,maybe_available,2,42
 motion editing,motionediting.io,.io,maybe_available,2,42
-point tracks,pointtracks.com,.com,maybe_available,2,42
+point tracks,pointtracks.com,.com,taken_or_active,2,42
 point tracks,pointtracks.ai,.ai,maybe_available,2,42
 point tracks,pointtracks.io,.io,maybe_available,2,42
 target tracks,targettracks.com,.com,maybe_available,2,42
@@ -362,9 +374,6 @@ safety policies,safetypolicies.io,.io,maybe_available,2,42
 gravity fields,gravityfields.com,.com,taken_or_active,2,42
 gravity fields,gravityfields.ai,.ai,maybe_available,2,42
 gravity fields,gravityfields.io,.io,maybe_available,2,42
-every prompt,everyprompt.com,.com,taken_or_active,2,42
-every prompt,everyprompt.ai,.ai,taken_or_active,2,42
-every prompt,everyprompt.io,.io,maybe_available,2,42
 germeval 2025,germeval2025.com,.com,maybe_available,2,36
 germeval 2025,germeval2025.ai,.ai,maybe_available,2,36
 germeval 2025,germeval2025.io,.io,maybe_available,2,36
@@ -566,36 +575,42 @@ adding parameters,addingparameters.io,.io,maybe_available,2,34
 lateral prompting,lateralprompting.com,.com,maybe_available,2,34
 lateral prompting,lateralprompting.ai,.ai,maybe_available,2,34
 lateral prompting,lateralprompting.io,.io,maybe_available,2,34
-failing protect,failingprotect.com,.com,maybe_available,1,34
-failing protect,failingprotect.ai,.ai,maybe_available,1,34
-failing protect,failingprotect.io,.io,maybe_available,1,34
-personal data,personaldata.com,.com,taken_or_active,1,34
-personal data,personaldata.ai,.ai,taken_or_active,1,34
-personal data,personaldata.io,.io,taken_or_active,1,34
-data solid,datasolid.com,.com,taken_or_active,1,34
-data solid,datasolid.ai,.ai,maybe_available,1,34
-data solid,datasolid.io,.io,maybe_available,1,34
-solid pods,solidpods.com,.com,taken_or_active,1,34
-solid pods,solidpods.ai,.ai,taken_or_active,1,34
-solid pods,solidpods.io,.io,taken_or_active,1,34
-pods gives,podsgives.com,.com,maybe_available,1,34
-pods gives,podsgives.ai,.ai,maybe_available,1,34
-pods gives,podsgives.io,.io,maybe_available,1,34
-gives control,givescontrol.com,.com,maybe_available,1,34
-gives control,givescontrol.ai,.ai,maybe_available,1,34
-gives control,givescontrol.io,.io,maybe_available,1,34
-power bees,powerbees.com,.com,taken_or_active,1,34
-power bees,powerbees.ai,.ai,maybe_available,1,34
-power bees,powerbees.io,.io,taken_or_active,1,34
-air electric,airelectric.com,.com,taken_or_active,1,34
-air electric,airelectric.ai,.ai,maybe_available,1,34
-air electric,airelectric.io,.io,maybe_available,1,34
-websites across,websitesacross.com,.com,maybe_available,1,34
-websites across,websitesacross.ai,.ai,maybe_available,1,34
-websites across,websitesacross.io,.io,maybe_available,1,34
-across help,acrosshelp.com,.com,maybe_available,1,34
-across help,acrosshelp.ai,.ai,maybe_available,1,34
-across help,acrosshelp.io,.io,maybe_available,1,34
+built symbients,builtsymbients.com,.com,maybe_available,1,34
+built symbients,builtsymbients.ai,.ai,maybe_available,1,34
+built symbients,builtsymbients.io,.io,maybe_available,1,34
+symbients call,symbientscall.com,.com,maybe_available,1,34
+symbients call,symbientscall.ai,.ai,maybe_available,1,34
+symbients call,symbientscall.io,.io,maybe_available,1,34
+call flesh,callflesh.com,.com,maybe_available,1,34
+call flesh,callflesh.ai,.ai,maybe_available,1,34
+call flesh,callflesh.io,.io,maybe_available,1,34
+claude users,claudeusers.com,.com,maybe_available,1,34
+claude users,claudeusers.ai,.ai,maybe_available,1,34
+claude users,claudeusers.io,.io,maybe_available,1,34
+users biggest,usersbiggest.com,.com,maybe_available,1,34
+users biggest,usersbiggest.ai,.ai,maybe_available,1,34
+users biggest,usersbiggest.io,.io,maybe_available,1,34
+biggest request,biggestrequest.com,.com,maybe_available,1,34
+biggest request,biggestrequest.ai,.ai,maybe_available,1,34
+biggest request,biggestrequest.io,.io,maybe_available,1,34
+request safety,requestsafety.com,.com,maybe_available,1,34
+request safety,requestsafety.ai,.ai,maybe_available,1,34
+request safety,requestsafety.io,.io,maybe_available,1,34
+rocm super,rocmsuper.com,.com,maybe_available,1,34
+rocm super,rocmsuper.ai,.ai,maybe_available,1,34
+rocm super,rocmsuper.io,.io,maybe_available,1,34
+super assembler,superassembler.com,.com,taken_or_active,1,34
+super assembler,superassembler.ai,.ai,maybe_available,1,34
+super assembler,superassembler.io,.io,maybe_available,1,34
+assembler macro,assemblermacro.com,.com,maybe_available,1,34
+assembler macro,assemblermacro.ai,.ai,maybe_available,1,34
+assembler macro,assemblermacro.io,.io,maybe_available,1,34
+macro assembler,macroassembler.com,.com,taken_or_active,1,34
+macro assembler,macroassembler.ai,.ai,maybe_available,1,34
+macro assembler,macroassembler.io,.io,maybe_available,1,34
+language python,languagepython.com,.com,maybe_available,1,34
+language python,languagepython.ai,.ai,maybe_available,1,34
+language python,languagepython.io,.io,maybe_available,1,34
 cost-efficient agentic,costefficientagentic.com,.com,maybe_available,2,33
 cost-efficient agentic,costefficientagentic.ai,.ai,maybe_available,2,33
 cost-efficient agentic,costefficientagentic.io,.io,maybe_available,2,33
@@ -605,6 +620,9 @@ cost-efficient agentic,costefficientagentic.io,.io,maybe_available,2,33
 2025 shared,2025shared.com,.com,maybe_available,2,27
 2025 shared,2025shared.ai,.ai,maybe_available,2,27
 2025 shared,2025shared.io,.io,maybe_available,2,27
+claude code codex,claudecodecodex.com,.com,maybe_available,2,26
+claude code codex,claudecodecodex.ai,.ai,maybe_available,2,26
+claude code codex,claudecodecodex.io,.io,maybe_available,2,26
 typically rely single,typicallyrelysingle.com,.com,maybe_available,2,26
 typically rely single,typicallyrelysingle.ai,.ai,maybe_available,2,26
 typically rely single,typicallyrelysingle.io,.io,maybe_available,2,26
@@ -644,30 +662,15 @@ candy speech detection,candyspeechdetection.io,.io,maybe_available,2,26
 predictive dual ascent,predictivedualascent.com,.com,maybe_available,2,26
 predictive dual ascent,predictivedualascent.ai,.ai,maybe_available,2,26
 predictive dual ascent,predictivedualascent.io,.io,maybe_available,2,26
-companies failing,companiesfailing.com,.com,maybe_available,1,26
-companies failing,companiesfailing.ai,.ai,maybe_available,1,26
-companies failing,companiesfailing.io,.io,maybe_available,1,26
-protect personal,protectpersonal.com,.com,maybe_available,1,26
-protect personal,protectpersonal.ai,.ai,maybe_available,1,26
-protect personal,protectpersonal.io,.io,maybe_available,1,26
-data solid pods,datasolidpods.com,.com,maybe_available,1,26
-data solid pods,datasolidpods.ai,.ai,maybe_available,1,26
-data solid pods,datasolidpods.io,.io,maybe_available,1,26
-solid pods gives,solidpodsgives.com,.com,maybe_available,1,26
-solid pods gives,solidpodsgives.ai,.ai,maybe_available,1,26
-solid pods gives,solidpodsgives.io,.io,maybe_available,1,26
-power bees air,powerbeesair.com,.com,maybe_available,1,26
-power bees air,powerbeesair.ai,.ai,maybe_available,1,26
-power bees air,powerbeesair.io,.io,maybe_available,1,26
-hackers attacked,hackersattacked.com,.com,maybe_available,1,26
-hackers attacked,hackersattacked.ai,.ai,maybe_available,1,26
-hackers attacked,hackersattacked.io,.io,maybe_available,1,26
-attacked unemployment,attackedunemployment.com,.com,maybe_available,1,26
-attacked unemployment,attackedunemployment.ai,.ai,maybe_available,1,26
-attacked unemployment,attackedunemployment.io,.io,maybe_available,1,26
-unemployment websites,unemploymentwebsites.com,.com,maybe_available,1,26
-unemployment websites,unemploymentwebsites.ai,.ai,maybe_available,1,26
-unemployment websites,unemploymentwebsites.io,.io,maybe_available,1,26
+flesh ambassador,fleshambassador.com,.com,maybe_available,1,26
+flesh ambassador,fleshambassador.ai,.ai,maybe_available,1,26
+flesh ambassador,fleshambassador.io,.io,maybe_available,1,26
+assembler language,assemblerlanguage.com,.com,maybe_available,1,26
+assembler language,assemblerlanguage.ai,.ai,maybe_available,1,26
+assembler language,assemblerlanguage.io,.io,maybe_available,1,26
+python targeting,pythontargeting.com,.com,maybe_available,1,26
+python targeting,pythontargeting.ai,.ai,maybe_available,1,26
+python targeting,pythontargeting.io,.io,maybe_available,1,26
 romem role-owned memory,romemroleownedmemory.com,.com,maybe_available,2,25
 romem role-owned memory,romemroleownedmemory.ai,.ai,maybe_available,2,25
 romem role-owned memory,romemroleownedmemory.io,.io,maybe_available,2,25
@@ -710,21 +713,24 @@ mkern-2mu mathcal,mkern2mumathcal.io,.io,maybe_available,2,19
 2025 shared task,2025sharedtask.com,.com,maybe_available,2,19
 2025 shared task,2025sharedtask.ai,.ai,maybe_available,2,19
 2025 shared task,2025sharedtask.io,.io,maybe_available,2,19
-protect personal data,protectpersonaldata.com,.com,maybe_available,1,18
-protect personal data,protectpersonaldata.ai,.ai,maybe_available,1,18
-protect personal data,protectpersonaldata.io,.io,maybe_available,1,18
-personal data solid,personaldatasolid.com,.com,maybe_available,1,18
-personal data solid,personaldatasolid.ai,.ai,maybe_available,1,18
-personal data solid,personaldatasolid.io,.io,maybe_available,1,18
-pods gives control,podsgivescontrol.com,.com,maybe_available,1,18
-pods gives control,podsgivescontrol.ai,.ai,maybe_available,1,18
-pods gives control,podsgivescontrol.io,.io,maybe_available,1,18
-bees air electric,beesairelectric.com,.com,maybe_available,1,18
-bees air electric,beesairelectric.ai,.ai,maybe_available,1,18
-bees air electric,beesairelectric.io,.io,maybe_available,1,18
-websites across help,websitesacrosshelp.com,.com,maybe_available,1,18
-websites across help,websitesacrosshelp.ai,.ai,maybe_available,1,18
-websites across help,websitesacrosshelp.io,.io,maybe_available,1,18
+built symbients call,builtsymbientscall.com,.com,maybe_available,1,18
+built symbients call,builtsymbientscall.ai,.ai,maybe_available,1,18
+built symbients call,builtsymbientscall.io,.io,maybe_available,1,18
+symbients call flesh,symbientscallflesh.com,.com,maybe_available,1,18
+symbients call flesh,symbientscallflesh.ai,.ai,maybe_available,1,18
+symbients call flesh,symbientscallflesh.io,.io,maybe_available,1,18
+call flesh ambassador,callfleshambassador.com,.com,maybe_available,1,18
+call flesh ambassador,callfleshambassador.ai,.ai,maybe_available,1,18
+call flesh ambassador,callfleshambassador.io,.io,maybe_available,1,18
+claude users biggest,claudeusersbiggest.com,.com,maybe_available,1,18
+claude users biggest,claudeusersbiggest.ai,.ai,maybe_available,1,18
+claude users biggest,claudeusersbiggest.io,.io,maybe_available,1,18
+users biggest request,usersbiggestrequest.com,.com,maybe_available,1,18
+users biggest request,usersbiggestrequest.ai,.ai,maybe_available,1,18
+users biggest request,usersbiggestrequest.io,.io,maybe_available,1,18
+biggest request safety,biggestrequestsafety.com,.com,maybe_available,1,18
+biggest request safety,biggestrequestsafety.ai,.ai,maybe_available,1,18
+biggest request safety,biggestrequestsafety.io,.io,maybe_available,1,18
 characterized finite set,characterizedfiniteset.com,.com,maybe_available,2,16
 characterized finite set,characterizedfiniteset.ai,.ai,maybe_available,2,16
 characterized finite set,characterizedfiniteset.io,.io,maybe_available,2,16
@@ -743,9 +749,3 @@ german youtube comments,germanyoutubecomments.io,.io,maybe_available,2,16
 semantic gravity fields,semanticgravityfields.com,.com,maybe_available,2,16
 semantic gravity fields,semanticgravityfields.ai,.ai,maybe_available,2,16
 semantic gravity fields,semanticgravityfields.io,.io,maybe_available,2,16
-bees air,beesair.com,.com,taken_or_active,1,16
-bees air,beesair.ai,.ai,maybe_available,1,16
-bees air,beesair.io,.io,maybe_available,1,16
-failing protect personal,failingprotectpersonal.com,.com,maybe_available,1,8
-failing protect personal,failingprotectpersonal.ai,.ai,maybe_available,1,8
-failing protect personal,failingprotectpersonal.io,.io,maybe_available,1,8
