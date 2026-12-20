@@ -1,11 +1,11 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-19 10:33
+Rapor zamanı: 2026-12-20 10:40
 
 ## Kaynak sayıları
-- Hacker News: 41
+- Hacker News: 25
 - arXiv: 75
-- GitHub Trending: 12
+- GitHub Trending: 13
 
 ## Bugünün domain adayları
 
@@ -30,6 +30,6 @@ Rapor zamanı: 2026-12-19 10:33
 | 17 | ageawaregraph.io | 51/100 | age-aware graph | maybe_available |
 | 18 | graphnetwork.ai | 51/100 | graph network | maybe_available |
 | 19 | graphnetwork.io | 51/100 | graph network | maybe_available |
-| 20 | videodiffusion.ai | 50/100 | video diffusion | maybe_available |
+| 20 | videoworld.io | 50/100 | video world | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
