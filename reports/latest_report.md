@@ -1,35 +1,35 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-20 10:40
+Rapor zamanı: 2026-12-21 12:48
 
 ## Kaynak sayıları
-- Hacker News: 25
+- Hacker News: 29
 - arXiv: 75
-- GitHub Trending: 13
+- GitHub Trending: 15
 
 ## Bugünün domain adayları
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | reinforcementlearning.io | 72/100 | reinforcement learning | maybe_available |
-| 2 | posteriorsampling.com | 58/100 | posterior sampling | maybe_available |
-| 3 | posteriorsampling.ai | 58/100 | posterior sampling | maybe_available |
-| 4 | posteriorsampling.io | 58/100 | posterior sampling | maybe_available |
-| 5 | trainingdata.ai | 58/100 | training data | maybe_available |
-| 6 | intelligenceagents.ai | 52/100 | intelligence agents | maybe_available |
-| 7 | robotdata.ai | 51/100 | robot data | maybe_available |
-| 8 | agentmust.com | 51/100 | agent must | maybe_available |
-| 9 | agentmust.ai | 51/100 | agent must | maybe_available |
-| 10 | agentmust.io | 51/100 | agent must | maybe_available |
-| 11 | graphnodes.ai | 51/100 | graph nodes | maybe_available |
-| 12 | graphnodes.io | 51/100 | graph nodes | maybe_available |
-| 13 | eachagent.ai | 51/100 | each agent | maybe_available |
-| 14 | eachagent.io | 51/100 | each agent | maybe_available |
-| 15 | ageawaregraph.com | 51/100 | age-aware graph | maybe_available |
-| 16 | ageawaregraph.ai | 51/100 | age-aware graph | maybe_available |
-| 17 | ageawaregraph.io | 51/100 | age-aware graph | maybe_available |
-| 18 | graphnetwork.ai | 51/100 | graph network | maybe_available |
-| 19 | graphnetwork.io | 51/100 | graph network | maybe_available |
-| 20 | videoworld.io | 50/100 | video world | maybe_available |
+| 1 | speculativedecoding.ai | 66/100 | speculative decoding | maybe_available |
+| 2 | speculativedecoding.io | 66/100 | speculative decoding | maybe_available |
+| 3 | toolusingagents.com | 61/100 | tool-using agents | maybe_available |
+| 4 | toolusingagents.ai | 61/100 | tool-using agents | maybe_available |
+| 5 | toolusingagents.io | 61/100 | tool-using agents | maybe_available |
+| 6 | robotuseagent.ai | 60/100 | robot-use agent | maybe_available |
+| 7 | robotuseagent.io | 60/100 | robot-use agent | maybe_available |
+| 8 | someagents.ai | 60/100 | some agents | maybe_available |
+| 9 | someagents.io | 60/100 | some agents | maybe_available |
+| 10 | codingagents.ai | 60/100 | coding agents | maybe_available |
+| 11 | agentsincreasingly.com | 52/100 | agents increasingly | maybe_available |
+| 12 | agentsincreasingly.ai | 52/100 | agents increasingly | maybe_available |
+| 13 | agentsincreasingly.io | 52/100 | agents increasingly | maybe_available |
+| 14 | journalisticagents.com | 52/100 | journalistic agents | maybe_available |
+| 15 | journalisticagents.ai | 52/100 | journalistic agents | maybe_available |
+| 16 | journalisticagents.io | 52/100 | journalistic agents | maybe_available |
+| 17 | agentswarms.ai | 51/100 | agent swarms | maybe_available |
+| 18 | agentswarms.io | 51/100 | agent swarms | maybe_available |
+| 19 | agentsystem.ai | 51/100 | agent system | maybe_available |
+| 20 | agenticsupply.io | 51/100 | agentic supply | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
