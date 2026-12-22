@@ -1,35 +1,35 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-21 12:48
+Rapor zamanı: 2026-12-22 12:30
 
 ## Kaynak sayıları
-- Hacker News: 29
+- Hacker News: 28
 - arXiv: 75
-- GitHub Trending: 15
+- GitHub Trending: 16
 
 ## Bugünün domain adayları
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | speculativedecoding.ai | 66/100 | speculative decoding | maybe_available |
-| 2 | speculativedecoding.io | 66/100 | speculative decoding | maybe_available |
-| 3 | toolusingagents.com | 61/100 | tool-using agents | maybe_available |
-| 4 | toolusingagents.ai | 61/100 | tool-using agents | maybe_available |
-| 5 | toolusingagents.io | 61/100 | tool-using agents | maybe_available |
-| 6 | robotuseagent.ai | 60/100 | robot-use agent | maybe_available |
-| 7 | robotuseagent.io | 60/100 | robot-use agent | maybe_available |
-| 8 | someagents.ai | 60/100 | some agents | maybe_available |
-| 9 | someagents.io | 60/100 | some agents | maybe_available |
-| 10 | codingagents.ai | 60/100 | coding agents | maybe_available |
-| 11 | agentsincreasingly.com | 52/100 | agents increasingly | maybe_available |
-| 12 | agentsincreasingly.ai | 52/100 | agents increasingly | maybe_available |
-| 13 | agentsincreasingly.io | 52/100 | agents increasingly | maybe_available |
-| 14 | journalisticagents.com | 52/100 | journalistic agents | maybe_available |
-| 15 | journalisticagents.ai | 52/100 | journalistic agents | maybe_available |
-| 16 | journalisticagents.io | 52/100 | journalistic agents | maybe_available |
-| 17 | agentswarms.ai | 51/100 | agent swarms | maybe_available |
-| 18 | agentswarms.io | 51/100 | agent swarms | maybe_available |
-| 19 | agentsystem.ai | 51/100 | agent system | maybe_available |
-| 20 | agenticsupply.io | 51/100 | agentic supply | maybe_available |
+| 1 | languageagents.ai | 60/100 | language agents | maybe_available |
+| 2 | languageagents.io | 60/100 | language agents | maybe_available |
+| 3 | questionanswering.ai | 58/100 | question answering | maybe_available |
+| 4 | questionanswering.io | 58/100 | question answering | maybe_available |
+| 5 | safetyvalues.ai | 58/100 | safety values | maybe_available |
+| 6 | safetyvalues.io | 58/100 | safety values | maybe_available |
+| 7 | toolaugmentedagent.com | 52/100 | tool-augmented agent | maybe_available |
+| 8 | toolaugmentedagent.ai | 52/100 | tool-augmented agent | maybe_available |
+| 9 | toolaugmentedagent.io | 52/100 | tool-augmented agent | maybe_available |
+| 10 | incontextsets.com | 51/100 | in-context sets | maybe_available |
+| 11 | incontextsets.ai | 51/100 | in-context sets | maybe_available |
+| 12 | incontextsets.io | 51/100 | in-context sets | maybe_available |
+| 13 | agenticdigital.io | 51/100 | agentic digital | maybe_available |
+| 14 | skillsagent.io | 51/100 | skills agent | maybe_available |
+| 15 | simulationquestion.com | 50/100 | simulation question | maybe_available |
+| 16 | simulationquestion.ai | 50/100 | simulation question | maybe_available |
+| 17 | simulationquestion.io | 50/100 | simulation question | maybe_available |
+| 18 | videoworld.io | 50/100 | video world | maybe_available |
+| 19 | priorwork.ai | 50/100 | prior work | maybe_available |
+| 20 | priorwork.io | 50/100 | prior work | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
