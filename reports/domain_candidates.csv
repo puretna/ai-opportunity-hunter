@@ -1,7 +1,7 @@
 phrase,domain,tld,rough_status,mentions,score
-large language,largelanguage.com,.com,taken_or_active,14,100
-large language,largelanguage.ai,.ai,taken_or_active,14,100
-large language,largelanguage.io,.io,taken_or_active,14,100
+large language,largelanguage.com,.com,taken_or_active,15,100
+large language,largelanguage.ai,.ai,taken_or_active,15,100
+large language,largelanguage.io,.io,taken_or_active,15,100
 coding agents,codingagents.com,.com,taken_or_active,6,92
 coding agents,codingagents.ai,.ai,maybe_available,6,92
 coding agents,codingagents.io,.io,taken_or_active,6,92
@@ -44,15 +44,6 @@ agents recursive,agentsrecursive.io,.io,maybe_available,2,52
 oversight agents,oversightagents.com,.com,taken_or_active,2,52
 oversight agents,oversightagents.ai,.ai,maybe_available,2,52
 oversight agents,oversightagents.io,.io,maybe_available,2,52
-hermes agents,hermesagents.com,.com,taken_or_active,1,52
-hermes agents,hermesagents.ai,.ai,taken_or_active,1,52
-hermes agents,hermesagents.io,.io,taken_or_active,1,52
-agents proxmox,agentsproxmox.com,.com,maybe_available,1,52
-agents proxmox,agentsproxmox.ai,.ai,maybe_available,1,52
-agents proxmox,agentsproxmox.io,.io,maybe_available,1,52
-secure agents,secureagents.com,.com,taken_or_active,1,52
-secure agents,secureagents.ai,.ai,taken_or_active,1,52
-secure agents,secureagents.io,.io,taken_or_active,1,52
 agent harnesses,agentharnesses.com,.com,taken_or_active,2,51
 agent harnesses,agentharnesses.ai,.ai,taken_or_active,2,51
 agent harnesses,agentharnesses.io,.io,taken_or_active,2,51
@@ -110,6 +101,9 @@ agents built large,agentsbuiltlarge.io,.io,maybe_available,2,44
 harness general agents,harnessgeneralagents.com,.com,maybe_available,2,44
 harness general agents,harnessgeneralagents.ai,.ai,maybe_available,2,44
 harness general agents,harnessgeneralagents.io,.io,maybe_available,2,44
+browser-based tool,browserbasedtool.com,.com,maybe_available,1,44
+browser-based tool,browserbasedtool.ai,.ai,maybe_available,1,44
+browser-based tool,browserbasedtool.io,.io,maybe_available,1,44
 ramulus multi-agent,ramulusmultiagent.com,.com,maybe_available,2,43
 ramulus multi-agent,ramulusmultiagent.ai,.ai,maybe_available,2,43
 ramulus multi-agent,ramulusmultiagent.io,.io,maybe_available,2,43
@@ -131,12 +125,12 @@ agentic verification,agenticverification.io,.io,taken_or_active,2,43
 verification agent,verificationagent.com,.com,taken_or_active,2,43
 verification agent,verificationagent.ai,.ai,maybe_available,2,43
 verification agent,verificationagent.io,.io,maybe_available,2,43
-windows agent,windowsagent.com,.com,taken_or_active,1,43
-windows agent,windowsagent.ai,.ai,maybe_available,1,43
-windows agent,windowsagent.io,.io,maybe_available,1,43
-agent monitor,agentmonitor.com,.com,taken_or_active,1,43
-agent monitor,agentmonitor.ai,.ai,taken_or_active,1,43
-agent monitor,agentmonitor.io,.io,taken_or_active,1,43
+tool matching,toolmatching.com,.com,maybe_available,1,43
+tool matching,toolmatching.ai,.ai,maybe_available,1,43
+tool matching,toolmatching.io,.io,maybe_available,1,43
+unpaid invoices,unpaidinvoices.com,.com,taken_or_active,1,43
+unpaid invoices,unpaidinvoices.ai,.ai,maybe_available,1,43
+unpaid invoices,unpaidinvoices.io,.io,maybe_available,1,43
 waterproof river,waterproofriver.com,.com,maybe_available,3,42
 waterproof river,waterproofriver.ai,.ai,maybe_available,3,42
 waterproof river,waterproofriver.io,.io,maybe_available,3,42
@@ -341,18 +335,12 @@ group fairness,groupfairness.io,.io,maybe_available,2,42
 suggesting cqs,suggestingcqs.com,.com,maybe_available,2,42
 suggesting cqs,suggestingcqs.ai,.ai,maybe_available,2,42
 suggesting cqs,suggestingcqs.io,.io,maybe_available,2,42
-hermes agents proxmox,hermesagentsproxmox.com,.com,maybe_available,1,36
-hermes agents proxmox,hermesagentsproxmox.ai,.ai,maybe_available,1,36
-hermes agents proxmox,hermesagentsproxmox.io,.io,maybe_available,1,36
-agents proxmox rent,agentsproxmoxrent.com,.com,maybe_available,1,36
-agents proxmox rent,agentsproxmoxrent.ai,.ai,maybe_available,1,36
-agents proxmox rent,agentsproxmoxrent.io,.io,maybe_available,1,36
-way secure agents,waysecureagents.com,.com,maybe_available,1,36
-way secure agents,waysecureagents.ai,.ai,maybe_available,1,36
-way secure agents,waysecureagents.io,.io,maybe_available,1,36
 sequent calculus tool,sequentcalculustool.com,.com,maybe_available,2,35
 sequent calculus tool,sequentcalculustool.ai,.ai,maybe_available,2,35
 sequent calculus tool,sequentcalculustool.io,.io,maybe_available,2,35
+agentic development,agenticdevelopment.com,.com,taken_or_active,1,35
+agentic development,agenticdevelopment.ai,.ai,taken_or_active,1,35
+agentic development,agenticdevelopment.io,.io,taken_or_active,1,35
 improve own harnesses,improveownharnesses.com,.com,maybe_available,3,34
 improve own harnesses,improveownharnesses.ai,.ai,maybe_available,3,34
 improve own harnesses,improveownharnesses.io,.io,maybe_available,3,34
@@ -551,63 +539,69 @@ existing clinical,existingclinical.io,.io,maybe_available,2,34
 critical questions,criticalquestions.com,.com,taken_or_active,2,34
 critical questions,criticalquestions.ai,.ai,maybe_available,2,34
 critical questions,criticalquestions.io,.io,maybe_available,2,34
-proxmox rent,proxmoxrent.com,.com,maybe_available,1,34
-proxmox rent,proxmoxrent.ai,.ai,maybe_available,1,34
-proxmox rent,proxmoxrent.io,.io,maybe_available,1,34
-mean fewer,meanfewer.com,.com,maybe_available,1,34
-mean fewer,meanfewer.ai,.ai,maybe_available,1,34
-mean fewer,meanfewer.io,.io,maybe_available,1,34
-fewer software,fewersoftware.com,.com,maybe_available,1,34
-fewer software,fewersoftware.ai,.ai,maybe_available,1,34
-fewer software,fewersoftware.io,.io,maybe_available,1,34
-software jobs,softwarejobs.com,.com,taken_or_active,1,34
-software jobs,softwarejobs.ai,.ai,taken_or_active,1,34
-software jobs,softwarejobs.io,.io,taken_or_active,1,34
-jobs jevons,jobsjevons.com,.com,maybe_available,1,34
-jobs jevons,jobsjevons.ai,.ai,maybe_available,1,34
-jobs jevons,jobsjevons.io,.io,maybe_available,1,34
-jevons paradox,jevonsparadox.com,.com,maybe_available,1,34
-jevons paradox,jevonsparadox.ai,.ai,maybe_available,1,34
-jevons paradox,jevonsparadox.io,.io,maybe_available,1,34
-paradox leaves,paradoxleaves.com,.com,maybe_available,1,34
-paradox leaves,paradoxleaves.ai,.ai,maybe_available,1,34
-paradox leaves,paradoxleaves.io,.io,maybe_available,1,34
-better way,betterway.com,.com,taken_or_active,1,34
-better way,betterway.ai,.ai,taken_or_active,1,34
-better way,betterway.io,.io,maybe_available,1,34
-way secure,waysecure.com,.com,taken_or_active,1,34
-way secure,waysecure.ai,.ai,maybe_available,1,34
-way secure,waysecure.io,.io,maybe_available,1,34
-ephem windows,ephemwindows.com,.com,maybe_available,1,34
-ephem windows,ephemwindows.ai,.ai,maybe_available,1,34
-ephem windows,ephemwindows.io,.io,maybe_available,1,34
-monitor panic,monitorpanic.com,.com,maybe_available,1,34
-monitor panic,monitorpanic.ai,.ai,maybe_available,1,34
-monitor panic,monitorpanic.io,.io,maybe_available,1,34
-panic switch,panicswitch.com,.com,taken_or_active,1,34
-panic switch,panicswitch.ai,.ai,maybe_available,1,34
-panic switch,panicswitch.io,.io,maybe_available,1,34
-switch rust,switchrust.com,.com,maybe_available,1,34
-switch rust,switchrust.ai,.ai,maybe_available,1,34
-switch rust,switchrust.io,.io,maybe_available,1,34
-hale telescope,haletelescope.com,.com,maybe_available,1,34
-hale telescope,haletelescope.ai,.ai,maybe_available,1,34
-hale telescope,haletelescope.io,.io,maybe_available,1,34
-cyclops palomar,cyclopspalomar.com,.com,maybe_available,1,34
-cyclops palomar,cyclopspalomar.ai,.ai,maybe_available,1,34
-cyclops palomar,cyclopspalomar.io,.io,maybe_available,1,34
-palomar pdf,palomarpdf.com,.com,maybe_available,1,34
-palomar pdf,palomarpdf.ai,.ai,maybe_available,1,34
-palomar pdf,palomarpdf.io,.io,maybe_available,1,34
-ephem windows agent,ephemwindowsagent.com,.com,maybe_available,1,27
-ephem windows agent,ephemwindowsagent.ai,.ai,maybe_available,1,27
-ephem windows agent,ephemwindowsagent.io,.io,maybe_available,1,27
-windows agent monitor,windowsagentmonitor.com,.com,maybe_available,1,27
-windows agent monitor,windowsagentmonitor.ai,.ai,maybe_available,1,27
-windows agent monitor,windowsagentmonitor.io,.io,maybe_available,1,27
-agent monitor panic,agentmonitorpanic.com,.com,maybe_available,1,27
-agent monitor panic,agentmonitorpanic.ai,.ai,maybe_available,1,27
-agent monitor panic,agentmonitorpanic.io,.io,maybe_available,1,27
+mass mailing,massmailing.com,.com,taken_or_active,1,34
+mass mailing,massmailing.ai,.ai,maybe_available,1,34
+mass mailing,massmailing.io,.io,maybe_available,1,34
+mailing via,mailingvia.com,.com,maybe_available,1,34
+mailing via,mailingvia.ai,.ai,maybe_available,1,34
+mailing via,mailingvia.io,.io,maybe_available,1,34
+via email,viaemail.com,.com,taken_or_active,1,34
+via email,viaemail.ai,.ai,maybe_available,1,34
+via email,viaemail.io,.io,maybe_available,1,34
+email system,emailsystem.com,.com,taken_or_active,1,34
+email system,emailsystem.ai,.ai,maybe_available,1,34
+email system,emailsystem.io,.io,taken_or_active,1,34
+nanokvm air,nanokvmair.com,.com,maybe_available,1,34
+nanokvm air,nanokvmair.ai,.ai,maybe_available,1,34
+nanokvm air,nanokvmair.io,.io,maybe_available,1,34
+claude hardware,claudehardware.com,.com,maybe_available,1,34
+claude hardware,claudehardware.ai,.ai,maybe_available,1,34
+claude hardware,claudehardware.io,.io,maybe_available,1,34
+hardware buddy,hardwarebuddy.com,.com,taken_or_active,1,34
+hardware buddy,hardwarebuddy.ai,.ai,maybe_available,1,34
+hardware buddy,hardwarebuddy.io,.io,maybe_available,1,34
+buddy game,buddygame.com,.com,taken_or_active,1,34
+buddy game,buddygame.ai,.ai,maybe_available,1,34
+buddy game,buddygame.io,.io,maybe_available,1,34
+boy color,boycolor.com,.com,maybe_available,1,34
+boy color,boycolor.ai,.ai,maybe_available,1,34
+boy color,boycolor.io,.io,maybe_available,1,34
+naatidb forking,naatidbforking.com,.com,maybe_available,1,34
+naatidb forking,naatidbforking.ai,.ai,maybe_available,1,34
+naatidb forking,naatidbforking.io,.io,maybe_available,1,34
+postgres fast,postgresfast.com,.com,maybe_available,1,34
+postgres fast,postgresfast.ai,.ai,maybe_available,1,34
+postgres fast,postgresfast.io,.io,maybe_available,1,34
+fast analytics,fastanalytics.com,.com,taken_or_active,1,34
+fast analytics,fastanalytics.ai,.ai,maybe_available,1,34
+fast analytics,fastanalytics.io,.io,taken_or_active,1,34
+matching bank,matchingbank.com,.com,taken_or_active,1,34
+matching bank,matchingbank.ai,.ai,maybe_available,1,34
+matching bank,matchingbank.io,.io,maybe_available,1,34
+bank deposits,bankdeposits.com,.com,taken_or_active,1,34
+bank deposits,bankdeposits.ai,.ai,maybe_available,1,34
+bank deposits,bankdeposits.io,.io,maybe_available,1,34
+deposits unpaid,depositsunpaid.com,.com,maybe_available,1,34
+deposits unpaid,depositsunpaid.ai,.ai,maybe_available,1,34
+deposits unpaid,depositsunpaid.io,.io,maybe_available,1,34
+ask views,askviews.com,.com,taken_or_active,1,34
+ask views,askviews.ai,.ai,maybe_available,1,34
+ask views,askviews.io,.io,maybe_available,1,34
+alipay owner,alipayowner.com,.com,maybe_available,1,34
+alipay owner,alipayowner.ai,.ai,maybe_available,1,34
+alipay owner,alipayowner.io,.io,maybe_available,1,34
+owner ant,ownerant.com,.com,maybe_available,1,34
+owner ant,ownerant.ai,.ai,maybe_available,1,34
+owner ant,ownerant.io,.io,maybe_available,1,34
+ant group,antgroup.com,.com,taken_or_active,1,34
+ant group,antgroup.ai,.ai,taken_or_active,1,34
+ant group,antgroup.io,.io,taken_or_active,1,34
+group ban,groupban.com,.com,taken_or_active,1,34
+group ban,groupban.ai,.ai,maybe_available,1,34
+group ban,groupban.io,.io,maybe_available,1,34
+tool matching bank,toolmatchingbank.com,.com,maybe_available,1,27
+tool matching bank,toolmatchingbank.ai,.ai,maybe_available,1,27
+tool matching bank,toolmatchingbank.io,.io,maybe_available,1,27
 built large language,builtlargelanguage.com,.com,maybe_available,2,26
 built large language,builtlargelanguage.ai,.ai,maybe_available,2,26
 built large language,builtlargelanguage.io,.io,maybe_available,2,26
@@ -620,33 +614,48 @@ readers poor writers,readerspoorwriters.io,.io,maybe_available,2,26
 group fairness measure,groupfairnessmeasure.com,.com,maybe_available,2,26
 group fairness measure,groupfairnessmeasure.ai,.ai,maybe_available,2,26
 group fairness measure,groupfairnessmeasure.io,.io,maybe_available,2,26
-highclaws sandboxes,highclawssandboxes.com,.com,maybe_available,1,26
-highclaws sandboxes,highclawssandboxes.ai,.ai,maybe_available,1,26
-highclaws sandboxes,highclawssandboxes.io,.io,maybe_available,1,26
-sandboxes hermes,sandboxeshermes.com,.com,maybe_available,1,26
-sandboxes hermes,sandboxeshermes.ai,.ai,maybe_available,1,26
-sandboxes hermes,sandboxeshermes.io,.io,maybe_available,1,26
-sandboxes hermes agents,sandboxeshermesagents.com,.com,maybe_available,1,26
-sandboxes hermes agents,sandboxeshermesagents.ai,.ai,maybe_available,1,26
-sandboxes hermes agents,sandboxeshermesagents.io,.io,maybe_available,1,26
-switch rust etw,switchrustetw.com,.com,maybe_available,1,26
-switch rust etw,switchrustetw.ai,.ai,maybe_available,1,26
-switch rust etw,switchrustetw.io,.io,maybe_available,1,26
-rust etw wfp,rustetwwfp.com,.com,maybe_available,1,26
-rust etw wfp,rustetwwfp.ai,.ai,maybe_available,1,26
-rust etw wfp,rustetwwfp.io,.io,maybe_available,1,26
-telescope palomar,telescopepalomar.com,.com,maybe_available,1,26
-telescope palomar,telescopepalomar.ai,.ai,maybe_available,1,26
-telescope palomar,telescopepalomar.io,.io,maybe_available,1,26
-palomar mountain,palomarmountain.com,.com,taken_or_active,1,26
-palomar mountain,palomarmountain.ai,.ai,maybe_available,1,26
-palomar mountain,palomarmountain.io,.io,maybe_available,1,26
-mountain cyclops,mountaincyclops.com,.com,maybe_available,1,26
-mountain cyclops,mountaincyclops.ai,.ai,maybe_available,1,26
-mountain cyclops,mountaincyclops.io,.io,maybe_available,1,26
-bitter lesson-proof,bitterlessonproof.com,.com,maybe_available,1,26
-bitter lesson-proof,bitterlessonproof.ai,.ai,maybe_available,1,26
-bitter lesson-proof,bitterlessonproof.io,.io,maybe_available,1,26
+unauthorized mass,unauthorizedmass.com,.com,maybe_available,1,26
+unauthorized mass,unauthorizedmass.ai,.ai,maybe_available,1,26
+unauthorized mass,unauthorizedmass.io,.io,maybe_available,1,26
+system coordinate,systemcoordinate.com,.com,maybe_available,1,26
+system coordinate,systemcoordinate.ai,.ai,maybe_available,1,26
+system coordinate,systemcoordinate.io,.io,maybe_available,1,26
+coordinate events,coordinateevents.com,.com,taken_or_active,1,26
+coordinate events,coordinateevents.ai,.ai,maybe_available,1,26
+coordinate events,coordinateevents.io,.io,maybe_available,1,26
+mass mailing via,massmailingvia.com,.com,maybe_available,1,26
+mass mailing via,massmailingvia.ai,.ai,maybe_available,1,26
+mass mailing via,massmailingvia.io,.io,maybe_available,1,26
+via email system,viaemailsystem.com,.com,maybe_available,1,26
+via email system,viaemailsystem.ai,.ai,maybe_available,1,26
+via email system,viaemailsystem.io,.io,maybe_available,1,26
+buddy game boy,buddygameboy.com,.com,maybe_available,1,26
+buddy game boy,buddygameboy.ai,.ai,maybe_available,1,26
+buddy game boy,buddygameboy.io,.io,maybe_available,1,26
+game boy color,gameboycolor.com,.com,taken_or_active,1,26
+game boy color,gameboycolor.ai,.ai,maybe_available,1,26
+game boy color,gameboycolor.io,.io,maybe_available,1,26
+forking postgres,forkingpostgres.com,.com,maybe_available,1,26
+forking postgres,forkingpostgres.ai,.ai,maybe_available,1,26
+forking postgres,forkingpostgres.io,.io,maybe_available,1,26
+analytics queries,analyticsqueries.com,.com,maybe_available,1,26
+analytics queries,analyticsqueries.ai,.ai,maybe_available,1,26
+analytics queries,analyticsqueries.io,.io,maybe_available,1,26
+queries database,queriesdatabase.com,.com,maybe_available,1,26
+queries database,queriesdatabase.ai,.ai,maybe_available,1,26
+queries database,queriesdatabase.io,.io,maybe_available,1,26
+sabine hossenfelder,sabinehossenfelder.com,.com,taken_or_active,1,26
+sabine hossenfelder,sabinehossenfelder.ai,.ai,maybe_available,1,26
+sabine hossenfelder,sabinehossenfelder.io,.io,maybe_available,1,26
+improvement pace,improvementpace.com,.com,maybe_available,1,26
+improvement pace,improvementpace.ai,.ai,maybe_available,1,26
+improvement pace,improvementpace.io,.io,maybe_available,1,26
+views intentionality,viewsintentionality.com,.com,maybe_available,1,26
+views intentionality,viewsintentionality.ai,.ai,maybe_available,1,26
+views intentionality,viewsintentionality.io,.io,maybe_available,1,26
+intentionality agentic,intentionalityagentic.com,.com,maybe_available,1,25
+intentionality agentic,intentionalityagentic.ai,.ai,maybe_available,1,25
+intentionality agentic,intentionalityagentic.io,.io,maybe_available,1,25
 worldshop training-free,worldshoptrainingfree.com,.com,maybe_available,2,24
 worldshop training-free,worldshoptrainingfree.ai,.ai,maybe_available,2,24
 worldshop training-free,worldshoptrainingfree.io,.io,maybe_available,2,24
@@ -677,39 +686,30 @@ universal approximation,universalapproximation.io,.io,maybe_available,2,24
 argumentative knowledge,argumentativeknowledge.com,.com,maybe_available,2,24
 argumentative knowledge,argumentativeknowledge.ai,.ai,maybe_available,2,24
 argumentative knowledge,argumentativeknowledge.io,.io,maybe_available,2,24
-story 200,story200.com,.com,maybe_available,1,19
-story 200,story200.ai,.ai,maybe_available,1,19
-story 200,story200.io,.io,maybe_available,1,19
-mean fewer software,meanfewersoftware.com,.com,maybe_available,1,18
-mean fewer software,meanfewersoftware.ai,.ai,maybe_available,1,18
-mean fewer software,meanfewersoftware.io,.io,maybe_available,1,18
-fewer software jobs,fewersoftwarejobs.com,.com,maybe_available,1,18
-fewer software jobs,fewersoftwarejobs.ai,.ai,maybe_available,1,18
-fewer software jobs,fewersoftwarejobs.io,.io,maybe_available,1,18
-software jobs jevons,softwarejobsjevons.com,.com,maybe_available,1,18
-software jobs jevons,softwarejobsjevons.ai,.ai,maybe_available,1,18
-software jobs jevons,softwarejobsjevons.io,.io,maybe_available,1,18
-jobs jevons paradox,jobsjevonsparadox.com,.com,maybe_available,1,18
-jobs jevons paradox,jobsjevonsparadox.ai,.ai,maybe_available,1,18
-jobs jevons paradox,jobsjevonsparadox.io,.io,maybe_available,1,18
-jevons paradox leaves,jevonsparadoxleaves.com,.com,maybe_available,1,18
-jevons paradox leaves,jevonsparadoxleaves.ai,.ai,maybe_available,1,18
-jevons paradox leaves,jevonsparadoxleaves.io,.io,maybe_available,1,18
-better way secure,betterwaysecure.com,.com,maybe_available,1,18
-better way secure,betterwaysecure.ai,.ai,maybe_available,1,18
-better way secure,betterwaysecure.io,.io,maybe_available,1,18
-monitor panic switch,monitorpanicswitch.com,.com,maybe_available,1,18
-monitor panic switch,monitorpanicswitch.ai,.ai,maybe_available,1,18
-monitor panic switch,monitorpanicswitch.io,.io,maybe_available,1,18
-panic switch rust,panicswitchrust.com,.com,maybe_available,1,18
-panic switch rust,panicswitchrust.ai,.ai,maybe_available,1,18
-panic switch rust,panicswitchrust.io,.io,maybe_available,1,18
-hale telescope palomar,haletelescopepalomar.com,.com,maybe_available,1,18
-hale telescope palomar,haletelescopepalomar.ai,.ai,maybe_available,1,18
-hale telescope palomar,haletelescopepalomar.io,.io,maybe_available,1,18
-cyclops palomar pdf,cyclopspalomarpdf.com,.com,maybe_available,1,18
-cyclops palomar pdf,cyclopspalomarpdf.ai,.ai,maybe_available,1,18
-cyclops palomar pdf,cyclopspalomarpdf.io,.io,maybe_available,1,18
+mailing via email,mailingviaemail.com,.com,maybe_available,1,18
+mailing via email,mailingviaemail.ai,.ai,maybe_available,1,18
+mailing via email,mailingviaemail.io,.io,maybe_available,1,18
+claude hardware buddy,claudehardwarebuddy.com,.com,maybe_available,1,18
+claude hardware buddy,claudehardwarebuddy.ai,.ai,maybe_available,1,18
+claude hardware buddy,claudehardwarebuddy.io,.io,maybe_available,1,18
+hardware buddy game,hardwarebuddygame.com,.com,maybe_available,1,18
+hardware buddy game,hardwarebuddygame.ai,.ai,maybe_available,1,18
+hardware buddy game,hardwarebuddygame.io,.io,maybe_available,1,18
+forking postgres fast,forkingpostgresfast.com,.com,maybe_available,1,18
+forking postgres fast,forkingpostgresfast.ai,.ai,maybe_available,1,18
+forking postgres fast,forkingpostgresfast.io,.io,maybe_available,1,18
+fast analytics queries,fastanalyticsqueries.com,.com,maybe_available,1,18
+fast analytics queries,fastanalyticsqueries.ai,.ai,maybe_available,1,18
+fast analytics queries,fastanalyticsqueries.io,.io,maybe_available,1,18
+matching bank deposits,matchingbankdeposits.com,.com,maybe_available,1,18
+matching bank deposits,matchingbankdeposits.ai,.ai,maybe_available,1,18
+matching bank deposits,matchingbankdeposits.io,.io,maybe_available,1,18
+bank deposits unpaid,bankdepositsunpaid.com,.com,maybe_available,1,18
+bank deposits unpaid,bankdepositsunpaid.ai,.ai,maybe_available,1,18
+bank deposits unpaid,bankdepositsunpaid.io,.io,maybe_available,1,18
+deposits unpaid invoices,depositsunpaidinvoices.com,.com,maybe_available,1,17
+deposits unpaid invoices,depositsunpaidinvoices.ai,.ai,maybe_available,1,17
+deposits unpaid invoices,depositsunpaidinvoices.io,.io,maybe_available,1,17
 rsi-galaxy evolve scale,rsigalaxyevolvescale.com,.com,maybe_available,2,16
 rsi-galaxy evolve scale,rsigalaxyevolvescale.ai,.ai,maybe_available,2,16
 rsi-galaxy evolve scale,rsigalaxyevolvescale.io,.io,maybe_available,2,16
@@ -731,21 +731,21 @@ traffic state inference,trafficstateinference.io,.io,maybe_available,2,16
 trials missing outcomes,trialsmissingoutcomes.com,.com,maybe_available,2,16
 trials missing outcomes,trialsmissingoutcomes.ai,.ai,maybe_available,2,16
 trials missing outcomes,trialsmissingoutcomes.io,.io,maybe_available,2,16
-rust etw,rustetw.com,.com,maybe_available,1,16
-rust etw,rustetw.ai,.ai,maybe_available,1,16
-rust etw,rustetw.io,.io,maybe_available,1,16
-story 200 hale,story200hale.com,.com,maybe_available,1,11
-story 200 hale,story200hale.ai,.ai,maybe_available,1,11
-story 200 hale,story200hale.io,.io,maybe_available,1,11
-palomar mountain cyclops,palomarmountaincyclops.com,.com,maybe_available,1,8
-palomar mountain cyclops,palomarmountaincyclops.ai,.ai,maybe_available,1,8
-palomar mountain cyclops,palomarmountaincyclops.io,.io,maybe_available,1,8
-mountain cyclops palomar,mountaincyclopspalomar.com,.com,maybe_available,1,8
-mountain cyclops palomar,mountaincyclopspalomar.ai,.ai,maybe_available,1,8
-mountain cyclops palomar,mountaincyclopspalomar.io,.io,maybe_available,1,8
-200 hale telescope,200haletelescope.com,.com,maybe_available,1,3
-200 hale telescope,200haletelescope.ai,.ai,maybe_available,1,3
-200 hale telescope,200haletelescope.io,.io,maybe_available,1,3
-200 hale,200hale.com,.com,taken_or_active,1,1
-200 hale,200hale.ai,.ai,maybe_available,1,1
-200 hale,200hale.io,.io,maybe_available,1,1
+game boy,gameboy.com,.com,taken_or_active,1,16
+game boy,gameboy.ai,.ai,taken_or_active,1,16
+game boy,gameboy.io,.io,taken_or_active,1,16
+email system coordinate,emailsystemcoordinate.com,.com,maybe_available,1,8
+email system coordinate,emailsystemcoordinate.ai,.ai,maybe_available,1,8
+email system coordinate,emailsystemcoordinate.io,.io,maybe_available,1,8
+system coordinate events,systemcoordinateevents.com,.com,maybe_available,1,8
+system coordinate events,systemcoordinateevents.ai,.ai,maybe_available,1,8
+system coordinate events,systemcoordinateevents.io,.io,maybe_available,1,8
+naatidb forking postgres,naatidbforkingpostgres.com,.com,maybe_available,1,8
+naatidb forking postgres,naatidbforkingpostgres.ai,.ai,maybe_available,1,8
+naatidb forking postgres,naatidbforkingpostgres.io,.io,maybe_available,1,8
+postgres fast analytics,postgresfastanalytics.com,.com,maybe_available,1,8
+postgres fast analytics,postgresfastanalytics.ai,.ai,maybe_available,1,8
+postgres fast analytics,postgresfastanalytics.io,.io,maybe_available,1,8
+ask views intentionality,askviewsintentionality.com,.com,maybe_available,1,8
+ask views intentionality,askviewsintentionality.ai,.ai,maybe_available,1,8
+ask views intentionality,askviewsintentionality.io,.io,maybe_available,1,8
