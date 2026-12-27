@@ -1,9 +1,9 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-26 11:32
+Rapor zamanı: 2026-12-27 11:40
 
 ## Kaynak sayıları
-- Hacker News: 33
+- Hacker News: 37
 - arXiv: 75
 - GitHub Trending: 8
 
