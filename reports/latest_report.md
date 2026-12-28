@@ -1,11 +1,11 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-27 11:40
+Rapor zamanı: 2026-12-28 14:00
 
 ## Kaynak sayıları
-- Hacker News: 37
+- Hacker News: 33
 - arXiv: 75
-- GitHub Trending: 8
+- GitHub Trending: 7
 
 ## Bugünün domain adayları
 
