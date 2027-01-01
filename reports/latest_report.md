@@ -1,35 +1,35 @@
 # 🚀 AI Opportunity Hunter
 
-Rapor zamanı: 2026-12-31 12:56
+Rapor zamanı: 2027-01-01 13:29
 
 ## Kaynak sayıları
-- Hacker News: 27
+- Hacker News: 34
 - arXiv: 75
-- GitHub Trending: 9
+- GitHub Trending: 11
 
 ## Bugünün domain adayları
 
 | # | Domain | Skor | Terim | Durum |
 |---|--------|------|-------|-------|
-| 1 | reinforcementlearning.io | 72/100 | reinforcement learning | maybe_available |
-| 2 | toolusingagents.com | 61/100 | tool-using agents | maybe_available |
-| 3 | toolusingagents.ai | 61/100 | tool-using agents | maybe_available |
-| 4 | toolusingagents.io | 61/100 | tool-using agents | maybe_available |
-| 5 | languageagents.ai | 60/100 | language agents | maybe_available |
-| 6 | languageagents.io | 60/100 | language agents | maybe_available |
-| 7 | agentsmust.com | 60/100 | agents must | maybe_available |
-| 8 | agentsmust.ai | 60/100 | agents must | maybe_available |
-| 9 | agentsmust.io | 60/100 | agents must | maybe_available |
-| 10 | neuralnetwork.io | 58/100 | neural network | maybe_available |
-| 11 | agentsincreasingly.com | 52/100 | agents increasingly | maybe_available |
-| 12 | agentsincreasingly.ai | 52/100 | agents increasingly | maybe_available |
-| 13 | agentsincreasingly.io | 52/100 | agents increasingly | maybe_available |
-| 14 | questionsagents.com | 52/100 | questions agents | maybe_available |
-| 15 | questionsagents.ai | 52/100 | questions agents | maybe_available |
-| 16 | questionsagents.io | 52/100 | questions agents | maybe_available |
-| 17 | computeruseagents.io | 52/100 | computer-use agents | maybe_available |
-| 18 | contextcompression.ai | 51/100 | context compression | maybe_available |
-| 19 | contextcompression.io | 51/100 | context compression | maybe_available |
-| 20 | meshreconstruction.com | 51/100 | mesh reconstruction | maybe_available |
+| 1 | contextwindow.ai | 67/100 | context window | maybe_available |
+| 2 | physicalrsi.io | 66/100 | physical rsi | maybe_available |
+| 3 | reinforcementlearning.io | 64/100 | reinforcement learning | maybe_available |
+| 4 | agentsreal.ai | 60/100 | agents real | maybe_available |
+| 5 | agentsreal.io | 60/100 | agents real | maybe_available |
+| 6 | languageagents.ai | 60/100 | language agents | maybe_available |
+| 7 | languageagents.io | 60/100 | language agents | maybe_available |
+| 8 | agentsagents.ai | 60/100 | agents agents | maybe_available |
+| 9 | agentsagents.io | 60/100 | agents agents | maybe_available |
+| 10 | addressthese.com | 58/100 | address these | maybe_available |
+| 11 | addressthese.ai | 58/100 | address these | maybe_available |
+| 12 | addressthese.io | 58/100 | address these | maybe_available |
+| 13 | interagentcontext.com | 52/100 | inter-agent context | maybe_available |
+| 14 | interagentcontext.ai | 52/100 | inter-agent context | maybe_available |
+| 15 | interagentcontext.io | 52/100 | inter-agent context | maybe_available |
+| 16 | selfevolvingagents.io | 52/100 | self-evolving agents | maybe_available |
+| 17 | knowledgegraphs.com | 51/100 | knowledge graphs | maybe_available |
+| 18 | longtermmemory.io | 51/100 | long-term memory | maybe_available |
+| 19 | memoryaccess.ai | 51/100 | memory access | maybe_available |
+| 20 | memoryaccess.io | 51/100 | memory access | maybe_available |
 
 > Not: `maybe_available` kesin müsait anlamına gelmez. Satın almadan önce Namecheap, Cloudflare Registrar veya GoDaddy'den tekrar kontrol edin.
